@@ -14,7 +14,7 @@ ASSETS = ROOT / "docs/assets"
 
 def main():
     for source, widths in (
-        ("overview-b17719ba.jpg", (1600, 3200)),
+        ("overview-e1028120.jpg", (1600, 3200)),
         ("wafer-to-chip.jpg", (1400, 2800)),
     ):
         with Image.open(ASSETS / source) as image:

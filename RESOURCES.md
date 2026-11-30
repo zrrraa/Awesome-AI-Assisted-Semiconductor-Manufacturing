@@ -60,9 +60,23 @@ An implementation platform for inverse lithography, including lithography models
 
 Process measurements and pass/fail outcomes for feature selection and quality classification: 1,567 examples, 591 features, and missing values.
 
-[A4 · Product quality and yield inference](papers/artifacts.md#a4)
+[Lee et al. compared variable-selection methods on SECOM for yield-loss diagnosis](papers/artifacts.md#lee2022a06d0).
+
+## Process metrology and equipment health
+
+### [PHM 2016 CMP challenge](https://phmsociety.org/wp-content/uploads/2016/05/PHM16DataChallengeCFP.pdf)
+
+Estimate wafer material removal rate from polishing-tool signals. The virtual metrology studies use this task to assess predictions before physical measurements return. [P2 · Virtual metrology](papers/processes.md#p2)
+
+### [PHM 2018 ion mill challenge](https://phmsociety.org/conference/annual-conference-of-the-phm-society/annual-conference-of-the-phm-society-2018-b/phm-data-challenge-6/)
+
+Predict the time remaining to three cooling-system faults from ion mill sensor histories. Distinct failure modes support separate evaluations. [E2 · Prognostics and maintenance](papers/equipment.md#e2)
 
 ## Scheduling
+
+### [SMT2020](https://doi.org/10.1109/TSM.2020.3001933)
+
+A semiconductor manufacturing testbed for comparing dispatch decisions under specified product mixes, routes, and equipment constraints. [R2 · Scheduling and dispatching](papers/production.md#r2)
 
 <a id="pyscfabsim"></a>
 

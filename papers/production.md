@@ -4,7 +4,7 @@
 
 <p><a href="artifacts.md">Artifacts</a> &nbsp; / &nbsp; <a href="processes.md">Processes</a> &nbsp; / &nbsp; <a href="equipment.md">Equipment</a> &nbsp; / &nbsp; <b>Production</b> &nbsp; / &nbsp; <a href="fabs.md">Fabs</a></p>
 
-The movement and processing of lots through shared machines, queues and transport systems.
+The movement and processing of lots through shared machines, queues, and transport systems.
 
 Papers are listed newest first within each task.
 
@@ -52,7 +52,7 @@ Papers are listed newest first within each task.
 > Which job should each machine process next?
 
 - <a id="immordino2026c973d"></a>***Explainable AI for Reinforcement Learning-Based Dynamic Scheduling Solutions in Semiconductor Manufacturing*** <img src="https://img.shields.io/badge/JIM-2026-74658C?style=flat&amp;labelColor=575361" alt="JIM26" height="20" align="absmiddle" title="Journal of Intelligent Manufacturing"><br>
-  <sub>Alessandro Immordino, Patrick Stockermann, Niels Hayen, Thomas Altenmuller, Gian Antonio Susto, Martin Gebser, Konstantin Schekotihin, Georg Seidel</sub>
+  <sub>Alessandro Immordino, Patrick Stöckermann, Niels Hayen, Thomas Altenmüller, Gian Antonio Susto, Martin Gebser, Konstantin Schekotihin, Georg Seidel</sub>
 
   <a href="https://doi.org/10.1007/s10845-025-02631-3"><img src="https://img.shields.io/badge/%E2%86%97-Paper-526DAB?style=flat&amp;labelColor=575361" alt="Paper" height="20" align="absmiddle"></a><br>
   <img src="https://img.shields.io/badge/M4-Production-347d94?style=flat&amp;labelColor=575361" alt="M4 Production" height="20" align="absmiddle"> <a href="#r2"><img src="https://img.shields.io/badge/Task-R2-706779?style=flat&amp;labelColor=575361" alt="R2" height="20" align="absmiddle"></a> <a href="https://zrrraa.github.io/Awesome-AI-Assisted-Semiconductor-Manufacturing/explore.html?stage=L3"><img src="https://img.shields.io/badge/L3-Reasoning-926b2f?style=flat&amp;labelColor=575361" alt="L3 Reasoning" height="20" align="absmiddle"></a> <a href="https://zrrraa.github.io/Awesome-AI-Assisted-Semiconductor-Manufacturing/explore.html?stage=L4"><img src="https://img.shields.io/badge/L4-Planning-965d72?style=flat&amp;labelColor=575361" alt="L4 Planning" height="20" align="absmiddle"></a> <a href="https://zrrraa.github.io/Awesome-AI-Assisted-Semiconductor-Manufacturing/explore.html?stage=L5"><img src="https://img.shields.io/badge/L5-Autonomy-507b5e?style=flat&amp;labelColor=575361" alt="L5 Autonomy" height="20" align="absmiddle"></a>
@@ -70,7 +70,7 @@ Papers are listed newest first within each task.
   <img src="https://img.shields.io/badge/M4-Production-347d94?style=flat&amp;labelColor=575361" alt="M4 Production" height="20" align="absmiddle"> <a href="#r2"><img src="https://img.shields.io/badge/Task-R2-706779?style=flat&amp;labelColor=575361" alt="R2" height="20" align="absmiddle"></a> <a href="https://zrrraa.github.io/Awesome-AI-Assisted-Semiconductor-Manufacturing/explore.html?stage=L4"><img src="https://img.shields.io/badge/L4-Planning-965d72?style=flat&amp;labelColor=575361" alt="L4 Planning" height="20" align="absmiddle"></a> <a href="https://zrrraa.github.io/Awesome-AI-Assisted-Semiconductor-Manufacturing/explore.html?stage=L5"><img src="https://img.shields.io/badge/L5-Autonomy-507b5e?style=flat&amp;labelColor=575361" alt="L5 Autonomy" height="20" align="absmiddle"></a>
 
 - <a id="martin2025b4dff"></a>***Real-Time Metrology Capacity Optimization in Semiconductor Manufacturing*** <img src="https://img.shields.io/badge/WSC-2025-74658C?style=flat&amp;labelColor=575361" alt="WSC25" height="20" align="absmiddle" title="2025 Winter Simulation Conference (WSC)"><br>
-  <sub>Mathis Martin, Stephane Dauzere-Peres, Claude Yugma, Aymen Mili, Renaud Roussel</sub>
+  <sub>Mathis Martin, Stéphane Dauzère-Pérès, Claude Yugma, Aymen Mili, Renaud Roussel</sub>
 
   <a href="https://doi.org/10.1109/wsc68292.2025.11338867"><img src="https://img.shields.io/badge/%E2%86%97-Paper-526DAB?style=flat&amp;labelColor=575361" alt="Paper" height="20" align="absmiddle"></a><br>
   <img src="https://img.shields.io/badge/M4-Production-347d94?style=flat&amp;labelColor=575361" alt="M4 Production" height="20" align="absmiddle"> <a href="#r2"><img src="https://img.shields.io/badge/Task-R2-706779?style=flat&amp;labelColor=575361" alt="R2" height="20" align="absmiddle"></a> <a href="https://zrrraa.github.io/Awesome-AI-Assisted-Semiconductor-Manufacturing/explore.html?stage=L4"><img src="https://img.shields.io/badge/L4-Planning-965d72?style=flat&amp;labelColor=575361" alt="L4 Planning" height="20" align="absmiddle"></a>
@@ -99,12 +99,12 @@ Papers are listed newest first within each task.
   <a href="https://doi.org/10.1007/s10845-024-02472-6"><img src="https://img.shields.io/badge/%E2%86%97-Paper-526DAB?style=flat&amp;labelColor=575361" alt="Paper" height="20" align="absmiddle"></a><br>
   <img src="https://img.shields.io/badge/M4-Production-347d94?style=flat&amp;labelColor=575361" alt="M4 Production" height="20" align="absmiddle"> <a href="#r2"><img src="https://img.shields.io/badge/Task-R2-706779?style=flat&amp;labelColor=575361" alt="R2" height="20" align="absmiddle"></a> <a href="https://zrrraa.github.io/Awesome-AI-Assisted-Semiconductor-Manufacturing/explore.html?stage=L2"><img src="https://img.shields.io/badge/L2-Prediction-705697?style=flat&amp;labelColor=575361" alt="L2 Prediction" height="20" align="absmiddle"></a> <a href="https://zrrraa.github.io/Awesome-AI-Assisted-Semiconductor-Manufacturing/explore.html?stage=L4"><img src="https://img.shields.io/badge/L4-Planning-965d72?style=flat&amp;labelColor=575361" alt="L4 Planning" height="20" align="absmiddle"></a>
 
-- <a id="sood2024212cc"></a>***Supporting Fab Operations Using Multi-Agent Reinforcement Learning*** <img src="https://img.shields.io/badge/ASMC-2024-74658C?style=flat&amp;labelColor=575361" alt="ASMC24" height="20" align="absmiddle" title="2024 35th Annual SEMI Advanced Semiconductor Manufacturing Conference (ASMC)"><br>
+- <a id="sood2024212cc"></a>***Supporting Fab Operations Using Multi-Agent Reinforcement Learning*** <img src="https://img.shields.io/badge/ASMC-2024-74658C?style=flat&amp;labelColor=575361" alt="ASMC24" height="20" align="absmiddle" title="2024 SEMI Advanced Semiconductor Manufacturing Conference (ASMC)"><br>
   <sub>Ishaan Sood, Abhinav Kaushik, Tom Bulgerin, Prashant Kumar, Subham Rath, …</sub>
 
   <details><summary>Show all 9 authors</summary>
 
-  <sub>Ishaan Sood, Abhinav Kaushik, Tom Bulgerin, Prashant Kumar, Subham Rath, Abdelhak Khemiri, Johnny Chang, Sam Hsu, Jeroen Bedorf</sub>
+  <sub>Ishaan Sood, Abhinav Kaushik, Tom Bulgerin, Prashant Kumar, Subham Rath, Abdelhak Khemiri, Johnny Chang, Sam Hsu, Jeroen Bédorf</sub>
 
   </details>
 
@@ -124,7 +124,7 @@ Papers are listed newest first within each task.
   <img src="https://img.shields.io/badge/M4-Production-347d94?style=flat&amp;labelColor=575361" alt="M4 Production" height="20" align="absmiddle"> <a href="#r2"><img src="https://img.shields.io/badge/Task-R2-706779?style=flat&amp;labelColor=575361" alt="R2" height="20" align="absmiddle"></a> <a href="https://zrrraa.github.io/Awesome-AI-Assisted-Semiconductor-Manufacturing/explore.html?stage=L4"><img src="https://img.shields.io/badge/L4-Planning-965d72?style=flat&amp;labelColor=575361" alt="L4 Planning" height="20" align="absmiddle"></a>
 
 - <a id="tassel202378b79"></a>***Semiconductor Fab Scheduling with Self-Supervised and Reinforcement Learning*** <img src="https://img.shields.io/badge/WSC-2023-74658C?style=flat&amp;labelColor=575361" alt="WSC23" height="20" align="absmiddle" title="2023 Winter Simulation Conference (WSC)"><br>
-  <sub>Pierre Tassel, Benjamin Kovacs, Martin Gebser, Konstantin Schekotihin, Patrick Stockermann, Georg Seidel</sub>
+  <sub>Pierre Tassel, Benjamin Kovács, Martin Gebser, Konstantin Schekotihin, Patrick Stöckermann, Georg Seidel</sub>
 
   <a href="https://doi.org/10.1109/wsc60868.2023.10407747"><img src="https://img.shields.io/badge/%E2%86%97-Paper-526DAB?style=flat&amp;labelColor=575361" alt="Paper" height="20" align="absmiddle"></a> &nbsp; <a href="https://arxiv.org/abs/2302.07162"><img src="https://img.shields.io/badge/arXiv-B31B1B?style=flat&amp;labelColor=575361&amp;logo=arxiv&amp;logoColor=white" alt="arXiv" height="20" align="absmiddle"></a> &nbsp; <a href="https://github.com/ingambe/RL4SemiconductorFabSched"><img src="https://img.shields.io/badge/GitHub-181717?style=flat&amp;labelColor=575361&amp;logo=github&amp;logoColor=white" alt="GitHub" height="20" align="absmiddle"></a><br>
   <img src="https://img.shields.io/badge/M4-Production-347d94?style=flat&amp;labelColor=575361" alt="M4 Production" height="20" align="absmiddle"> <a href="#r2"><img src="https://img.shields.io/badge/Task-R2-706779?style=flat&amp;labelColor=575361" alt="R2" height="20" align="absmiddle"></a> <a href="https://zrrraa.github.io/Awesome-AI-Assisted-Semiconductor-Manufacturing/explore.html?stage=L4"><img src="https://img.shields.io/badge/L4-Planning-965d72?style=flat&amp;labelColor=575361" alt="L4 Planning" height="20" align="absmiddle"></a> <a href="https://zrrraa.github.io/Awesome-AI-Assisted-Semiconductor-Manufacturing/explore.html?stage=L5"><img src="https://img.shields.io/badge/L5-Autonomy-507b5e?style=flat&amp;labelColor=575361" alt="L5 Autonomy" height="20" align="absmiddle"></a>
@@ -136,18 +136,18 @@ Papers are listed newest first within each task.
   <img src="https://img.shields.io/badge/M4-Production-347d94?style=flat&amp;labelColor=575361" alt="M4 Production" height="20" align="absmiddle"> <a href="#r2"><img src="https://img.shields.io/badge/Task-R2-706779?style=flat&amp;labelColor=575361" alt="R2" height="20" align="absmiddle"></a> <a href="https://zrrraa.github.io/Awesome-AI-Assisted-Semiconductor-Manufacturing/explore.html?stage=L4"><img src="https://img.shields.io/badge/L4-Planning-965d72?style=flat&amp;labelColor=575361" alt="L4 Planning" height="20" align="absmiddle"></a> <a href="https://zrrraa.github.io/Awesome-AI-Assisted-Semiconductor-Manufacturing/explore.html?stage=L5"><img src="https://img.shields.io/badge/L5-Autonomy-507b5e?style=flat&amp;labelColor=575361" alt="L5 Autonomy" height="20" align="absmiddle"></a>
 
 - <a id="kopp2020cqt"></a>***Integrating Critical Queue Time Constraints Into SMT2020 Simulation Models*** <img src="https://img.shields.io/badge/WSC-2020-74658C?style=flat&amp;labelColor=575361" alt="WSC20" height="20" align="absmiddle" title="2020 Winter Simulation Conference (WSC)"><br>
-  <sub>Denny Kopp, Michael Hassoun, Adar Kalir, Lars Monch</sub>
+  <sub>Denny Kopp, Michael Hassoun, Adar Kalir, Lars Mönch</sub>
 
   <a href="https://doi.org/10.1109/WSC48552.2020.9383889"><img src="https://img.shields.io/badge/%E2%86%97-Paper-526DAB?style=flat&amp;labelColor=575361" alt="Paper" height="20" align="absmiddle"></a><br>
   <img src="https://img.shields.io/badge/M4-Production-347d94?style=flat&amp;labelColor=575361" alt="M4 Production" height="20" align="absmiddle"> <a href="#r2"><img src="https://img.shields.io/badge/Task-R2-706779?style=flat&amp;labelColor=575361" alt="R2" height="20" align="absmiddle"></a> <a href="https://zrrraa.github.io/Awesome-AI-Assisted-Semiconductor-Manufacturing/explore.html?stage=L4"><img src="https://img.shields.io/badge/L4-Planning-965d72?style=flat&amp;labelColor=575361" alt="L4 Planning" height="20" align="absmiddle"></a> <a href="https://zrrraa.github.io/Awesome-AI-Assisted-Semiconductor-Manufacturing/explore.html?stage=L5"><img src="https://img.shields.io/badge/L5-Autonomy-507b5e?style=flat&amp;labelColor=575361" alt="L5 Autonomy" height="20" align="absmiddle"></a>
 
 - <a id="kopp2020smt"></a>***SMT2020—A Semiconductor Manufacturing Testbed*** <img src="https://img.shields.io/badge/IEEE%20TSM-2020-74658C?style=flat&amp;labelColor=575361" alt="IEEE TSM20" height="20" align="absmiddle" title="IEEE Transactions on Semiconductor Manufacturing"><br>
-  <sub>Denny Kopp, Michael Hassoun, Adar Kalir, Lars Monch</sub>
+  <sub>Denny Kopp, Michael Hassoun, Adar Kalir, Lars Mönch</sub>
 
   <a href="https://doi.org/10.1109/TSM.2020.3001933"><img src="https://img.shields.io/badge/%E2%86%97-Paper-526DAB?style=flat&amp;labelColor=575361" alt="Paper" height="20" align="absmiddle"></a><br>
   <img src="https://img.shields.io/badge/M4-Production-347d94?style=flat&amp;labelColor=575361" alt="M4 Production" height="20" align="absmiddle"> <a href="#r2"><img src="https://img.shields.io/badge/Task-R2-706779?style=flat&amp;labelColor=575361" alt="R2" height="20" align="absmiddle"></a> <img src="https://img.shields.io/badge/Research-testbed-65558d?style=flat&amp;labelColor=575361" alt="Research testbed" height="20" align="absmiddle">
 
-- <a id="waschneck201839410"></a>***Deep Reinforcement Learning for Semiconductor Production Scheduling*** <img src="https://img.shields.io/badge/ASMC-2018-74658C?style=flat&amp;labelColor=575361" alt="ASMC18" height="20" align="absmiddle" title="2018 29th Annual SEMI Advanced Semiconductor Manufacturing Conference (ASMC)"><br>
+- <a id="waschneck201839410"></a>***Deep Reinforcement Learning for Semiconductor Production Scheduling*** <img src="https://img.shields.io/badge/ASMC-2018-74658C?style=flat&amp;labelColor=575361" alt="ASMC18" height="20" align="absmiddle" title="2018 SEMI Advanced Semiconductor Manufacturing Conference (ASMC)"><br>
   <sub>Bernd Waschneck, Andre Reichstaller, Lenz Belzner, Thomas Altenmuller, Thomas Bauernhansl, Alexander Knapp, Andreas Kyek</sub>
 
   <a href="https://doi.org/10.1109/asmc.2018.8373191"><img src="https://img.shields.io/badge/%E2%86%97-Paper-526DAB?style=flat&amp;labelColor=575361" alt="Paper" height="20" align="absmiddle"></a><br>
@@ -232,7 +232,7 @@ Papers are listed newest first within each task.
 > Where is production constrained, and what factory state explains the delay?
 
 - <a id="behrendt2026d5585"></a>***Real-to-Sim: Automatic Simulation Model Generation for a Digital Twin in Semiconductor Manufacturing*** <img src="https://img.shields.io/badge/JIM-2026-74658C?style=flat&amp;labelColor=575361" alt="JIM26" height="20" align="absmiddle" title="Journal of Intelligent Manufacturing"><br>
-  <sub>Sebastian Behrendt, Thomas Altenmuller, Marvin Carl May, Andreas Kuhnle, Gisela Lanza</sub>
+  <sub>Sebastian Behrendt, Thomas Altenmüller, Marvin Carl May, Andreas Kuhnle, Gisela Lanza</sub>
 
   <a href="https://doi.org/10.1007/s10845-025-02572-x"><img src="https://img.shields.io/badge/%E2%86%97-Paper-526DAB?style=flat&amp;labelColor=575361" alt="Paper" height="20" align="absmiddle"></a><br>
   <img src="https://img.shields.io/badge/M4-Production-347d94?style=flat&amp;labelColor=575361" alt="M4 Production" height="20" align="absmiddle"> <a href="#r4"><img src="https://img.shields.io/badge/Task-R4-706779?style=flat&amp;labelColor=575361" alt="R4" height="20" align="absmiddle"></a> <a href="https://zrrraa.github.io/Awesome-AI-Assisted-Semiconductor-Manufacturing/explore.html?stage=L2"><img src="https://img.shields.io/badge/L2-Prediction-705697?style=flat&amp;labelColor=575361" alt="L2 Prediction" height="20" align="absmiddle"></a>
@@ -261,7 +261,7 @@ Papers are listed newest first within each task.
   <a href="https://doi.org/10.1007/s10696-023-09501-1"><img src="https://img.shields.io/badge/%E2%86%97-Paper-526DAB?style=flat&amp;labelColor=575361" alt="Paper" height="20" align="absmiddle"></a><br>
   <img src="https://img.shields.io/badge/M4-Production-347d94?style=flat&amp;labelColor=575361" alt="M4 Production" height="20" align="absmiddle"> <a href="#r4"><img src="https://img.shields.io/badge/Task-R4-706779?style=flat&amp;labelColor=575361" alt="R4" height="20" align="absmiddle"></a> <a href="https://zrrraa.github.io/Awesome-AI-Assisted-Semiconductor-Manufacturing/explore.html?stage=L2"><img src="https://img.shields.io/badge/L2-Prediction-705697?style=flat&amp;labelColor=575361" alt="L2 Prediction" height="20" align="absmiddle"></a>
 
-- <a id="kovacs202260e51"></a>***A Customizable Simulator for Artificial Intelligence Research to Schedule Semiconductor Fabs*** <img src="https://img.shields.io/badge/ASMC-2022-74658C?style=flat&amp;labelColor=575361" alt="ASMC22" height="20" align="absmiddle" title="2022 33rd Annual SEMI Advanced Semiconductor Manufacturing Conference (ASMC)"><br>
+- <a id="kovacs202260e51"></a>***A Customizable Simulator for Artificial Intelligence Research to Schedule Semiconductor Fabs*** <img src="https://img.shields.io/badge/ASMC-2022-74658C?style=flat&amp;labelColor=575361" alt="ASMC22" height="20" align="absmiddle" title="2022 SEMI Advanced Semiconductor Manufacturing Conference (ASMC)"><br>
   <sub>Benjamin Kovacs, Pierre Tassel, Ramsha Ali, Mohammed El-Kholany, Martin Gebser, Georg Seidel</sub>
 
   <a href="https://doi.org/10.1109/asmc54647.2022.9792520"><img src="https://img.shields.io/badge/%E2%86%97-Paper-526DAB?style=flat&amp;labelColor=575361" alt="Paper" height="20" align="absmiddle"></a> &nbsp; <a href="https://github.com/prosysscience/PySCFabSim-release"><img src="https://img.shields.io/badge/GitHub-181717?style=flat&amp;labelColor=575361&amp;logo=github&amp;logoColor=white" alt="GitHub" height="20" align="absmiddle"></a><br>

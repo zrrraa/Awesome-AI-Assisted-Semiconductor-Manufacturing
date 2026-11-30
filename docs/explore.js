@@ -270,7 +270,7 @@
     $("#library-title").textContent = task
       ? task.id + " · " + task.title
       : state.scope
-        ? "AI for " + state.scope
+        ? "AI for " + state.scope[0].toUpperCase() + state.scope.slice(1)
         : state.stage
           ? stages[state.stage] || "Research testbeds"
           : "Explore the literature.";
@@ -288,7 +288,7 @@
       (task
         ? task.id + " · " + task.title
         : state.scope
-          ? "AI for " + state.scope
+          ? "AI for " + state.scope[0].toUpperCase() + state.scope.slice(1)
           : "Paper library") + " · AI × Manufacturing";
     document
       .querySelectorAll("[data-filter-stage]")

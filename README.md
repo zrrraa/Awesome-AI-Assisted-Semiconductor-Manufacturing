@@ -16,7 +16,7 @@
   <a href="https://zrrraa.github.io/Awesome-AI-Assisted-Semiconductor-Manufacturing/"><img src="https://img.shields.io/badge/PROJECT_PAGE-EXPLORE_THE_COLLECTION_%E2%86%97-6B4FA0?style=for-the-badge&amp;labelColor=393044" height="28" alt="Visit the interactive Project page"></a>
 </p>
 
-<p align="center"><img src="docs/assets/overview-b17719ba.jpg" width="1000" alt="Fig. 1. Five manufacturing scopes and nineteen tasks, connected with five AI stages from Perception to Autonomy."></p>
+<p align="center"><img src="docs/assets/overview-e1028120.jpg" width="1000" alt="Fig. 1. Five manufacturing scopes and 19 tasks, connected with five AI stages from Perception to Autonomy."></p>
 
 <p align="center">
   <a href="#papers"><b>Browse by task</b></a> &nbsp; · &nbsp;

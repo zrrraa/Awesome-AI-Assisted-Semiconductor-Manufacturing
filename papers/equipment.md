@@ -4,7 +4,7 @@
 
 <p><a href="artifacts.md">Artifacts</a> &nbsp; / &nbsp; <a href="processes.md">Processes</a> &nbsp; / &nbsp; <b>Equipment</b> &nbsp; / &nbsp; <a href="production.md">Production</a> &nbsp; / &nbsp; <a href="fabs.md">Fabs</a></p>
 
-The tools and chambers that carry out operations, including their health, maintenance and readiness.
+The tools and chambers that carry out operations, including their health, maintenance, and readiness.
 
 Papers are listed newest first within each task.
 
@@ -20,7 +20,7 @@ Papers are listed newest first within each task.
 
 > Is a tool faulty, and which fault explains its signals?
 
-- <a id="lee2026423c6"></a>***AI-Powered Electrostatic Chuck Arcing Prediction Model in Dry Etch Chambers*** <img src="https://img.shields.io/badge/ASMC-2026-74658C?style=flat&amp;labelColor=575361" alt="ASMC26" height="20" align="absmiddle" title="2026 37th Annual SEMI Advanced Semiconductor Manufacturing Conference (ASMC)"><br>
+- <a id="lee2026423c6"></a>***AI-Powered Electrostatic Chuck Arcing Prediction Model in Dry Etch Chambers*** <img src="https://img.shields.io/badge/ASMC-2026-74658C?style=flat&amp;labelColor=575361" alt="ASMC26" height="20" align="absmiddle" title="2026 SEMI Advanced Semiconductor Manufacturing Conference (ASMC)"><br>
   <sub>Chia Yu Lee, Canta Tsai, Mars Yang, Hao Hsien Tsai, Wei Tzu Lin</sub>
 
   <a href="https://doi.org/10.1109/asmc69324.2026.11551234"><img src="https://img.shields.io/badge/%E2%86%97-Paper-526DAB?style=flat&amp;labelColor=575361" alt="Paper" height="20" align="absmiddle"></a><br>
@@ -38,7 +38,7 @@ Papers are listed newest first within each task.
   <a href="https://doi.org/10.1093/jcde/qwaf058"><img src="https://img.shields.io/badge/%E2%86%97-Paper-526DAB?style=flat&amp;labelColor=575361" alt="Paper" height="20" align="absmiddle"></a><br>
   <img src="https://img.shields.io/badge/M3-Equipment-af6535?style=flat&amp;labelColor=575361" alt="M3 Equipment" height="20" align="absmiddle"> <a href="#e1"><img src="https://img.shields.io/badge/Task-E1-706779?style=flat&amp;labelColor=575361" alt="E1" height="20" align="absmiddle"></a> <a href="https://zrrraa.github.io/Awesome-AI-Assisted-Semiconductor-Manufacturing/explore.html?stage=L1"><img src="https://img.shields.io/badge/L1-Perception-387288?style=flat&amp;labelColor=575361" alt="L1 Perception" height="20" align="absmiddle"></a>
 
-- <a id="tsai2025ef896"></a>***Reducing Wafer Scraps with AI: Detecting Hidden Damage in Vacuum Chambers*** <img src="https://img.shields.io/badge/ASMC-2025-74658C?style=flat&amp;labelColor=575361" alt="ASMC25" height="20" align="absmiddle" title="2025 36th Annual SEMI Advanced Semiconductor Manufacturing Conference (ASMC)"><br>
+- <a id="tsai2025ef896"></a>***Reducing Wafer Scraps with AI: Detecting Hidden Damage in Vacuum Chambers*** <img src="https://img.shields.io/badge/ASMC-2025-74658C?style=flat&amp;labelColor=575361" alt="ASMC25" height="20" align="absmiddle" title="2025 SEMI Advanced Semiconductor Manufacturing Conference (ASMC)"><br>
   <sub>Canta Tsai, Sam Lin, Rem Chang, Chia-Yu Lee, Andrew Yoo, Cheng-Ying Wu, Chia-Chun Hsieh</sub>
 
   <a href="https://doi.org/10.1109/asmc64512.2025.11010715"><img src="https://img.shields.io/badge/%E2%86%97-Paper-526DAB?style=flat&amp;labelColor=575361" alt="Paper" height="20" align="absmiddle"></a><br>
@@ -92,13 +92,13 @@ Papers are listed newest first within each task.
 
 > When is a tool likely to fail, and when should it be maintained?
 
-- <a id="siswandi2026dd47c"></a>***Interpretable Machine Learning for Predicting Lifetime of High-Value Parts in Etch Processes*** <img src="https://img.shields.io/badge/ASMC-2026-74658C?style=flat&amp;labelColor=575361" alt="ASMC26" height="20" align="absmiddle" title="2026 37th Annual SEMI Advanced Semiconductor Manufacturing Conference (ASMC)"><br>
+- <a id="siswandi2026dd47c"></a>***Interpretable Machine Learning for Predicting Lifetime of High-Value Parts in Etch Processes*** <img src="https://img.shields.io/badge/ASMC-2026-74658C?style=flat&amp;labelColor=575361" alt="ASMC26" height="20" align="absmiddle" title="2026 SEMI Advanced Semiconductor Manufacturing Conference (ASMC)"><br>
   <sub>Kevin Siswandi, Raeann Lim Rui Han, Yulia Wunyuti, Kin Wai Tang</sub>
 
   <a href="https://doi.org/10.1109/asmc69324.2026.11551258"><img src="https://img.shields.io/badge/%E2%86%97-Paper-526DAB?style=flat&amp;labelColor=575361" alt="Paper" height="20" align="absmiddle"></a><br>
   <img src="https://img.shields.io/badge/M3-Equipment-af6535?style=flat&amp;labelColor=575361" alt="M3 Equipment" height="20" align="absmiddle"> <a href="#e2"><img src="https://img.shields.io/badge/Task-E2-706779?style=flat&amp;labelColor=575361" alt="E2" height="20" align="absmiddle"></a> <a href="https://zrrraa.github.io/Awesome-AI-Assisted-Semiconductor-Manufacturing/explore.html?stage=L1"><img src="https://img.shields.io/badge/L1-Perception-387288?style=flat&amp;labelColor=575361" alt="L1 Perception" height="20" align="absmiddle"></a> <a href="https://zrrraa.github.io/Awesome-AI-Assisted-Semiconductor-Manufacturing/explore.html?stage=L2"><img src="https://img.shields.io/badge/L2-Prediction-705697?style=flat&amp;labelColor=575361" alt="L2 Prediction" height="20" align="absmiddle"></a>
 
-- <a id="wright2025f54b8"></a>***A Tool Grouping-Based Approach to Remaining Useful Life Prediction for Predictive Maintenance in Semiconductor Manufacturing*** <img src="https://img.shields.io/badge/ASMC-2025-74658C?style=flat&amp;labelColor=575361" alt="ASMC25" height="20" align="absmiddle" title="2025 36th Annual SEMI Advanced Semiconductor Manufacturing Conference (ASMC)"><br>
+- <a id="wright2025f54b8"></a>***A Tool Grouping-Based Approach to Remaining Useful Life Prediction for Predictive Maintenance in Semiconductor Manufacturing*** <img src="https://img.shields.io/badge/ASMC-2025-74658C?style=flat&amp;labelColor=575361" alt="ASMC25" height="20" align="absmiddle" title="2025 SEMI Advanced Semiconductor Manufacturing Conference (ASMC)"><br>
   <sub>Tori Wright, Madelyn Upthegrove, Sean Mondesire</sub>
 
   <a href="https://doi.org/10.1109/asmc64512.2025.11010451"><img src="https://img.shields.io/badge/%E2%86%97-Paper-526DAB?style=flat&amp;labelColor=575361" alt="Paper" height="20" align="absmiddle"></a><br>
@@ -164,13 +164,13 @@ Papers are listed newest first within each task.
 
 > Is a tool or chamber ready for a specified manufacturing operation?
 
-- <a id="kotcher2025bd3ec"></a>***Implementation &amp; Application of Coherent Control Systems: Digital Twin (High-Frequency Open Loop) with R2R (Low-Frequency Closed Loop)*** <img src="https://img.shields.io/badge/ASMC-2025-74658C?style=flat&amp;labelColor=575361" alt="ASMC25" height="20" align="absmiddle" title="2025 36th Annual SEMI Advanced Semiconductor Manufacturing Conference (ASMC)"><br>
+- <a id="kotcher2025bd3ec"></a>***Implementation &amp; Application of Coherent Control Systems: Digital Twin (High-Frequency Open Loop) with R2R (Low-Frequency Closed Loop)*** <img src="https://img.shields.io/badge/ASMC-2025-74658C?style=flat&amp;labelColor=575361" alt="ASMC25" height="20" align="absmiddle" title="2025 SEMI Advanced Semiconductor Manufacturing Conference (ASMC)"><br>
   <sub>Pratik C. Kotcher, Kasturi Sarang, Miller Allen, Siva Dhandapani</sub>
 
   <a href="https://doi.org/10.1109/asmc64512.2025.11010422"><img src="https://img.shields.io/badge/%E2%86%97-Paper-526DAB?style=flat&amp;labelColor=575361" alt="Paper" height="20" align="absmiddle"></a><br>
   <img src="https://img.shields.io/badge/M3-Equipment-af6535?style=flat&amp;labelColor=575361" alt="M3 Equipment" height="20" align="absmiddle"> <a href="#e3"><img src="https://img.shields.io/badge/Task-E3-706779?style=flat&amp;labelColor=575361" alt="E3" height="20" align="absmiddle"></a> <a href="https://zrrraa.github.io/Awesome-AI-Assisted-Semiconductor-Manufacturing/explore.html?stage=L2"><img src="https://img.shields.io/badge/L2-Prediction-705697?style=flat&amp;labelColor=575361" alt="L2 Prediction" height="20" align="absmiddle"></a> <a href="https://zrrraa.github.io/Awesome-AI-Assisted-Semiconductor-Manufacturing/explore.html?stage=L4"><img src="https://img.shields.io/badge/L4-Planning-965d72?style=flat&amp;labelColor=575361" alt="L4 Planning" height="20" align="absmiddle"></a> <a href="https://zrrraa.github.io/Awesome-AI-Assisted-Semiconductor-Manufacturing/explore.html?stage=L5"><img src="https://img.shields.io/badge/L5-Autonomy-507b5e?style=flat&amp;labelColor=575361" alt="L5 Autonomy" height="20" align="absmiddle"></a>
 
-- <a id="pitz202483362"></a>***Accelerating Chamber-to-Chamber Matching Using AI*** <img src="https://img.shields.io/badge/ASMC-2024-74658C?style=flat&amp;labelColor=575361" alt="ASMC24" height="20" align="absmiddle" title="2024 35th Annual SEMI Advanced Semiconductor Manufacturing Conference (ASMC)"><br>
+- <a id="pitz202483362"></a>***Accelerating Chamber-to-Chamber Matching Using AI*** <img src="https://img.shields.io/badge/ASMC-2024-74658C?style=flat&amp;labelColor=575361" alt="ASMC24" height="20" align="absmiddle" title="2024 SEMI Advanced Semiconductor Manufacturing Conference (ASMC)"><br>
   <sub>Emil Pitz, Leandro Medina, Meghali Chopra</sub>
 
   <a href="https://doi.org/10.1109/asmc61125.2024.10545362"><img src="https://img.shields.io/badge/%E2%86%97-Paper-526DAB?style=flat&amp;labelColor=575361" alt="Paper" height="20" align="absmiddle"></a><br>
@@ -182,7 +182,7 @@ Papers are listed newest first within each task.
   <a href="https://doi.org/10.1109/tsm.2022.3222475"><img src="https://img.shields.io/badge/%E2%86%97-Paper-526DAB?style=flat&amp;labelColor=575361" alt="Paper" height="20" align="absmiddle"></a><br>
   <img src="https://img.shields.io/badge/M3-Equipment-af6535?style=flat&amp;labelColor=575361" alt="M3 Equipment" height="20" align="absmiddle"> <a href="#e3"><img src="https://img.shields.io/badge/Task-E3-706779?style=flat&amp;labelColor=575361" alt="E3" height="20" align="absmiddle"></a> <a href="https://zrrraa.github.io/Awesome-AI-Assisted-Semiconductor-Manufacturing/explore.html?stage=L1"><img src="https://img.shields.io/badge/L1-Perception-387288?style=flat&amp;labelColor=575361" alt="L1 Perception" height="20" align="absmiddle"></a>
 
-- <a id="moyne2014chambermatching"></a>***Chamber matching across multiple dimensions utilizing predictive maintenance, equipment health monitoring, virtual metrology and run-to-run control*** <img src="https://img.shields.io/badge/ASMC-2014-74658C?style=flat&amp;labelColor=575361" alt="ASMC14" height="20" align="absmiddle" title="25th Annual SEMI Advanced Semiconductor Manufacturing Conference (ASMC 2014)"><br>
+- <a id="moyne2014chambermatching"></a>***Chamber matching across multiple dimensions utilizing predictive maintenance, equipment health monitoring, virtual metrology and run-to-run control*** <img src="https://img.shields.io/badge/ASMC-2014-74658C?style=flat&amp;labelColor=575361" alt="ASMC14" height="20" align="absmiddle" title="2014 SEMI Advanced Semiconductor Manufacturing Conference (ASMC)"><br>
   <sub>James Moyne, Manjunath Yedatore, Jimmy Iskandar, Parris Hawkins, John Scoville</sub>
 
   <a href="https://doi.org/10.1109/ASMC.2014.6846983"><img src="https://img.shields.io/badge/%E2%86%97-Paper-526DAB?style=flat&amp;labelColor=575361" alt="Paper" height="20" align="absmiddle"></a><br>

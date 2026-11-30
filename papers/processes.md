@@ -4,7 +4,7 @@
 
 <p><a href="artifacts.md">Artifacts</a> &nbsp; / &nbsp; <b>Processes</b> &nbsp; / &nbsp; <a href="equipment.md">Equipment</a> &nbsp; / &nbsp; <a href="production.md">Production</a> &nbsp; / &nbsp; <a href="fabs.md">Fabs</a></p>
 
-Manufacturing operations: monitoring their progress, estimating results and choosing or adjusting settings.
+Manufacturing operations: monitoring their progress, estimating results, and choosing or adjusting settings.
 
 Papers are listed newest first within each task.
 
@@ -226,11 +226,11 @@ Papers are listed newest first within each task.
   <img src="https://img.shields.io/badge/M2-Processes-527545?style=flat&amp;labelColor=575361" alt="M2 Processes" height="20" align="absmiddle"> <a href="#p2"><img src="https://img.shields.io/badge/Task-P2-706779?style=flat&amp;labelColor=575361" alt="P2" height="20" align="absmiddle"></a> <a href="https://zrrraa.github.io/Awesome-AI-Assisted-Semiconductor-Manufacturing/explore.html?stage=L2"><img src="https://img.shields.io/badge/L2-Prediction-705697?style=flat&amp;labelColor=575361" alt="L2 Prediction" height="20" align="absmiddle"></a>
 
 - <a id="purwins2014regression"></a>***Regression Methods for Virtual Metrology of Layer Thickness in Chemical Vapor Deposition*** <img src="https://img.shields.io/badge/IEEE%20TMECH-2014-74658C?style=flat&amp;labelColor=575361" alt="IEEE TMECH14" height="20" align="absmiddle" title="IEEE/ASME Transactions on Mechatronics"><br>
-  <sub>Hendrik Purwins, Bernd Barak, Ahmed Nagi, Reiner Engel, Uwe Hockele, …</sub>
+  <sub>Hendrik Purwins, Bernd Barak, Ahmed Nagi, Reiner Engel, Uwe Höckele, …</sub>
 
   <details><summary>Show all 10 authors</summary>
 
-  <sub>Hendrik Purwins, Bernd Barak, Ahmed Nagi, Reiner Engel, Uwe Hockele, Andreas Kyek, Srikanth Cherla, Benjamin Lenz, Gunter Pfeifer, Kurt Weinzierl</sub>
+  <sub>Hendrik Purwins, Bernd Barak, Ahmed Nagi, Reiner Engel, Uwe Höckele, Andreas Kyek, Srikanth Cherla, Benjamin Lenz, Gunter Pfeifer, Kurt Weinzierl</sub>
 
   </details>
 
@@ -345,8 +345,8 @@ Papers are listed newest first within each task.
   <a href="https://doi.org/10.1038/s41586-023-05773-7"><img src="https://img.shields.io/badge/%E2%86%97-Paper-526DAB?style=flat&amp;labelColor=575361" alt="Paper" height="20" align="absmiddle"></a><br>
   <img src="https://img.shields.io/badge/M2-Processes-527545?style=flat&amp;labelColor=575361" alt="M2 Processes" height="20" align="absmiddle"> <a href="#p3"><img src="https://img.shields.io/badge/Task-P3-706779?style=flat&amp;labelColor=575361" alt="P3" height="20" align="absmiddle"></a> <a href="https://zrrraa.github.io/Awesome-AI-Assisted-Semiconductor-Manufacturing/explore.html?stage=L2"><img src="https://img.shields.io/badge/L2-Prediction-705697?style=flat&amp;labelColor=575361" alt="L2 Prediction" height="20" align="absmiddle"></a> <a href="https://zrrraa.github.io/Awesome-AI-Assisted-Semiconductor-Manufacturing/explore.html?stage=L4"><img src="https://img.shields.io/badge/L4-Planning-965d72?style=flat&amp;labelColor=575361" alt="L4 Planning" height="20" align="absmiddle"></a>
 
-- <a id="li2022atomisticprocess"></a>***Towards accurate and efficient process simulations based on atomistic and neural network approaches*** <img src="https://img.shields.io/badge/IEDM-2022-74658C?style=flat&amp;labelColor=575361" alt="IEDM22" height="20" align="absmiddle" title="2022 International Electron Devices Meeting (IEDM)"><br>
-  <sub>L. Li, M. Agrawal, S. Y. Yeh, K. T. Lam, J. Wu, B. Magyari-Kope</sub>
+- <a id="li2022atomisticprocess"></a>***Towards accurate and efficient process simulations based on atomistic and neural network approaches*** <img src="https://img.shields.io/badge/IEDM-2022-74658C?style=flat&amp;labelColor=575361" alt="IEDM22" height="20" align="absmiddle" title="2022 IEEE International Electron Devices Meeting (IEDM)"><br>
+  <sub>L. Li, M. Agrawal, S. Y. Yeh, K. T. Lam, J. Wu, B. Magyari-Köpe</sub>
 
   <a href="https://doi.org/10.1109/iedm45625.2022.10019371"><img src="https://img.shields.io/badge/%E2%86%97-Paper-526DAB?style=flat&amp;labelColor=575361" alt="Paper" height="20" align="absmiddle"></a><br>
   <img src="https://img.shields.io/badge/M2-Processes-527545?style=flat&amp;labelColor=575361" alt="M2 Processes" height="20" align="absmiddle"> <a href="#p3"><img src="https://img.shields.io/badge/Task-P3-706779?style=flat&amp;labelColor=575361" alt="P3" height="20" align="absmiddle"></a> <a href="https://zrrraa.github.io/Awesome-AI-Assisted-Semiconductor-Manufacturing/explore.html?stage=L2"><img src="https://img.shields.io/badge/L2-Prediction-705697?style=flat&amp;labelColor=575361" alt="L2 Prediction" height="20" align="absmiddle"></a>

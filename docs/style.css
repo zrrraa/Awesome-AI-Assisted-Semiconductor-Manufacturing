@@ -3398,7 +3398,7 @@ span.resource-icon {
   overflow: visible;
 }
 .year-bar { min-width: 0; height: var(--chart-plot); padding: 0; }
-.year-bar .year-value { bottom: calc(var(--share) * var(--chart-plot) + 6px); }
+.year-bar .year-value { bottom: calc(var(--share) * var(--chart-plot) + 6px); color: #fff8dd; font-weight: 700; }
 .year-bar .year-label { bottom: -24px; }
 .year-segment { flex: var(--segment-share) 1 0; }
 .map-peek-icons svg { width: 61px; height: 69px; mix-blend-mode: multiply; }
@@ -3498,4 +3498,10 @@ span.resource-icon {
   .news-records { grid-column: 1; }
   .journey-note { align-items: start; gap: 16px; flex-wrap: wrap; }
   .journey-note p { max-width: none; }
+}
+
+.bibtex-sign::after { content: '+'; }
+details[open] > summary .bibtex-sign::after { content: '−'; }
+@media (max-width: 640px) {
+  .map-sticker { display: none; }
 }
