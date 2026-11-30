@@ -24,16 +24,21 @@
   <a href="RESOURCES.md">Datasets &amp; code</a>
 </p>
 
-The reading collection covers the survey’s 257 manufacturing studies. The [15 background references](data/background.bib) are listed separately. The [Figure 4 index](data/figure4-index.csv) links all 114 timeline labels to the cited publications.
+## Survey snapshot
+
+[Figure 3 study assignments](https://github.com/zrrraa/Awesome-AI-Assisted-Semiconductor-Manufacturing/blob/survey-2026-12-01/docs/assets/reviewed-studies.csv) · [Figure 4 timeline index](https://github.com/zrrraa/Awesome-AI-Assisted-Semiconductor-Manufacturing/blob/survey-2026-12-01/data/figure4-index.csv) · [15 background references](https://github.com/zrrraa/Awesome-AI-Assisted-Semiconductor-Manufacturing/blob/survey-2026-12-01/data/background.bib)
+
+The 257 manufacturing studies each contribute once to their scope total in Figure 3. A study may address several AI stages. The table gives both the task where the study is discussed and the scope used in the figure. The timeline index identifies the publications behind all 114 labels.
 
 ## 💡 About
 
-How can AI move from recognizing a defect to coordinating a factory? Semiconductor manufacturing connects processes, equipment and production decisions, so progress in one task matters through its effects on the others. Our survey and companion collection trace this path **from Perception to Autonomy**, helping readers understand where AI is useful, what each task requires and how decisions shape manufacturing outcomes.
+How can AI move from recognizing a defect to coordinating a factory? Semiconductor manufacturing connects processes, equipment, and production decisions, so progress in one task matters through its effects on the others. Our survey and companion collection trace this path **from Perception to Autonomy**, helping readers understand where AI is useful, what each task requires, and how decisions shape manufacturing outcomes.
 
 <a id="news"></a>
 
 ## 🔥 News
 
+- **2026-12-01** — The survey snapshot is available with study-level stage assignments and a publication index for the timeline.
 - **2026-10-10** — Our project page is live! Explore the collection by manufacturing task and AI stage.
 - **2026-10-08** — We released the paper collection for our survey.
 
@@ -67,17 +72,17 @@ Five AI stages describe AI’s growing role in manufacturing: recognizing patter
 
 ## 🧭 Explore by manufacturing task
 
-Choose a manufacturing question and follow its research. Each entry includes the venue, authors, paper and resource links, and its manufacturing scope, task and AI stages. Conference and journal papers link to related publications. A separate **Trends: Counted with …** badge identifies entries grouped into one study for statistics.
+Choose a manufacturing question and follow its research. Each entry includes the venue, authors, paper and resource links, and its manufacturing scope, task, and AI stages. Conference and journal papers link to related publications. A separate **Trends: Counted with …** badge identifies entries grouped into one study for statistics.
 
 <table>
 <tr>
 <td valign="top" width="33%"><img src="docs/assets/icons/artifact_wide.png" height="66" alt=""><h3><a href="papers/artifacts.md">M1 · Artifacts</a></h3><p><sub>Products, patterns &amp; quality</sub></p><p><a href="papers/artifacts.md#a1"><b>A1</b> · Wafer spatial-pattern analysis</a><br><br><a href="papers/artifacts.md#a2"><b>A2</b> · Local defect detection and localization</a><br><br><a href="papers/artifacts.md#a3"><b>A3</b> · Computational lithography</a><br><br><a href="papers/artifacts.md#a4"><b>A4</b> · Product quality and yield inference</a><br><br><a href="papers/artifacts.md#a5"><b>A5</b> · Yield-loss diagnosis and root-cause analysis</a><br><br><a href="papers/artifacts.md#a6"><b>A6</b> · Adaptive testing and inspection</a></p></td>
 <td valign="top" width="33%"><img src="docs/assets/icons/process.png" height="66" alt=""><h3><a href="papers/processes.md">M2 · Processes</a></h3><p><sub>Measurements, recipes &amp; control</sub></p><p><a href="papers/processes.md#p1"><b>P1</b> · Process monitoring and endpoint detection</a><br><br><a href="papers/processes.md#p2"><b>P2</b> · Virtual metrology</a><br><br><a href="papers/processes.md#p3"><b>P3</b> · Process development and recipe optimization</a><br><br><a href="papers/processes.md#p4"><b>P4</b> · Run-to-run and feedback control</a></p></td>
-<td valign="top" width="33%"><img src="docs/assets/icons/equipment.png" height="66" alt=""><h3><a href="papers/equipment.md">M3 · Equipment</a></h3><p><sub>Health, maintenance &amp; readiness</sub></p><p><a href="papers/equipment.md#e1"><b>E1</b> · Fault detection and diagnosis</a><br><br><a href="papers/equipment.md#e2"><b>E2</b> · Prognostics and maintenance</a><br><br><a href="papers/equipment.md#e3"><b>E3</b> · Calibration, matching and qualification</a></p></td>
+<td valign="top" width="33%"><img src="docs/assets/icons/equipment.png" height="66" alt=""><h3><a href="papers/equipment.md">M3 · Equipment</a></h3><p><sub>Health, maintenance &amp; readiness</sub></p><p><a href="papers/equipment.md#e1"><b>E1</b> · Fault detection and diagnosis</a><br><br><a href="papers/equipment.md#e2"><b>E2</b> · Prognostics and maintenance</a><br><br><a href="papers/equipment.md#e3"><b>E3</b> · Calibration, matching, and qualification</a></p></td>
 </tr><tr>
 <td valign="top" width="33%"><img src="docs/assets/icons/production.png" height="66" alt=""><h3><a href="papers/production.md">M4 · Production</a></h3><p><sub>Lots, schedules &amp; material flow</sub></p><p><a href="papers/production.md#r1"><b>R1</b> · Cycle-time and delivery prediction</a><br><br><a href="papers/production.md#r2"><b>R2</b> · Scheduling and dispatching</a><br><br><a href="papers/production.md#r3"><b>R3</b> · Material handling</a><br><br><a href="papers/production.md#r4"><b>R4</b> · Bottleneck and production-state analysis</a></p></td>
 <td valign="top" width="33%"><img src="docs/assets/icons/fab_vertical.png" height="66" alt=""><h3><a href="papers/fabs.md">M5 · Fabs</a></h3><p><sub>Utilities, resources &amp; capacity</sub></p><p><a href="papers/fabs.md#f1"><b>F1</b> · Utility and resource operation</a><br><br><a href="papers/fabs.md#f2"><b>F2</b> · Capacity planning</a></p></td>
-<td valign="top"><img src="docs/assets/icons/wafer.png" height="66" alt=""><h3>Choose a reading path</h3><p>New to the field?<br>Start with the <a href="docs/getting-started.md">reading guide</a>.</p><p>Search by title, author or venue, and filter by year in the <a href="https://zrrraa.github.io/Awesome-AI-Assisted-Semiconductor-Manufacturing/explore.html">interactive paper library ↗</a>.</p></td></tr>
+<td valign="top"><img src="docs/assets/icons/wafer.png" height="66" alt=""><h3>Choose a reading path</h3><p>New to the field?<br>Start with the <a href="docs/getting-started.md">reading guide</a>.</p><p>Search by title, author, or venue, and filter by year in the <a href="https://zrrraa.github.io/Awesome-AI-Assisted-Semiconductor-Manufacturing/explore.html">interactive paper library ↗</a>.</p></td></tr>
 </table>
 
 [📖 Full bibliography](references.bib) · [🧰 Datasets & code](RESOURCES.md)
@@ -86,7 +91,7 @@ Choose a manufacturing question and follow its research. Each entry includes the
 
 From wafer fabrication to testing and packaging, each operation changes what comes next. Understanding these connections helps explain why better results in one task do not always improve the factory as a whole.
 
-<p align="center"><img src="docs/assets/wafer-to-chip.jpg" width="1000" alt="From a bare wafer through repeated fabrication, testing and packaging to finished chips."></p>
+<p align="center"><img src="docs/assets/wafer-to-chip.jpg" width="1000" alt="From a bare wafer through repeated fabrication, testing, and packaging to finished chips."></p>
 
 <table>
 <tr>
@@ -96,14 +101,14 @@ From wafer fabrication to testing and packaging, each operation changes what com
 </tr>
 </table>
 
-The central question is how task-level progress improves quality, delivery and resource use across a connected factory. Scarce useful data, changing conditions, fragmented observations and costly experiments remain common obstacles. Together, these findings motivate an **AI-native autonomous virtual fab**:
+The central question is how task-level progress improves quality, delivery, and resource use across a connected factory. Scarce useful data, changing conditions, fragmented observations, and costly experiments remain common obstacles. Together, these findings motivate an **AI-native autonomous virtual fab**:
 
-- **Operating loop — compare actions and coordinate execution.** World models predict the consequences of recipe, equipment and scheduling changes. Agents coordinate plans across tasks; controllers and transport systems execute the actions. New measurements inform the next decision. Physical AI extends the loop to adaptive robotic inspection and maintenance.
-- **Learning loop — improve models and decision procedures.** Operating feedback improves world models and agent workflows. Recurring errors guide changes to experiments, models and diagnostic steps. Accumulated experience helps tackle new development problems with fewer physical trials.
+- **Operating loop — compare actions and coordinate execution.** World models predict the consequences of recipe, equipment, and scheduling changes. Agents coordinate plans across tasks; controllers and transport systems execute the actions. New measurements inform the next decision. Physical AI extends the loop to adaptive robotic inspection and maintenance.
+- **Learning loop — improve models and decision procedures.** Operating feedback improves world models and agent workflows. Recurring errors guide changes to experiments, models, and diagnostic steps. Accumulated experience helps tackle new development problems with fewer physical trials.
 
-**Recursive self-improvement (RSI)** extends the learning loop to the procedure that proposes and evaluates improvements.
+**Recursive self-improvement** extends the learning loop to the procedure that proposes and evaluates improvements.
 
-🚀 We’re building [**Fab-XR**](https://fabxr.cn/), an AI-native XR fab.
+Related project: [Fab-XR](https://fabxr.cn/), an AI-native XR fab.
 
 ## 🤝 Contribute
 

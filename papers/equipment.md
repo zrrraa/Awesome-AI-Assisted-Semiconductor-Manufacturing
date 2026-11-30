@@ -12,7 +12,7 @@ Papers are listed newest first within each task.
 
 - [E1 · Fault detection and diagnosis](#e1)
 - [E2 · Prognostics and maintenance](#e2)
-- [E3 · Calibration, matching and qualification](#e3)
+- [E3 · Calibration, matching, and qualification](#e3)
 
 <a id="e1"></a>
 
@@ -30,7 +30,7 @@ Papers are listed newest first within each task.
   <sub>Mehdi Bejani, Marco Mauri, Simone Todaro, Stefano Mariani</sub>
 
   <a href="https://doi.org/10.1007/s00521-026-12233-6"><img src="https://img.shields.io/badge/%E2%86%97-Paper-526DAB?style=flat&amp;labelColor=575361" alt="Paper" height="20" align="absmiddle"></a> &nbsp; <a href="https://github.com/MehdiBejani/Transformer-OSP-probe-cards"><img src="https://img.shields.io/badge/GitHub-181717?style=flat&amp;labelColor=575361&amp;logo=github&amp;logoColor=white" alt="GitHub" height="20" align="absmiddle"></a> &nbsp; <a href="https://arxiv.org/abs/2509.07603"><img src="https://img.shields.io/badge/arXiv-B31B1B?style=flat&amp;labelColor=575361&amp;logo=arxiv&amp;logoColor=white" alt="arXiv" height="20" align="absmiddle"></a><br>
-  <img src="https://img.shields.io/badge/M3-Equipment-af6535?style=flat&amp;labelColor=575361" alt="M3 Equipment" height="20" align="absmiddle"> <a href="#e1"><img src="https://img.shields.io/badge/Task-E1-706779?style=flat&amp;labelColor=575361" alt="E1" height="20" align="absmiddle"></a> <a href="https://zrrraa.github.io/Awesome-AI-Assisted-Semiconductor-Manufacturing/explore.html?stage=L1"><img src="https://img.shields.io/badge/L1-Perception-387288?style=flat&amp;labelColor=575361" alt="L1 Perception" height="20" align="absmiddle"></a>
+  <img src="https://img.shields.io/badge/M3-Equipment-af6535?style=flat&amp;labelColor=575361" alt="M3 Equipment" height="20" align="absmiddle"> <a href="#e1"><img src="https://img.shields.io/badge/Task-E1-706779?style=flat&amp;labelColor=575361" alt="E1" height="20" align="absmiddle"></a> <a href="https://zrrraa.github.io/Awesome-AI-Assisted-Semiconductor-Manufacturing/explore.html?stage=L1"><img src="https://img.shields.io/badge/L1-Perception-387288?style=flat&amp;labelColor=575361" alt="L1 Perception" height="20" align="absmiddle"></a> <a href="https://zrrraa.github.io/Awesome-AI-Assisted-Semiconductor-Manufacturing/explore.html?stage=L4"><img src="https://img.shields.io/badge/L4-Planning-965d72?style=flat&amp;labelColor=575361" alt="L4 Planning" height="20" align="absmiddle"></a>
 
 - <a id="suh2025flssdan"></a>***FL-SSDAN: Fleet-level semi-supervised domain adaptation network for fault diagnosis of overhead hoist transports*** <img src="https://img.shields.io/badge/JCDE-2025-74658C?style=flat&amp;labelColor=575361" alt="JCDE25" height="20" align="absmiddle" title="Journal of Computational Design and Engineering"><br>
   <sub>Chaehyun Suh, Hyeongmin Kim, Chan Hee Park, Minseok Chae, Joung Taek Yoon, Ilkyu Lee, Heonjun Yoon, Byeng D Youn</sub>
@@ -160,7 +160,7 @@ Papers are listed newest first within each task.
 
 <a id="e3"></a>
 
-## E3 · Calibration, matching and qualification
+## E3 · Calibration, matching, and qualification
 
 > Is a tool or chamber ready for a specified manufacturing operation?
 

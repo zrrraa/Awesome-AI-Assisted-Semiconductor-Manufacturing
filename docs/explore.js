@@ -233,6 +233,10 @@
         p.catalogueScope[0].toUpperCase() +
         p.catalogueScope.slice(1),
     );
+    if (p.scope !== p.catalogueScope) {
+      scope.prepend("Fig. 3 · ");
+      scope.title = "Scope used to count this study in Figure 3";
+    }
     scope.href = "explore.html?scope=" + p.catalogueScope;
     scope.dataset.selectScope = p.catalogueScope;
     tags.append(scope, tag);

@@ -1,0 +1,258 @@
+citation_key,title,year,task,task_scope,figure3_scope,L1,L2,L3,L4,L5,study_role,publication_url
+cao2026zeroshotwafer,Efficient Zero-shot Wafer Classification Method based on the Large Multi-modal Model,2026,A1,artifacts,artifacts,1,0,0,0,0,,https://doi.org/10.1109/tcad.2026.3699293
+shin2025unknownwafer,A framework for detecting unknown defect patterns on wafer bin maps using active learning,2025,A1,artifacts,artifacts,1,0,0,1,0,,https://doi.org/10.1016/j.eswa.2024.125378
+kim202405b6d,Generalized Zero-Shot Learning for Classifying Unseen Wafer Map Patterns,2024,A1,artifacts,artifacts,1,0,0,0,0,,https://doi.org/10.1016/j.engappai.2024.108476
+wang2024defectglm,Large-Scale Visual Language Model Boosted by Contrast Domain Adaptation for Intelligent Industrial Visual Monitoring,2024,A1,artifacts,artifacts,1,0,0,0,0,,https://doi.org/10.1109/TII.2024.3441638
+pandaram2024wassabi,WaSSaBi: Wafer Selection With Self-Supervised Representations and Brain-Inspired Active Learning,2024,A1,artifacts,artifacts,1,0,0,1,0,,https://doi.org/10.1109/tcsi.2024.3357975
+wang2023semicontrastive,Recognizing Wafer Map Patterns Using Semi-Supervised Contrastive Learning with Optimized Latent Representation Learning and Data Augmentation,2023,A1,artifacts,artifacts,1,0,0,0,0,,https://doi.org/10.1109/ITC51656.2023.00030
+yan2023wafersegmentation,Semantic Segmentation-Based Wafer Map Mixed-Type Defect Pattern Recognition,2023,A1,artifacts,artifacts,1,0,0,0,0,,https://doi.org/10.1109/tcad.2023.3274958
+lee20232e276,Semi-Supervised Learning for Simultaneous Location Detection and Classification of Mixed-Type Defect Patterns in Wafer Bin Maps,2023,A1,artifacts,artifacts,1,0,0,0,0,,https://doi.org/10.1109/tsm.2023.3264279
+kwon2023irlinr,Rotation and Translation Invariant Representation Learning with Implicit Neural Representations,2023,A1,artifacts,artifacts,1,0,0,0,0,,https://proceedings.mlr.press/v202/kwon23a.html
+wei2022msftrans,Mixed-Type Wafer Defect Recognition With Multi-Scale Information Fusion Transformer,2022,A1,artifacts,artifacts,1,0,0,0,0,,https://doi.org/10.1109/TSM.2022.3156583
+liao202229014,Wafer Map Defect Classification Based on the Fusion of Pattern and Pixel Information,2022,A1,artifacts,artifacts,1,0,0,0,0,,https://doi.org/10.1109/itc50671.2022.00006
+nag2022waferseg,WaferSegClassNet - A light-weight network for classification and segmentation of semiconductor wafer defects,2022,A1,artifacts,artifacts,1,0,0,0,0,,https://doi.org/10.1016/j.compind.2022.103720
+yu2021ccaa7,Joint Feature and Label Adversarial Network for Wafer Map Defect Recognition,2021,A1,artifacts,artifacts,1,0,0,0,0,,https://doi.org/10.1109/tase.2020.3003124
+geng2021c3c37,When Wafer Failure Pattern Classification Meets Few-Shot Learning and Self-Supervised Learning,2021,A1,artifacts,artifacts,1,0,0,0,0,,https://doi.org/10.1109/iccad51958.2021.9643518
+wang2020dcnet,Deformable Convolutional Networks for Efficient Mixed-Type Wafer Defect Pattern Recognition,2020,A1,artifacts,artifacts,1,0,0,0,0,,https://doi.org/10.1109/TSM.2020.3020985
+alawieh2020selective,Wafer Map Defect Patterns Classification using Deep Selective Learning,2020,A1,artifacts,artifacts,1,0,0,0,0,,https://doi.org/10.1109/DAC18072.2020.9218580
+nakazawa20199c306,Anomaly Detection and Segmentation for Wafer Defect Patterns Using Deep Convolutional Encoder-Decoder Neural Network Architectures in Semiconductor Manufacturing,2019,A1,artifacts,artifacts,1,0,0,0,0,,https://doi.org/10.1109/tsm.2019.2897690
+kyeong20181169e,Classification of Mixed-Type Defect Patterns in Wafer Bin Maps Using Convolutional Neural Networks,2018,A1,artifacts,artifacts,1,0,0,0,0,,https://doi.org/10.1109/tsm.2018.2841416
+kim201867e53,Detection and Clustering of Mixed-Type Defect Patterns in Wafer Bin Maps,2018,A1,artifacts,artifacts,1,0,0,0,0,,https://doi.org/10.1080/24725854.2017.1386337
+alawieh2018waferpatterns,Identifying Wafer-Level Systematic Failure Patterns via Unsupervised Learning,2018,A1,artifacts,artifacts,1,0,0,0,0,,https://doi.org/10.1109/tcad.2017.2729469
+nakazawa2018wafercnn,Wafer Map Defect Pattern Classification and Image Retrieval Using Convolutional Neural Network,2018,A1,artifacts,artifacts,1,0,0,0,0,,https://doi.org/10.1109/TSM.2018.2795466
+wu2015wafermap,Wafer Map Failure Pattern Recognition and Similarity Ranking for Large-Scale Data Sets,2015,A1,artifacts,artifacts,1,0,0,0,0,,https://doi.org/10.1109/TSM.2014.2364237
+chien2013f3d27,A System for Online Detection and Classification of Wafer Bin Map Defect Patterns for Manufacturing Intelligence,2013,A1,artifacts,artifacts,1,0,0,0,0,,https://doi.org/10.1080/00207543.2012.737943
+poniatowski2026semda,Domain Adaptation for Image Classification of Defects in Semiconductor Manufacturing,2026,A2,artifacts,artifacts,1,0,0,0,0,,https://doi.org/10.1109/tase.2025.3621854
+shao2026recamenet,"Exploring “Many in Few” and “Few in Many” Properties in Long-Tailed, Highly Imbalanced IC Defect Classification",2026,A2,artifacts,artifacts,1,0,0,0,0,,https://doi.org/10.1109/tcad.2025.3625105
+zhao2026snapsem,Open-world scanning electron microscope nano-defect category discovery via self-normal prototypes,2026,A2,artifacts,artifacts,1,0,0,0,0,,https://doi.org/10.1007/s44443-026-00893-2
+jin2026semclip2,SEM-CLIP 2.0: Precise Zero-/Few-Shot Learning for Nanoscale Defect Detection in SEM Image,2026,A2,artifacts,artifacts,1,0,0,0,0,,https://doi.org/10.1109/tcad.2026.3663889
+friedrich2026dicing,Simulation of semiconductor wafer dicing induced faults on chips and their application as augmentation method for a deep learning based visual inspection system,2026,A2,artifacts,artifacts,1,0,0,0,0,,https://doi.org/10.1007/s10845-024-02559-0
+park2025semdenoise,"Deep learning denoising enables rapid SEM imaging under charging conditions for FE SEM, CD SEM, and review SEM",2026,A2,artifacts,artifacts,1,0,0,0,0,,https://doi.org/10.1038/s41598-025-33273-3
+dey20256ec4f,Advancing SEM-Based Nano-Scale Defect Analysis in Semiconductor Manufacturing for Advanced IC Nodes,2025,A2,artifacts,artifacts,1,0,0,0,0,,https://doi.org/10.1007/978-3-031-92805-5_15
+bae2025renin,Efficient and Robust SEM Image Denoising for Wafer Defect Inspection,2025,A2,artifacts,artifacts,1,0,0,0,0,,https://doi.org/10.1093/mam/ozaf084
+barusco2025ad0c4,Evaluating Modern Visual Anomaly Detection Approaches in Semiconductor Manufacturing: A Comparative Study,2025,A2,artifacts,artifacts,1,0,0,0,0,,https://doi.org/10.1016/j.ifacol.2025.12.018
+huang2025semvit,Semiconductor SEM Image Defect Classification Using Supervised and Semi-Supervised Learning with Vision Transformers,2025,A2,artifacts,artifacts,1,0,0,0,0,,https://doi.org/10.1109/asmc64512.2025.11010396
+qiao2024semlabels,"Minimizing Labeling, Maximizing Performance: A Novel Approach to Nanoscale Scanning Electron Microscope (SEM) Defect Segmentation",2024,A2,artifacts,artifacts,1,0,0,0,0,,https://doi.org/10.1145/3649329.3655939
+jin2024semclip,SEM-CLIP: Precise Few-Shot Learning for Nanoscale Defect Detection in Scanning Electron Microscope Image,2024,A2,artifacts,artifacts,1,0,0,0,0,,https://doi.org/10.1145/3676536.3676752
+ofir20222f400,Automatic Defect Segmentation by Unsupervised Anomaly Learning,2022,A2,artifacts,artifacts,1,0,0,0,0,,https://doi.org/10.1109/icip46576.2022.9898035
+dey2022ec5d2,Deep Learning-Based Defect Classification and Detection in SEM Images,2022,A2,artifacts,artifacts,1,0,0,0,0,,https://doi.org/10.1117/12.2622550
+schlosser2022078e8,Improving Automated Visual Fault Inspection for Semiconductor Manufacturing Using a Hybrid Multistage System of Deep Neural Networks,2022,A2,artifacts,artifacts,1,0,0,0,0,,https://doi.org/10.1007/s10845-021-01906-9
+chen2021xraywire,A data-driven method for enhancing the image-based automatic inspection of IC wire bonding defects,2021,A2,artifacts,artifacts,1,0,0,0,0,,https://doi.org/10.1080/00207543.2020.1821928
+kim2021fe009,Adversarial Defect Detection in Semiconductor Manufacturing Process,2021,A2,artifacts,artifacts,1,0,0,0,0,,https://doi.org/10.1109/tsm.2021.3089869
+imoto2019transfer,A CNN-Based Transfer Learning Method for Defect Classification in Semiconductor Manufacturing,2019,A2,artifacts,artifacts,1,0,0,0,0,,https://doi.org/10.1109/tsm.2019.2941752
+cheon2019unknown,Convolutional Neural Network for Wafer Surface Defect Classification and the Detection of Unknown Defect Class,2019,A2,artifacts,artifacts,1,0,0,0,0,,https://doi.org/10.1109/tsm.2019.2902657
+chen2026bismo,Efficient Bilevel Source Mask Optimization,2026,A3,artifacts,artifacts,0,0,0,1,0,,https://doi.org/10.1109/tcad.2025.3650385
+jiang2026lithodreamer,LithoDreamer: A Physics-Informed World Model for Multi-Stage Computational Lithography,2026,A3,artifacts,artifacts,0,1,0,1,0,,https://proceedings.mlr.press/v306/jiang26ae.html
+li2026nonmanhattanhotspot,Lithography Hotspot Detection for Complex Non-Manhattan Layouts via Graph Neural Network,2026,A3,artifacts,artifacts,0,1,0,0,0,,https://doi.org/10.23919/date69613.2026.11539144
+lai2026lithogrpo,LithoGRPO: Fast Inverse Lithography via GRPO Reinforced Flow Matching,2026,A3,artifacts,artifacts,0,0,0,1,0,,https://proceedings.mlr.press/v306/lai26f.html
+zhang2026circlemwco,Neural-Enhanced Mask-Wafer Co-Optimization of Curvilinear ILT for Circular E-beam Mask Writers,2026,A3,artifacts,artifacts,0,0,0,1,0,,https://doi.org/10.1109/tcad.2026.3719169
+son2026optico,Optical Diffraction-based Convolution for Semiconductor Lithography,2026,A3,artifacts,artifacts,0,1,0,1,0,,https://openaccess.thecvf.com/content/CVPR2026/html/Son_Optical_Diffraction-based_Convolution_for_Semiconductor_Lithography_CVPR_2026_paper.html
+chen2025d393f,Intelligent OPC Engineer Assistant for Semiconductor Manufacturing,2025,A3,artifacts,artifacts,0,0,0,1,0,,https://doi.org/10.1609/aaai.v39i22.34479
+jin2025unitho,Invited Paper: Unitho: A Unified Multi-Task Framework for Computational Lithography,2025,A3,artifacts,artifacts,0,1,0,1,0,,https://doi.org/10.1109/iccad66269.2025.11240871
+he2025lithosim,"LithoSim: A Large, Holistic Lithography Simulation Benchmark for AI-Driven Semiconductor Manufacturing",2025,A3,artifacts,artifacts,0,1,0,0,0,,https://doi.org/10.52202/085713-5259
+wu2025tokman,TokMan: Tokenize Manhattan Mask Optimization for Inverse Lithography,2025,A3,artifacts,artifacts,0,0,0,1,0,,https://proceedings.nips.cc/paper_files/paper/2025/hash/4e127d4fb92a3145ecb60f6aa0b16eef-Abstract-Conference.html
+liang2024camo,CAMO: Correlation-Aware Mask Optimization with Modulated Reinforcement Learning,2024,A3,artifacts,artifacts,0,0,0,1,0,,https://doi.org/10.1145/3649329.3656254
+yang2024ililt,ILILT: Implicit Learning of Inverse Lithography Technologies,2024,A3,artifacts,artifacts,0,0,0,1,0,,https://proceedings.mlr.press/v235/yang24s.html
+zhu2024l2oilt,L2O-ILT: Learning to Optimize Inverse Lithography Techniques,2024,A3,artifacts,artifacts,0,0,0,1,0,,https://doi.org/10.1109/tcad.2023.3323164
+chen2024llmhd,LLM-HD: Layout Language Model for Hotspot Detection with GDS Semantic Encoding,2024,A3,artifacts,artifacts,0,1,0,0,0,,https://doi.org/10.1145/3649329.3658479
+zheng2023e64a8,LithoBench: Benchmarking AI Computational Lithography for Semiconductor Manufacturing,2023,A3,artifacts,artifacts,0,1,0,1,0,,https://doi.org/10.52202/075280-1315
+zhao2022adaopc,AdaOPC: A Self-Adaptive Mask Optimization Framework For Real Design Patterns,2022,A3,artifacts,artifacts,0,0,0,1,0,,https://doi.org/10.1145/3508352.3549468
+yang2022doinn,Generic lithography modeling with dual-band optics-inspired neural networks,2022,A3,artifacts,artifacts,0,1,0,0,0,,https://doi.org/10.1145/3489517.3530580
+ciou20223e031,Machine Learning Optical Proximity Correction with Generative Adversarial Networks,2022,A3,artifacts,artifacts,0,1,0,1,0,,https://doi.org/10.1117/1.jmm.21.4.041606
+chen2021develset,DevelSet: Deep Neural Level Set for Instant Mask Optimization,2021,A3,artifacts,artifacts,0,0,0,1,0,,https://doi.org/10.1109/ICCAD51958.2021.9643464
+shao2021lithonet,From IC Layout to Die Photograph: A CNN-Based Data-Driven Approach,2021,A3,artifacts,artifacts,0,1,0,1,0,,https://doi.org/10.1109/TCAD.2020.3015469
+alawieh2021gansraf,GAN-SRAF: Subresolution Assist Feature Generation Using Generative Adversarial Networks,2021,A3,artifacts,artifacts,0,0,0,1,0,,https://doi.org/10.1109/tcad.2020.2995338
+chen2020damo,DAMO: Deep Agile Mask Optimization for Full Chip Scale,2020,A3,artifacts,artifacts,0,1,0,1,0,,https://doi.org/10.1145/3400302.3415705
+yang2020ganopc,GAN-OPC: Mask Optimization With Lithography-Guided Generative Adversarial Nets,2020,A3,artifacts,artifacts,0,0,0,1,0,,https://doi.org/10.1109/tcad.2019.2939329
+jiang2020neuralilt,Neural-ILT: Migrating ILT to Neural Networks for Mask Printability and Complexity Co-optimization,2020,A3,artifacts,artifacts,0,0,0,1,0,,https://doi.org/10.1145/3400302.3415704
+lin2019lithotransfer,Data Efficient Lithography Modeling With Transfer Learning and Active Data Selection,2019,A3,artifacts,artifacts,0,1,0,1,0,,https://doi.org/10.1109/tcad.2018.2864251
+chen2019regionhotspot,Faster Region-based Hotspot Detection,2019,A3,artifacts,artifacts,0,1,0,0,0,,https://doi.org/10.1145/3316781.3317824
+yang2019hotspot,Layout Hotspot Detection With Feature Tensor Generation and Deep Biased Learning,2019,A3,artifacts,artifacts,0,1,0,0,0,,https://doi.org/10.1109/TCAD.2018.2837078
+ye2019lithogpa,Litho-GPA: Gaussian Process Assurance for Lithography Hotspot Detection,2019,A3,artifacts,artifacts,0,1,0,1,0,,https://doi.org/10.23919/date.2019.8714960
+ye2019lithogan,LithoGAN: End-to-End Lithography Modeling with Generative Adversarial Networks,2019,A3,artifacts,artifacts,0,1,0,0,0,,https://doi.org/10.1145/3316781.3317852
+reddy2019hotspotpitfalls,"Machine Learning-Based Hotspot Detection: Fallacies, Pitfalls and Marching Orders",2019,A3,artifacts,artifacts,0,1,0,0,0,,https://doi.org/10.1109/iccad45719.2019.8942128
+xu2018sraflearning,Subresolution Assist Feature Generation With Supervised Data Learning,2018,A3,artifacts,artifacts,0,0,0,1,0,,https://doi.org/10.1109/tcad.2017.2748029
+zhang2016onlinehotspot,Enabling online learning in lithography hotspot detection with information-theoretic feature optimization,2016,A3,artifacts,artifacts,0,1,0,0,0,,https://doi.org/10.1145/2966986.2967032
+bae2026ccdc8,Temporal-enhanced semiconductor yield prediction by combining equipment usage data and accumulated cycle time data,2026,A4,artifacts,artifacts,0,1,1,0,0,,https://doi.org/10.1007/s00170-026-18104-7
+dey2025069aa,Applying Machine Learning Models on Metrology Data for Predicting Device Electrical Performance,2025,A4,artifacts,artifacts,0,1,0,0,0,,https://doi.org/10.1007/978-3-031-74640-6_36
+busch2025twostep,Yield prediction in semiconductor manufacturing using two-step machine learning,2025,A4,artifacts,artifacts,0,1,0,0,0,,https://doi.org/10.1080/00207543.2025.2601804
+liu2024scatterometry,Inverse optical scatterometry using sketch-guided deep learning,2024,A4,artifacts,artifacts,0,1,0,0,0,,https://doi.org/10.1364/OE.524091
+xu202264482,Data-Driven Adaptive Virtual Metrology for Yield Prediction in Multibatch Wafers,2022,A4,artifacts,artifacts,0,1,0,0,0,,https://doi.org/10.1109/tii.2022.3162268
+lenhard20228f006,Integrated Circuit Die-Level Yield Prediction Using Deep Learning,2022,A4,artifacts,artifacts,0,1,0,0,0,,https://doi.org/10.1109/asmc54647.2022.9792526
+choe2022fefetvariation,Machine Learning Assisted Statistical Variation Analysis of Ferroelectric Transistors: From Experimental Metrology to Predictive Modeling,2022,A4,artifacts,artifacts,0,1,0,0,0,,https://doi.org/10.1109/vlsitechnologyandcir46769.2022.9830392
+fan2020ffc2d,Defective wafer detection using a denoising autoencoder for semiconductor manufacturing processes,2020,A4,artifacts,artifacts,0,1,0,0,0,,https://doi.org/10.1016/j.aei.2020.101166
+tan2015evolutionaryfam,Evolutionary Fuzzy ARTMAP Neural Networks for Classification of Semiconductor Defects,2015,A4,artifacts,artifacts,0,1,0,0,0,,https://doi.org/10.1109/TNNLS.2014.2329097
+weiss2013earlyquality,Improving Quality Control by Early Prediction of Manufacturing Outcomes,2013,A4,artifacts,artifacts,0,1,0,1,0,,https://doi.org/10.1145/2487575.2488192
+zhang2011virtualprobe,Virtual Probe: A Statistical Framework for Low-Cost Silicon Characterization of Nanoscale Integrated Circuits,2011,A4,artifacts,artifacts,0,1,0,0,0,,https://doi.org/10.1109/TCAD.2011.2164536
+jiang2026fabgpt,FabGPT: An Efficient Large Multimodal Model for Complex Wafer Defect Knowledge Queries,2026,A5,artifacts,artifacts,1,0,1,0,0,,https://doi.org/10.1109/tcad.2026.3664304
+mitard202681444,Machine Learning-Based Failure Mode Detection in 3D-DRAM Gate-All-Around Select Transistors,2026,A5,artifacts,artifacts,1,0,1,0,0,,https://doi.org/10.1109/icmts69943.2026.11471719
+liao2026c957f,Wafer Defect Semantic Reasoning via a Three-Stage Retrieval-Augmented System in Semiconductor Manufacturing,2026,A5,artifacts,artifacts,1,0,1,0,0,,https://doi.org/10.1016/j.jmsy.2025.12.026
+ide2025fa115,Cross-Process Defect Attribution Using Potential Loss Analysis,2025,A5,artifacts,artifacts,0,1,1,0,0,,https://doi.org/10.1109/wsc68292.2025.11339057
+jiang2025fabthink,FabThink: A Wafer Analysis Multimodal LLM via Chain-of-Thought-Driven Retrieval Augmentation,2025,A5,artifacts,artifacts,1,0,1,0,0,,https://doi.org/10.1109/iccad66269.2025.11240663
+chen202341da3,A Unified Framework for Layout Pattern Analysis With Deep Causal Estimation,2023,A5,artifacts,artifacts,1,0,1,0,0,,https://doi.org/10.1109/tcad.2022.3192363
+lee2022a06d0,Attention Mechanism-Based Root Cause Analysis for Semiconductor Yield Enhancement Considering the Order of Manufacturing Processes,2022,A5,artifacts,artifacts,0,1,0,0,0,,https://doi.org/10.1109/tsm.2022.3156600
+shim2021c035d,Adaptive fault detection framework for recipe transition in semiconductor manufacturing,2021,A5,artifacts,artifacts,0,1,0,0,0,,https://doi.org/10.1016/j.cie.2021.107632
+ngow2021a4492,Diagnostic-driven yield engineering under atypical wafer foundry conditions,2021,A5,artifacts,artifacts,0,0,1,0,0,,https://doi.org/10.1016/j.microrel.2021.114076
+cheng2020testpathdiagnosis,Wafer-Level Test Path Pattern Recognition and Test Characteristics for Test-Induced Defect Diagnosis,2020,A5,artifacts,artifacts,1,0,1,0,0,,https://doi.org/10.23919/date48585.2020.9116546
+bankapalli201965162,TCAD Augmented Machine Learning for Semiconductor Device Failure Troubleshooting and Reverse Engineering,2019,A5,artifacts,artifacts,0,1,0,0,0,,https://doi.org/10.1109/sispad.2019.8870467
+nakata201732228,A Comprehensive Big-Data-Based Monitoring System for Yield Enhancement in Semiconductor Manufacturing,2017,A5,artifacts,artifacts,1,0,1,0,0,,https://doi.org/10.1109/tsm.2017.2753251
+chien2014retrospectivedoe,An empirical study of design-of-experiment data mining for yield-loss diagnosis for semiconductor manufacturing,2014,A5,artifacts,artifacts,0,0,1,0,0,,https://doi.org/10.1007/s10845-013-0791-5
+chien2007yieldmining,Data mining for yield enhancement in semiconductor manufacturing and an empirical study,2007,A5,artifacts,artifacts,1,0,1,0,0,,https://doi.org/10.1016/j.eswa.2006.04.014
+shaik2026fbca2,A Reinforcement Learning Framework for Good Die in Bad Neighborhood Analysis,2026,A6,artifacts,artifacts,0,0,0,1,0,,https://doi.org/10.23919/date69613.2026.11539490
+jeon2026ad613,Enhancing Defect Detection and Yield Prediction Through Metrology and Inspection Data Integration,2026,A6,artifacts,artifacts,1,1,0,1,0,,https://doi.org/10.1117/12.3090242
+dekhovich2025ccb3b,Sequential Wafer Map Inspection via Feedback Loop with Reinforcement Learning,2025,A6,artifacts,artifacts,1,0,0,1,0,,https://doi.org/10.1016/j.eswa.2025.126996
+shao2023lithoactive,Keeping Deep Lithography Simulators Updated: Global–Local Shape-Based Novelty Detection and Active Learning,2023,A6,artifacts,artifacts,1,1,0,1,0,,https://doi.org/10.1109/tcad.2022.3192175
+kim2021e5c50,Detection of Field Failure Chips by Ensemble Learned From Different Chip Areas,2021,A6,artifacts,artifacts,0,1,0,0,0,,https://doi.org/10.1109/mdts52103.2021.9476101
+xanthopoulos202094a1d,Automated Die Inking,2020,A6,artifacts,artifacts,0,0,0,1,0,,https://doi.org/10.1109/tdmr.2020.2994291
+liu2020adaptivetest,Fine-grained Adaptive Testing Based on Quality Prediction,2020,A6,artifacts,artifacts,0,1,0,1,0,,https://doi.org/10.1145/3385261
+selg2020bfd5e,Wafer-Level Die Re-Test Success Prediction Using Machine Learning,2020,A6,artifacts,artifacts,0,1,0,0,0,,https://doi.org/10.1109/lats49555.2020.9093672
+chen20192dc25,Machine Learning Approaches for IC Manufacturing Yield Enhancement,2019,A6,artifacts,artifacts,0,1,0,1,0,,https://doi.org/10.1007/978-3-030-04666-8_6
+zhao20188521a,Prediction of Electrical and Physical Failure Analysis Success Using Artificial Neural Networks,2018,A6,artifacts,artifacts,0,1,0,1,0,,https://doi.org/10.1109/ipfa.2018.8452176
+fountain2000ictest,Mining IC Test Data to Optimize VLSI Testing,2000,A6,artifacts,artifacts,0,1,0,1,0,,https://doi.org/10.1145/347090.347099
+kim2025cecca,Adaptive learning strategies for addressing chamber variations in real-time endpoint detection of semiconductor plasma etching,2026,P1,processes,processes,1,0,0,0,0,,https://doi.org/10.1007/s10845-025-02715-0
+yang20249b221,A Hierarchical Ensemble Causal Structure Learning Approach for Wafer Manufacturing,2024,P1,processes,processes,0,0,1,0,0,,https://doi.org/10.1007/s10845-023-02188-z
+yun2024f86e4,Nonlinear Variation Decomposition of Neural Networks for Holistic Semiconductor Process Monitoring,2024,P1,processes,processes,0,1,1,0,0,,https://doi.org/10.1002/aisy.202300920
+maggipinto2022ebaeb,"A Deep Convolutional Autoencoder-Based Approach for Anomaly Detection With Industrial, Non-Images, 2-Dimensional Data: A Semiconductor Manufacturing Case Study",2022,P1,processes,processes,1,0,0,0,0,,https://doi.org/10.1109/tase.2022.3141186
+lang2022e8b8a,One-Class Process Anomaly Detection Using Kernel Density Estimation Methods,2022,P1,processes,processes,1,0,0,0,0,,https://doi.org/10.1109/tsm.2022.3181468
+hsu2021e0887,Multiple time-series convolutional neural network for fault detection and diagnosis and empirical study in semiconductor manufacturing,2021,P1,processes,processes,1,0,0,0,0,,https://doi.org/10.1007/s10845-020-01591-0
+fan202054ae2,Data-Driven Approach for Fault Detection and Diagnostic in Semiconductor Manufacturing,2020,P1,processes,processes,1,0,0,0,0,,https://doi.org/10.1109/tase.2020.2983061
+azamfar2020d7394,Deep Learning-Based Domain Adaptation Method for Fault Diagnosis in Semiconductor Manufacturing,2020,P1,processes,processes,1,0,0,0,0,,https://doi.org/10.1109/tsm.2020.2995548
+jang201950f5c,Denoised Residual Trace Analysis for Monitoring Semiconductor Process Faults,2019,P1,processes,processes,1,0,0,0,0,,https://doi.org/10.1109/tsm.2019.2916374
+kim20196674f,Fault Detection and Diagnosis Using Self-Attentive Convolutional Neural Networks for Variable-Length Sensor Data in Semiconductor Manufacturing,2019,P1,processes,processes,1,0,0,0,0,,https://doi.org/10.1109/tsm.2019.2917521
+lee2017668e6,A Convolutional Neural Network for Fault Classification and Diagnosis in Semiconductor Manufacturing Processes,2017,P1,processes,processes,1,0,0,0,0,,https://doi.org/10.1109/tsm.2017.2676245
+jang2017f6576,Sensitivity Enhancement of Dielectric Plasma Etching Endpoint Detection by Optical Emission Spectra with Modified K-Means Cluster Analysis,2017,P1,processes,processes,1,0,0,0,0,,https://doi.org/10.1109/tsm.2017.2653062
+yu200931383,Variance Component Analysis Based Fault Diagnosis of Multi-Layer Overlay Lithography Processes,2009,P1,processes,processes,1,0,1,0,0,,https://doi.org/10.1080/07408170902789076
+cherry200678cba,Multiblock Principal Component Analysis Based on a Combined Index for Semiconductor Fault Detection and Diagnosis,2006,P1,processes,processes,1,0,0,0,0,,https://doi.org/10.1109/tsm.2006.873524
+goodlin2003f1a0e,Simultaneous Fault Detection and Classification for Semiconductor Manufacturing Tools,2003,P1,processes,processes,1,0,0,0,0,,https://doi.org/10.1149/1.1623772
+yue2000c1aea,Fault Detection of Plasma Etchers Using Optical Emission Spectra,2000,P1,processes,processes,1,0,0,0,0,,https://doi.org/10.1109/66.857948
+wise1999d6164,"A comparison of principal component analysis, multiway principal component analysis, trilinear decomposition and parallel factor analysis for fault detection in a semiconductor etch process",1999,P1,processes,processes,1,0,0,0,0,,https://doi.org/10.1002/%28sici%291099-128x%28199905/08%2913:3/4%3C379::aid-cem556%3E3.0.co;2-n
+breidung20257f82a,Process Data-Driven Machine Learning for Non-Uniformity Prediction and Virtual Metrology in Chemical Mechanical Planarization,2026,P2,processes,processes,0,1,0,0,0,,https://doi.org/10.1007/s10845-025-02753-8
+lau2025c3fd5,Process-Aware Digital Twins by Deep Learning for DUV Photolithography and Plasma Etch,2025,P2,processes,processes,0,1,0,0,0,,https://doi.org/10.1109/tsm.2025.3582194
+yang2025ikddit,Photolithography Overlay Map Generation with Implicit Knowledge Distillation Diffusion Transformer,2025,P2,processes,processes,0,1,0,0,0,,https://openaccess.thecvf.com/content/ICCV2025/html/Yang_Photolithography_Overlay_Map_Generation_with_Implicit_Knowledge_Distillation_Diffusion_Transformer_ICCV_2025_paper.html
+ou2024da0be,Industrial data-driven machine learning soft sensing for optimal operation of etching tools,2024,P2,processes,processes,0,1,0,0,0,,https://doi.org/10.1016/j.dche.2024.100195
+xia2022hgcn,A novel hypergraph convolution network-based approach for predicting the material removal rate in chemical mechanical planarization,2022,P2,processes,processes,0,1,0,0,0,,https://doi.org/10.1007/s10845-021-01784-1
+shim2022activevm,Domain-adaptive active learning for cost-effective virtual metrology modeling,2022,P2,processes,processes,0,1,0,1,0,,https://doi.org/10.1016/j.compind.2021.103572
+zhang2021rescnn,Prediction of material removal rate in chemical mechanical polishing via residual convolutional neural network,2021,P2,processes,processes,0,1,0,0,0,,https://doi.org/10.1016/j.conengprac.2020.104673
+gentner2020domainvm,Enhancing Scalability of Virtual Metrology: A Deep Learning-Based Approach for Domain Adaptation,2020,P2,processes,processes,0,1,0,0,0,,https://doi.org/10.1109/wsc48552.2020.9383945
+maggipinto2019deepvm,DeepVM: A Deep Learning-based approach with automatic feature extraction for 2D input data Virtual Metrology,2019,P2,processes,processes,0,1,0,0,0,,https://doi.org/10.1016/j.jprocont.2019.08.006
+yu2019physicscmp,Predictive modeling of material removal rate in chemical mechanical planarization with physics-informed machine learning,2019,P2,processes,processes,0,1,0,0,0,,https://doi.org/10.1016/j.wear.2019.02.012
+susto2015multistepvm,Multi-step virtual metrology for semiconductor manufacturing: A multilevel and regularization methods-based approach,2015,P2,processes,processes,0,1,0,0,0,,https://doi.org/10.1016/j.cor.2014.05.008
+roeder2014804ed,Feasibility Evaluation of Virtual Metrology for the Example of a Trench Etch Process,2014,P2,processes,processes,0,1,0,0,0,,https://doi.org/10.1109/tsm.2014.2321192
+purwins2014regression,Regression Methods for Virtual Metrology of Layer Thickness in Chemical Vapor Deposition,2014,P2,processes,processes,0,1,0,0,0,,https://doi.org/10.1109/TMECH.2013.2273435
+lynn2012globalvm,Global and Local Virtual Metrology Models for a Plasma Etch Process,2012,P2,processes,processes,0,1,0,0,0,,https://doi.org/10.1109/TSM.2011.2176759
+zhu2012hmote,Hierarchical Modeling with Tensor Inputs,2012,P2,processes,processes,0,1,0,0,0,,https://ojs.aaai.org/index.php/AAAI/article/view/8283
+kang2009fc6bb,A Virtual Metrology System for Semiconductor Manufacturing,2009,P2,processes,processes,0,1,0,0,0,,https://doi.org/10.1016/j.eswa.2009.05.053
+hung20077cdb8,A Novel Virtual Metrology Scheme for Predicting CVD Thickness in Semiconductor Manufacturing,2007,P2,processes,processes,0,1,0,0,0,,https://doi.org/10.1109/tmech.2007.897275
+guo2026offlineetch,High-fidelity multilayer etching in virtual fabrication via offline reinforcement learning,2026,P3,processes,processes,0,1,0,1,1,,https://doi.org/10.1016/j.mssp.2026.110640
+myung2026832ec,Simulation-guided AI-driven digital twin for plasma etching in semiconductor fabrication,2026,P3,processes,processes,0,1,0,1,0,,https://doi.org/10.1016/j.device.2025.101026
+seo2025aldsurrogate,Deriving optimal atomic layer deposition process conditions using machine learning,2025,P3,processes,processes,0,1,0,1,0,,https://doi.org/10.1016/j.jii.2025.100879
+chang2025bcdfa,Optimization of laser annealing parameters based on bayesian reinforcement learning,2025,P3,processes,processes,0,1,0,1,0,,https://doi.org/10.1007/s10845-024-02363-w
+chen2025161c4,Optimizing Semiconductor Process Recipe Settings Using Hybrid Meta-Learning and Metaheuristic Approaches,2025,P3,processes,processes,0,1,0,1,0,,https://doi.org/10.1016/j.ins.2025.121998
+hu2025etchbo,Physics-Informed Bayesian Optimization Framework for Etching Rate and Surface Roughness Co-Optimization,2025,P3,processes,processes,0,1,0,1,0,,https://doi.org/10.1109/sispad66650.2025.11185960
+james2024757f5,Accelerating Bonding Overlay Error Optimization in Fine-Pitch Wafer-to-Wafer Hybrid Bonding Through Machine Learning,2024,P3,processes,processes,0,1,0,1,0,,https://doi.org/10.1109/eptc62800.2024.10909765
+feng2024mlmdetch,First Large-Scale (68 × 25 × 5 nm³) Atomistic Modeling for Accurate and Efficient Etching Process Based on Machine Learning Molecular Dynamics (MLMD),2024,P3,processes,processes,0,1,0,0,0,,https://doi.org/10.1109/iedm50854.2024.10873391
+kanarik20237f4c0,Human-Machine Collaboration for Improving Semiconductor Process Development,2023,P3,processes,processes,0,1,0,1,0,,https://doi.org/10.1038/s41586-023-05773-7
+li2022atomisticprocess,Towards accurate and efficient process simulations based on atomistic and neural network approaches,2022,P3,processes,processes,0,1,0,0,0,,https://doi.org/10.1109/iedm45625.2022.10019371
+senoner20223145a,Using Explainable Artificial Intelligence to Improve Process Quality: Evidence from Semiconductor Manufacturing,2022,P3,processes,processes,0,1,1,1,0,,https://doi.org/10.1287/mnsc.2021.4190
+yu2021cmpoptimization,CMP Process Optimization Engineering by Machine Learning,2021,P3,processes,processes,0,1,0,1,1,,https://doi.org/10.1109/TSM.2021.3072361
+fan2026mixedr2r,A New Deep Reinforcement Learning Run-to-Run Control Algorithm for Mixed-Product Production Mode in Semiconductor Manufacturing,2026,P4,processes,processes,0,0,0,1,1,,https://doi.org/10.1109/tase.2025.3526675
+han2025309c6,A Comparative Study of Semiconductor Virtual Metrology Methods and Novel Algorithmic Framework for Dynamic Sampling,2025,P4,processes,processes,0,1,0,1,0,,https://doi.org/10.1109/tsm.2025.3531920
+ma2025scntd3,An intelligent MIMO run-to-run controller for semiconductor manufacturing processes based on an enhanced twin-delayed deep deterministic policy gradient algorithm,2025,P4,processes,processes,0,0,0,1,1,,https://doi.org/10.1007/s10489-025-06615-x
+lin2025075d4,Large Pre-Trained Models and Few-Shot Fine-Tuning for Virtual Metrology: A Framework for Uncertainty-Driven Adaptive Process Control in Semiconductor Manufacturing,2025,P4,processes,processes,0,1,0,1,0,,https://doi.org/10.1109/tase.2025.3568010
+ma2024cef19,Deep Reinforcement Learning-Assisted Extended State Observer for Run-to-Run Control in the Semiconductor Manufacturing Process,2024,P4,processes,processes,0,0,0,1,1,,https://doi.org/10.1177/01423312241229492
+li2024rlcontrol,Reinforcement learning for process control with application in semiconductor manufacturing,2024,P4,processes,processes,0,1,0,1,1,,https://doi.org/10.1080/24725854.2023.2219290
+chien2022fb17f,Decision-Based Virtual Metrology for Advanced Process Control to Empower Smart Production and an Empirical Study for Semiconductor Manufacturing,2022,P4,processes,processes,0,1,0,1,0,,https://doi.org/10.1016/j.cie.2022.108245
+zhong2021cautious,Adaptive Cautious Regularized Run-to-Run Controller for Lithography Process,2021,P4,processes,processes,0,0,0,1,1,,https://doi.org/10.1109/tsm.2021.3096787
+yang2020physicsr2r,A physics-informed Run-to-Run control framework for semiconductor manufacturing,2020,P4,processes,processes,0,1,0,1,1,,https://doi.org/10.1016/j.eswa.2020.113424
+wan2018ed057,Gaussian Process Regression for Virtual Metrology-Enabled Run-to-Run Control in Semiconductor Manufacturing,2018,P4,processes,processes,0,1,0,1,1,,https://doi.org/10.1109/tsm.2017.2768241
+fan2013adaptivecontrol,"An integrated advanced process control framework using run-to-run control, virtual metrology and fault detection",2013,P4,processes,processes,1,1,0,1,1,,https://doi.org/10.1016/j.jprocont.2013.03.013
+tanaka2013280a0,Prediction and Control of Transistor Threshold Voltage by Virtual Metrology (Virtual PCM) Using Equipment Data,2013,P4,processes,processes,0,1,1,1,0,,https://doi.org/10.1109/tsm.2013.2269147
+kao2013reliablevm,Run-to-Run Control Utilizing Virtual Metrology With Reliance Index,2013,P4,processes,processes,0,1,0,1,1,,https://doi.org/10.1109/TSM.2012.2228243
+khan2008adaptivevm,Virtual metrology and feedback control for semiconductor manufacturing processes using recursive partial least squares,2008,P4,processes,processes,0,1,0,1,1,,https://doi.org/10.1016/j.jprocont.2008.04.014
+khan2007d8b08,An Approach for Factory-Wide Control Utilizing Virtual Metrology,2007,P4,processes,processes,0,1,0,1,1,,https://doi.org/10.1109/tsm.2007.907609
+card1998845e8,Run-to-Run Process Control of a Plasma Etch Process with Neural Network Modelling,1998,P4,processes,processes,0,1,0,1,0,,https://doi.org/10.1002/%28sici%291099-1638%28199807/08%2914:4%3C247::aid-qre188%3E3.0.co;2-v
+lee2026423c6,AI-Powered Electrostatic Chuck Arcing Prediction Model in Dry Etch Chambers,2026,E1,equipment,equipment,1,0,1,0,0,,https://doi.org/10.1109/asmc69324.2026.11551234
+bejani2026d51c1,Transformer-based approach to optimal sensor placement for structural health monitoring of probe cards,2026,E1,equipment,equipment,1,0,0,1,0,,https://doi.org/10.1007/s00521-026-12233-6
+suh2025flssdan,FL-SSDAN: Fleet-level semi-supervised domain adaptation network for fault diagnosis of overhead hoist transports,2025,E1,equipment,equipment,1,0,0,0,0,,https://doi.org/10.1093/jcde/qwaf058
+tsai2025ef896,Reducing Wafer Scraps with AI: Detecting Hidden Damage in Vacuum Chambers,2025,E1,equipment,equipment,1,0,1,0,0,,https://doi.org/10.1109/asmc64512.2025.11010715
+kim2023aa035,A variational autoencoder for a semiconductor fault detection model robust to process drift due to incomplete maintenance,2023,E1,equipment,equipment,1,0,0,0,0,,https://doi.org/10.1007/s10845-021-01810-2
+hsieh2023b5358,Data Cleansing with Minimum Distortion for ML-Based Equipment Anomaly Detection,2023,E1,equipment,equipment,1,0,0,0,0,,https://doi.org/10.1109/tsm.2023.3262957
+fu2022143f5,Bayesian network for integrated circuit testing probe card fault diagnosis and troubleshooting to empower Industry 3.5 smart production and an empirical study,2022,E1,equipment,equipment,0,0,1,1,0,,https://doi.org/10.1007/s10845-020-01680-0
+kim2022edc63,Machine Learning-Based Process-Level Fault Detection and Part-Level Fault Classification in Semiconductor Etch Equipment,2022,E1,equipment,equipment,1,0,0,0,0,,https://doi.org/10.1109/tsm.2022.3161512
+biebl202097a6d,A conceptual model to enable prescriptive maintenance for etching equipment in semiconductor manufacturing,2020,E1,equipment,equipment,0,1,1,1,0,,https://doi.org/10.1016/j.procir.2020.05.012
+hong20123d45f,Fault Detection and Classification in Plasma Etch Equipment for Semiconductor Manufacturing e-Diagnostics,2012,E1,equipment,equipment,1,0,1,0,0,,https://doi.org/10.1109/tsm.2011.2175394
+chen2009movingvariance,Recipe-Independent Indicator for Tool Health Diagnosis and Predictive Maintenance,2009,E1,equipment,equipment,1,0,1,0,0,,https://doi.org/10.1109/TSM.2009.2028215
+siswandi2026dd47c,Interpretable Machine Learning for Predicting Lifetime of High-Value Parts in Etch Processes,2026,E2,equipment,equipment,1,1,0,0,0,,https://doi.org/10.1109/asmc69324.2026.11551258
+wright2025f54b8,A Tool Grouping-Based Approach to Remaining Useful Life Prediction for Predictive Maintenance in Semiconductor Manufacturing,2025,E2,equipment,equipment,0,1,0,0,0,,https://doi.org/10.1109/asmc64512.2025.11010451
+yuan2024multibranch,Multi-Scale and Multi-Branch Transformer Network for Remaining Useful Life Prediction in Ion Mill Etching Process,2024,E2,equipment,equipment,0,1,0,0,0,,https://doi.org/10.1109/TSM.2023.3324057
+geurtsen2022maintenance,Dynamic Scheduling of Maintenance by a Reinforcement Learning Approach - A Semiconductor Simulation Study,2022,E2,equipment,production,0,0,0,1,1,,https://doi.org/10.1109/WSC57314.2022.10015402
+hsu2022tclstm,Temporal Convolution-Based Long-Short Term Memory Network With Attention Mechanism for Remaining Useful Life Prediction,2022,E2,equipment,equipment,0,1,0,0,0,,https://doi.org/10.1109/TSM.2022.3164578
+wu2021flowcool,Remaining useful life prediction for ion etching machine cooling system using deep recurrent neural network-based approaches,2021,E2,equipment,equipment,1,1,0,0,0,,https://doi.org/10.1016/j.conengprac.2021.104748
+liu2021iontransfer,Two-Stage Transfer Learning for Fault Prognosis of Ion Mill Etching Process,2021,E2,equipment,equipment,0,1,0,0,0,,https://doi.org/10.1109/TSM.2021.3059025
+jalali20195522b,Predicting Time-to-Failure of Plasma Etching Equipment Using Machine Learning,2019,E2,equipment,equipment,0,1,0,0,0,,https://doi.org/10.1109/icphm.2019.8819404
+huang2018abrupt,Remaining Useful Life Estimation for Systems with Abrupt Failures,2018,E2,equipment,equipment,1,1,0,0,0,,https://doi.org/10.36001/phmconf.2018.v10i1.590
+susto2015multiclassifier,Machine Learning for Predictive Maintenance: A Multiple Classifier Approach,2015,E2,equipment,equipment,0,1,0,1,0,,https://doi.org/10.1109/TII.2014.2349359
+susto2012calibration,A Predictive Maintenance System for Epitaxy Processes Based on Filtering and Prediction Techniques,2012,E2,equipment,equipment,0,1,0,1,0,,https://doi.org/10.1109/TSM.2012.2209131
+kotcher2025bd3ec,Implementation & Application of Coherent Control Systems: Digital Twin (High-Frequency Open Loop) with R2R (Low-Frequency Closed Loop),2025,E3,equipment,equipment,0,1,0,1,1,,https://doi.org/10.1109/asmc64512.2025.11010422
+pitz202483362,Accelerating Chamber-to-Chamber Matching Using AI,2024,E3,equipment,equipment,0,1,0,1,0,,https://doi.org/10.1109/asmc61125.2024.10545362
+zhu20235859f,Cross-Chamber Data Transferability Evaluation for Fault Detection and Classification in Semiconductor Manufacturing,2023,E3,equipment,equipment,1,0,0,0,0,,https://doi.org/10.1109/tsm.2022.3222475
+moyne2014chambermatching,"Chamber matching across multiple dimensions utilizing predictive maintenance, equipment health monitoring, virtual metrology and run-to-run control",2014,E3,equipment,equipment,0,1,0,1,0,,https://doi.org/10.1109/ASMC.2014.6846983
+pan2012chambermatching,Chamber Matching of Semiconductor Manufacturing Process Using Statistical Analysis,2012,E3,equipment,equipment,1,0,1,0,0,,https://doi.org/10.1109/TSMCC.2011.2161669
+cherry2008toolmatching,Fisher Discriminant Analysis for Semiconductor Batch Tool Matching,2008,E3,equipment,equipment,1,0,0,0,0,,https://doi.org/10.3182/20080706-5-KR-1001.4048
+wang2018e90e0,A Data Driven Cycle Time Prediction with Feature Selection in a Semiconductor Wafer Fabrication System,2018,R1,production,production,0,1,0,0,0,,https://doi.org/10.1109/tsm.2017.2788501
+wang2018e3c55,Bilateral LSTM: A Two-Dimensional Long Short-Term Memory Model with Multiply Memory Units for Short-Term Cycle Time Forecasting in Re-Entrant Manufacturing Systems,2018,R1,production,production,0,1,0,0,0,,https://doi.org/10.1109/tii.2017.2754641
+meidan2011ee25e,Cycle-Time Key Factor Identification and Prediction in Semiconductor Manufacturing Using Machine Learning and Data Mining,2011,R1,production,production,0,1,0,0,0,,https://doi.org/10.1109/tsm.2011.2118775
+backus2006cycletime,Factory Cycle-Time Prediction With a Data-Mining Approach,2006,R1,production,production,0,1,0,0,0,,https://doi.org/10.1109/TSM.2006.873400
+immordino2026c973d,Explainable AI for Reinforcement Learning-Based Dynamic Scheduling Solutions in Semiconductor Manufacturing,2026,R2,production,production,0,0,1,1,1,,https://doi.org/10.1007/s10845-025-02631-3
+ma2026batch,Modeling and algorithm for job shop scheduling with batch operations in semiconductor fabs,2026,R2,production,production,0,0,0,1,0,,https://doi.org/10.1016/j.cor.2025.107287
+chen2025decisiongraph,Optimisation method for semiconductor wafer manufacturing system scheduling: Reinforcement learning with decision graph guiding,2025,R2,production,production,0,0,0,1,1,,https://doi.org/10.1016/j.jmsy.2025.08.004
+martin2025b4dff,Real-Time Metrology Capacity Optimization in Semiconductor Manufacturing,2025,R2,production,production,0,0,0,1,0,,https://doi.org/10.1109/wsc68292.2025.11338867
+stockermann2025scalability,Scalability of reinforcement learning methods for dispatching in semiconductor frontend fabs: a comparison of open-source models with real industry datasets,2025,R2,production,production,0,0,0,1,1,,https://doi.org/10.1007/s00170-025-16117-2
+jang20254f60d,Scalable Multi-Agent Reinforcement Learning for Factory-Wide Dynamic Scheduling in Semiconductor Manufacturing,2025,R2,production,production,0,0,0,1,1,,https://doi.org/10.1016/j.engappai.2025.112168
+may20243037e,Managing product-inherent constraints with artificial intelligence: production control for time constraints in semiconductor manufacturing,2024,R2,production,production,0,1,0,1,0,,https://doi.org/10.1007/s10845-024-02472-6
+sood2024212cc,Supporting Fab Operations Using Multi-Agent Reinforcement Learning,2024,R2,production,production,0,0,0,1,1,,https://doi.org/10.1109/asmc61125.2024.10545514
+adamson20232c945,Deploying an Advanced A.I. Diffusion Scheduler at a Renesas Fab,2023,R2,production,production,0,0,0,1,1,,https://www.informs-sim.org/wsc23papers/cea137.pdf
+park2023packagingrl,Scalable Scheduling of Semiconductor Packaging Facilities Using Deep Reinforcement Learning,2023,R2,production,production,0,0,0,1,0,,https://doi.org/10.1109/TCYB.2021.3128075
+tassel202378b79,Semiconductor Fab Scheduling with Self-Supervised and Reinforcement Learning,2023,R2,production,production,0,0,0,1,1,,https://doi.org/10.1109/wsc60868.2023.10407747
+konstantelos20222142f,Fab-Wide Scheduling of Semiconductor Plants: A Large-Scale Industrial Deployment Case Study,2022,R2,production,production,0,0,0,1,1,,https://doi.org/10.1109/wsc57314.2022.10015364
+kopp2020cqt,Integrating Critical Queue Time Constraints Into SMT2020 Simulation Models,2020,R2,production,production,0,0,0,1,1,,https://doi.org/10.1109/WSC48552.2020.9383889
+kopp2020smt,SMT2020—A Semiconductor Manufacturing Testbed,2020,R2,production,production,0,0,0,0,0,Research testbed,https://doi.org/10.1109/TSM.2020.3001933
+waschneck201839410,Deep Reinforcement Learning for Semiconductor Production Scheduling,2018,R2,production,production,0,0,0,1,1,,https://doi.org/10.1109/asmc.2018.8373191
+chen20117ff96,A self-adaptive agent-based fuzzy-neural scheduling system for a wafer fabrication factory,2011,R2,production,production,0,1,0,1,1,,https://doi.org/10.1016/j.eswa.2010.12.044
+gautam2007cabs,Coordination to Avoid Starvation of Bottleneck Agents in a Large Network System,2007,R2,production,production,0,0,0,1,1,,https://www.ijcai.org/Proceedings/07/Papers/207.pdf
+jain20033768a,Modelling and Analysis of Wafer Fabrication Scheduling via Generalized Stochastic Petri Net and Simulated Annealing,2003,R2,production,production,0,0,0,1,0,,https://doi.org/10.1080/0020754031000118152
+min200395f77,Selection of Dispatching Rules on Multiple Dispatching Decision Points in Real-Time Scheduling of a Semiconductor Wafer Fabrication System,2003,R2,production,production,0,0,0,1,1,,https://doi.org/10.1080/0020754031000118099
+koo2026linkweights,Alleviation of OHT vehicle congestion in semiconductor FAB with dynamic link weight control: A reinforcement learning approach,2026,R3,production,production,0,0,0,1,1,,https://doi.org/10.1080/00207543.2026.2656773
+kang20250ee32,A Digital Twin Calibration for an Automated Material Handling System in a Semiconductor Fab,2025,R3,production,production,0,1,0,0,0,,https://doi.org/10.1016/j.jmsy.2025.04.015
+cho2025rtsrtd,Integrated RTS-RTD Simulation Framework for Semiconductor Manufacturing System,2025,R3,production,production,0,0,0,1,1,,https://doi.org/10.1109/WSC68292.2025.11338930
+chou2025emptyvehicles,Multiagent reinforcement learning-based dispatching model for overhead hoist transfer in automated material handling system,2025,R3,production,production,0,0,0,1,0,,https://doi.org/10.1016/j.cie.2025.111109
+lee2022274c9,A New AMHS Testbed for Semiconductor Manufacturing,2022,R3,production,production,0,0,0,0,0,Research testbed,https://doi.org/10.1109/wsc57314.2022.10015476
+hong2022oht,Practical Q-Learning-Based Route-Guidance and Vehicle Assignment for OHT Systems in Semiconductor Fabs,2022,R3,production,production,0,0,0,1,1,,https://doi.org/10.1109/tsm.2022.3168702
+hwang2020ohtrouting,Q(λ) learning-based dynamic route guidance algorithm for overhead hoist transport systems in semiconductor fabs,2020,R3,production,production,0,0,0,1,1,,https://doi.org/10.1080/00207543.2019.1614692
+behrendt2026d5585,Real-to-Sim: Automatic Simulation Model Generation for a Digital Twin in Semiconductor Manufacturing,2026,R4,production,production,0,1,0,0,0,,https://doi.org/10.1007/s10845-025-02572-x
+cho202698db8,Task-based feasibility evaluation of an LLM-enhanced digital twin for semiconductor manufacturing analytics,2026,R4,production,production,0,0,1,0,0,,https://doi.org/10.1016/j.cie.2026.112281
+kuo2025a4102,A Deep Reinforcement Learning-Based Digital Twin Framework for Resilient Production Planning under Demand Uncertainty and an Empirical Study in Semiconductor Wafer Fabrication,2025,R4,production,production,0,0,0,1,1,,https://doi.org/10.1016/j.cie.2025.111389
+hong2025capacity,Capacity Estimation for Semiconductor Wafer Fabrication Facilities via an Optimization Model Based on Flexible Lead Times,2025,R4,production,fabs,0,1,0,1,0,,https://doi.org/10.1109/tsm.2025.3547026
+deenen2024d39d8,Data-Driven Aggregate Modeling of a Semiconductor Wafer Fab to Predict WIP Levels and Cycle Time Distributions,2024,R4,production,production,0,1,0,0,0,,https://doi.org/10.1007/s10696-023-09501-1
+kovacs202260e51,A Customizable Simulator for Artificial Intelligence Research to Schedule Semiconductor Fabs,2022,R4,production,production,0,0,0,0,0,Research testbed,https://doi.org/10.1109/asmc54647.2022.9792520
+kuo2011892b4,Manufacturing Intelligence to Exploit the Value of Production and Tool Data to Reduce Cycle Time,2011,R4,production,production,0,1,0,1,0,,https://doi.org/10.1109/tase.2010.2040999
+bagchi200805af9,A Full-Factory Simulator as a Daily Decision-Support Tool for 300mm Wafer Fabrication Productivity,2008,R4,production,production,0,1,0,1,0,,https://doi.org/10.1109/wsc.2008.4736297
+kim202676e8d,AI-Based Dynamic Predictive Control and Energy Optimization for Semiconductor FAB HVAC Systems through Digital Twin Technology,2026,F1,fabs,fabs,0,1,0,1,1,,https://doi.org/10.1016/j.jobe.2025.114824
+li2026ultrapurewater,Auto-optimized interpretable machine learning for terminal water quality prediction of the ultrapure water production system in the semiconductor industry: demonstration in a full-scale system,2026,F1,fabs,fabs,0,1,0,0,0,,https://doi.org/10.1016/j.jclepro.2026.149242
+musa20265fc32,"Digital Twin-Enabled Pressure Optimization for Energy, Cost, and Carbon Reduction in Centrifugal Compressors: Industrial Validation in Semiconductor Manufacturing",2026,F1,fabs,fabs,0,1,0,1,0,,https://doi.org/10.1002/appl.70163
+jeon2026wastewater,Interpretable artificial intelligent models for reverse osmosis optimization in semiconductor wastewater,2026,F1,fabs,fabs,0,1,0,1,0,,https://doi.org/10.1016/j.jwpe.2026.110790
+lee2025b106d,Multi-Agent Reinforcement Learning for Chiller System Prediction and Energy-Saving Optimization in Semiconductor Manufacturing,2025,F1,fabs,fabs,0,1,0,1,1,,https://doi.org/10.1016/j.ijpe.2024.109488
+chang202264832,Big Data Analytics Energy-Saving Strategies for Air Compressors in the Semiconductor Industry-An Empirical Study,2022,F1,fabs,fabs,0,1,0,1,0,,https://doi.org/10.1080/00207543.2020.1870015
+lin202239606,UNISON Decision Framework for Hybrid Optimization of Wastewater Treatment and Recycle for Industry 3.5 and Cleaner Semiconductor Manufacturing,2022,F1,fabs,fabs,0,1,0,1,0,,https://doi.org/10.1016/j.resconrec.2022.106282
+chien2021ee213,Industry 3.5 for Optimizing Chiller Configuration for Energy Saving and an Empirical Study for Semiconductor Manufacturing,2021,F1,fabs,fabs,1,1,0,1,0,,https://doi.org/10.1016/j.resconrec.2020.105247
+chang2021a0c48,Optimizing the Energy Efficiency of Chiller Systems in the Semiconductor Industry through Big Data Analytics and an Empirical Study,2021,F1,fabs,fabs,0,1,0,1,0,,https://doi.org/10.1016/j.jmsy.2021.07.004
+tsai2019a2c0c,Optimizing Chiller Switch-on Time Interval for Chiller Power Consumption Saving via Big Data Analytics and Machine Learning Framework,2019,F1,fabs,fabs,0,1,0,1,0,,https://doi.org/10.23919/emdc/issm48219.2019.9052110
+lee2026e9b08,Optimization of Facility Layout Using Reinforcement Learning for Semiconductor Production,2026,F2,fabs,fabs,0,0,0,1,0,,https://doi.org/10.1093/jcde/qwaf131
+sekiya2025planning,Simulation-Based Optimization Approach for Solving Production Planning Problems,2025,F2,fabs,fabs,0,0,0,1,0,,https://doi.org/10.1109/wsc68292.2025.11339123
+kuo20230c628,Subpopulation Preference Adjective Non-Dominated Sorting Genetic Algorithm for Multi-Objective Capacity Expansion for Matured Fabs,2023,F2,fabs,fabs,0,0,0,1,0,,https://doi.org/10.1016/j.asoc.2023.110772
+suh202246d72,Efficient Fab Facility Layout with Spine Structure Using Genetic Algorithm under Various Material-Handling Considerations,2022,F2,fabs,fabs,0,0,0,1,0,,https://doi.org/10.1080/00207543.2021.1904159
+ko2022cbec7,Machine Learning Powered Capacity Planning for Semiconductor Fab,2022,F2,fabs,fabs,0,0,0,1,0,,https://doi.org/10.1109/wsc57314.2022.10015311
+romauch2017cluster,Capacity planning for cluster tools in the semiconductor industry,2017,F2,fabs,fabs,0,0,0,1,0,,https://doi.org/10.1016/j.ijpe.2017.01.005
+pianne2016flexibility,Ideal and potential flexibility measures for qualification management in semiconductor manufacturing,2016,F2,fabs,fabs,0,0,0,1,0,,https://doi.org/10.1109/wsc.2016.7822300
+wu2007capacitytrading,A short-term capacity trading method for semiconductor fabs with partnership,2007,F2,fabs,fabs,0,1,0,1,0,,https://doi.org/10.1016/j.eswa.2006.05.012
+wu2005d9097,A Tool Planning Approach Considering Cycle Time Constraints and Demand Uncertainty,2005,F2,fabs,fabs,0,0,0,1,0,,https://doi.org/10.1007/s00170-003-2030-2

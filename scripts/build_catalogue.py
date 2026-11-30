@@ -141,6 +141,16 @@ def build():
         for stage, count in row['counts'].items():
             writer.writerow([row['scope'], stages[stage], count, row['total'], f"{count/row['total']*100:.4f}"])
     outputs={OUTPUT:content, ROOT/'docs/assets/coverage.csv':buffer.getvalue()}
+    records = io.StringIO(newline='')
+    writer = csv.writer(records, lineterminator='\n')
+    writer.writerow(['citation_key', 'title', 'year', 'task', 'task_scope', 'figure3_scope',
+                     *stages, 'study_role', 'publication_url'])
+    for paper in counted_papers:
+        writer.writerow([paper['id'], paper['title'], paper['year'], paper['task'],
+                         paper['scope'], paper['catalogueScope'],
+                         *(int(stage in paper['stages']) for stage in stages),
+                         paper['role'], paper['url']])
+    outputs[ROOT/'docs/assets/reviewed-studies.csv'] = records.getvalue()
     timeline=io.StringIO(newline='')
     writer=csv.writer(timeline,lineterminator='\n')
     writer.writerow(['year','dimension','category','studies'])

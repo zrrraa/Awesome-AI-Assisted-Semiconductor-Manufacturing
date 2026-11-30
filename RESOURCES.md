@@ -2,7 +2,7 @@
 
 [← Home](README.md) · [Paper collection](README.md#browse-by-manufacturing-task) · [Reading guide](docs/getting-started.md)
 
-Public datasets, benchmarks and implementations for hands-on work. Each entry links to its project or dataset paper.
+Public datasets, benchmarks, and implementations for hands-on work. Each entry links to its project or dataset paper.
 
 [Wafer patterns](#wafer-patterns) &nbsp; / &nbsp; [Image defects](#image-defects) &nbsp; / &nbsp; [Lithography](#lithography) &nbsp; / &nbsp; [Quality prediction](#quality-prediction) &nbsp; / &nbsp; [Scheduling](#scheduling)
 
@@ -20,7 +20,7 @@ Wafer-map pattern recognition. The dataset paper introduces a large collection o
 
 ### [MixedWM38](https://github.com/Junliangwangdhu/WaferMap)
 
-Wafer maps with single and mixed defect patterns, download links and baseline code. The release includes generated maps used to balance patterns.
+Wafer maps with single and mixed defect patterns, download links, and baseline code. The release includes generated maps used to balance patterns.
 
 [A1 · Wafer spatial-pattern analysis](papers/artifacts.md#a1)
 
@@ -48,7 +48,7 @@ Circuit-layout datasets and a learning framework for lithography simulation and 
 
 ### [OpenILT](https://github.com/OpenOPC/OpenILT)
 
-An implementation platform for inverse lithography, including lithography models, mask optimizers and benchmark examples.
+An implementation platform for inverse lithography, including lithography models, mask optimizers, and benchmark examples.
 
 [A3 · Computational lithography](papers/artifacts.md#a3)
 
@@ -58,7 +58,7 @@ An implementation platform for inverse lithography, including lithography models
 
 ### [SECOM](https://archive.ics.uci.edu/dataset/179/secom)
 
-Process measurements and pass/fail outcomes for feature selection and quality classification: 1,567 examples, 591 features and missing values.
+Process measurements and pass/fail outcomes for feature selection and quality classification: 1,567 examples, 591 features, and missing values.
 
 [A4 · Product quality and yield inference](papers/artifacts.md#a4)
 
@@ -75,6 +75,6 @@ A semiconductor fab simulator with dispatching experiments and reinforcement-lea
 
 ## Choosing an evaluation
 
-Match the evaluation to the decision you want to support. For wafer maps, record which patterns and label definitions are used. For lithography, report the layout set, lithography model and optimization objective. For scheduling, specify the factory configuration, product mix and dispatching rules. These choices determine what a result means.
+Match the evaluation to the decision you want to support. For wafer maps, record which patterns and label definitions are used. For lithography, report the layout set, lithography model, and optimization objective. For scheduling, specify the factory configuration, product mix, and dispatching rules. These choices determine what a result means.
 
 Resource descriptions were checked against their project or publisher pages on 2026-10-08. New resources and corrected links are welcome through [an issue](https://github.com/zrrraa/Awesome-AI-Assisted-Semiconductor-Manufacturing/issues/new/choose) or a pull request.

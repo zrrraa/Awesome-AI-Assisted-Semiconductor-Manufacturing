@@ -1,15 +1,15 @@
 # 🤝 Contributing
 
-Know a useful paper, dataset or implementation? [Open an issue](https://github.com/zrrraa/Awesome-AI-Assisted-Semiconductor-Manufacturing/issues/new/choose) with its title, source link and manufacturing task. Corrections are welcome too.
+Know a useful paper, dataset, or implementation? [Open an issue](https://github.com/zrrraa/Awesome-AI-Assisted-Semiconductor-Manufacturing/issues/new/choose) with its title, source link, and manufacturing task. Corrections are welcome too.
 
 ## Send a pull request
 
 1. For manufacturing studies discussed in the current survey, add the paper to its main task in `papers/`, keeping the list newest first. Copy a neighboring entry’s format.
-2. Add its full BibTeX entry to `references.bib`, using the same citation key as the paper’s anchor. Include every author, publication year, venue and a DOI, publisher or arXiv URL.
-3. Add author-released code, project pages, models, datasets and arXiv links to `data/paper-resources.json`. Include the original paper page or official project URL that confirms the connection. Verified venue updates go in that file’s `venues` object. Conference badges use the conference year; journal and book badges use the publication year. When a conference year is missing from the venue name, add a verified `conference_year` with its source. Keep each version's own bibliography year; it drives entry sorting.
-4. Read the paper and add its AI-stage labels and catalogue scope to `data/ai-stages.json`, following the [stage guide](docs/ai-stages.md).
+2. Add its full BibTeX entry to `references.bib`, using the same citation key as the paper’s anchor. Include every author, publication year, venue, and a DOI, publisher, or arXiv URL.
+3. Add author-released code, project pages, models, datasets, and arXiv links to `data/paper-resources.json`. Include the original paper page or official project URL that confirms the connection. Verified venue updates go in that file’s `venues` object. Conference badges use the conference year; journal and book badges use the publication year. When a conference year is missing from the venue name, add a verified `conference_year` with its source. Keep each version's own bibliography year; it drives entry sorting.
+4. Read the paper and add its AI-stage labels and Figure 3 counting scope to `data/ai-stages.json`, following the [stage guide](docs/ai-stages.md).
 5. Register a new study’s citation key in `data/research-groups.json` → `researchKeys`. For another version of an existing study, follow the version-linking instructions below. Set `updated` to the date of the collection’s data update (`YYYY-MM-DD`); the page displays this date automatically.
-6. Run `python scripts/build_catalogue.py`. Commit the source changes and regenerated `papers/*.md`, `docs/assets/catalogue.js`, `docs/assets/coverage.csv` and `docs/assets/timeline.csv`. Authors, venue badges, resource links and category labels are generated together for the repository and project page. The reading lists use standard Shields.io `flat` badges; `scripts/reading_badges.py` builds their URLs. The README layout is maintained separately.
+6. Run `python scripts/build_catalogue.py`. Commit the source changes and regenerated `papers/*.md`, `docs/assets/catalogue.js`, `docs/assets/coverage.csv`, `docs/assets/reviewed-studies.csv`, and `docs/assets/timeline.csv`. Authors, venue badges, resource links and category labels are generated together for the repository and project page. The reading lists use standard Shields.io `flat` badges; `scripts/reading_badges.py` builds their URLs. The README layout is maintained separately.
 
 The five scopes and task links are on the [homepage](README.md#papers). Choose the task by the paper’s manufacturing objective or action.
 

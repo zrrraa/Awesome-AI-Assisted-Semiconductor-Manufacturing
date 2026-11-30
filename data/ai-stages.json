@@ -1115,7 +1115,8 @@
     },
     "bejani2026d51c1": {
       "stages": [
-        "L1"
+        "L1",
+        "L4"
       ],
       "scope": "equipment"
     },
