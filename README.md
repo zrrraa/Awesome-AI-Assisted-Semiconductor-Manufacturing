@@ -16,7 +16,7 @@
   <a href="https://zrrraa.github.io/Awesome-AI-Assisted-Semiconductor-Manufacturing/"><img src="https://img.shields.io/badge/PROJECT_PAGE-EXPLORE_THE_COLLECTION_%E2%86%97-6B4FA0?style=for-the-badge&amp;labelColor=393044" height="28" alt="Visit the interactive Project page"></a>
 </p>
 
-<p align="center"><img src="docs/assets/overview-13f65796.jpg" width="1000" alt="Fig. 1. Five manufacturing scopes and nineteen tasks, connected with five AI stages from Perception to Autonomy."></p>
+<p align="center"><img src="docs/assets/overview-b17719ba.jpg" width="1000" alt="Fig. 1. Five manufacturing scopes and nineteen tasks, connected with five AI stages from Perception to Autonomy."></p>
 
 <p align="center">
   <a href="#papers"><b>Browse by task</b></a> &nbsp; · &nbsp;
@@ -59,6 +59,8 @@ Five AI stages describe AI’s growing role in manufacturing: recognizing patter
 [◉ **Perception**](https://zrrraa.github.io/Awesome-AI-Assisted-Semiconductor-Manufacturing/explore.html?stage=L1) · [◇ **Prediction**](https://zrrraa.github.io/Awesome-AI-Assisted-Semiconductor-Manufacturing/explore.html?stage=L2) · [✳ **Reasoning**](https://zrrraa.github.io/Awesome-AI-Assisted-Semiconductor-Manufacturing/explore.html?stage=L3) · [⤴ **Planning**](https://zrrraa.github.io/Awesome-AI-Assisted-Semiconductor-Manufacturing/explore.html?stage=L4) · [↻ **Autonomy**](https://zrrraa.github.io/Awesome-AI-Assisted-Semiconductor-Manufacturing/explore.html?stage=L5)
 
 [Explore research trends →](https://zrrraa.github.io/Awesome-AI-Assisted-Semiconductor-Manufacturing/#coverage) · [Study assignments for Fig. 3](docs/assets/reviewed-studies.csv) · [Publications in the Fig. 4 timeline](data/figure4-index.csv)
+
+Timeline years mark the first public appearance of each contribution. Citations use the publication year of the version discussed.
 
 <a id="papers"></a>
 <a id="browse-by-manufacturing-task"></a>
