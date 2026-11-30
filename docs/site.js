@@ -281,7 +281,7 @@
     [
       "Perception",
       "What is happening?",
-      "Recognize patterns, defects and operating states in images or sensor data.",
+      "Recognize patterns, defects, and operating states in images or sensor data.",
       "Locate a defect in an inspection image, or recognize a spatial failure pattern on a wafer.",
       "Observe → Recognize",
       "A2",
@@ -370,11 +370,6 @@
   const catalogue = window.MANUFACTURING_CATALOGUE;
   if ($(".coverage-matrix") && catalogue) {
     const { stages: stageNames, coverage } = catalogue;
-    const updated = $("#collection-updated");
-    updated.dateTime = catalogue.updated;
-    updated.textContent = new Intl.DateTimeFormat("en-GB", {
-      day: "numeric", month: "long", year: "numeric", timeZone: "UTC",
-    }).format(new Date(catalogue.updated + "T00:00:00Z"));
     const papers = catalogue.papers.filter((p) => p.isStudyRepresentative);
     const names = ["Artifacts", "Processes", "Equipment", "Production", "Fabs"];
     const icons = [
@@ -545,8 +540,8 @@
       $("#timeline-maximum").textContent = "Highest count · " + max;
       $("#timeline-note").textContent =
         mode === "stage"
-          ? "Studies are grouped by their representative publication’s year. A study contributes to each relevant stage; testbeds without stage labels are excluded from this view."
-          : "Studies are grouped by their representative publication’s year.";
+          ? "Each study contributes to the stages it addresses. Simulation testbeds with no stage assignment appear in the study and scope totals."
+          : "Studies are grouped by publication year.";
       yearReadout.reset(
         "Explore " +
         (mode === "total" ? "a bar" : "a colored segment") +
@@ -623,7 +618,7 @@
       $("#year-chart").hidden = i !== 1;
       $(".chart-unit").hidden = i !== 0;
       $(".coverage-stage-note").hidden = i !== 0;
-      $(".coverage-bottom a").href = i
+      $("#chart-download").href = i
         ? "assets/timeline.csv"
         : "assets/coverage.csv";
       reveal($(i ? "#year-chart" : "#scope-chart"), { y: 10 });

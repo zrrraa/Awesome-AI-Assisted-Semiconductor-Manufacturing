@@ -24,12 +24,6 @@
   <a href="RESOURCES.md">Datasets &amp; code</a>
 </p>
 
-## Survey snapshot
-
-[Figure 3 study assignments](https://github.com/zrrraa/Awesome-AI-Assisted-Semiconductor-Manufacturing/blob/survey-2026-12-01-reviewed/docs/assets/reviewed-studies.csv) · [Figure 4 timeline index](https://github.com/zrrraa/Awesome-AI-Assisted-Semiconductor-Manufacturing/blob/survey-2026-12-01-reviewed/data/figure4-index.csv) · [15 background references](https://github.com/zrrraa/Awesome-AI-Assisted-Semiconductor-Manufacturing/blob/survey-2026-12-01-reviewed/data/background.bib)
-
-The 257 manufacturing studies each contribute once to their scope total in Figure 3. A study may address several AI stages. The table gives both the task assigned to the study and the scope used in the figure. The timeline index identifies the publications behind all 114 labels.
-
 ## 💡 About
 
 How can AI move from recognizing a defect to coordinating a factory? Semiconductor manufacturing connects processes, equipment, and production decisions, so progress in one task matters through its effects on the others. Our survey and companion collection trace this path **from Perception to Autonomy**, helping readers understand where AI is useful, what each task requires, and how decisions shape manufacturing outcomes.
@@ -38,7 +32,6 @@ How can AI move from recognizing a defect to coordinating a factory? Semiconduct
 
 ## 🔥 News
 
-- **2026-12-01** — The survey snapshot is available with study-level stage assignments and a publication index for the timeline.
 - **2026-10-10** — Our project page is live! Explore the collection by manufacturing task and AI stage.
 - **2026-10-08** — We released the paper collection for our survey.
 
@@ -65,14 +58,14 @@ Five AI stages describe AI’s growing role in manufacturing: recognizing patter
 
 [◉ **Perception**](https://zrrraa.github.io/Awesome-AI-Assisted-Semiconductor-Manufacturing/explore.html?stage=L1) · [◇ **Prediction**](https://zrrraa.github.io/Awesome-AI-Assisted-Semiconductor-Manufacturing/explore.html?stage=L2) · [✳ **Reasoning**](https://zrrraa.github.io/Awesome-AI-Assisted-Semiconductor-Manufacturing/explore.html?stage=L3) · [⤴ **Planning**](https://zrrraa.github.io/Awesome-AI-Assisted-Semiconductor-Manufacturing/explore.html?stage=L4) · [↻ **Autonomy**](https://zrrraa.github.io/Awesome-AI-Assisted-Semiconductor-Manufacturing/explore.html?stage=L5)
 
-[Explore scope × stage and research over time →](https://zrrraa.github.io/Awesome-AI-Assisted-Semiconductor-Manufacturing/#coverage)
+[Explore research trends →](https://zrrraa.github.io/Awesome-AI-Assisted-Semiconductor-Manufacturing/#coverage) · [Study assignments for Fig. 3](docs/assets/reviewed-studies.csv) · [Publications in the Fig. 4 timeline](data/figure4-index.csv)
 
 <a id="papers"></a>
 <a id="browse-by-manufacturing-task"></a>
 
 ## 🧭 Explore by manufacturing task
 
-Choose a manufacturing question and follow its research. Each entry includes the venue, authors, paper and resource links, and its manufacturing scope, task, and AI stages. Conference and journal papers link to related publications. A separate **Trends: Counted with …** badge identifies entries grouped into one study for statistics.
+Browse the 257 manufacturing studies by the question each addresses. Each entry links to the publication and available research materials.
 
 <table>
 <tr>
@@ -85,7 +78,7 @@ Choose a manufacturing question and follow its research. Each entry includes the
 <td valign="top"><img src="docs/assets/icons/wafer.png" height="66" alt=""><h3>Choose a reading path</h3><p>New to the field?<br>Start with the <a href="docs/getting-started.md">reading guide</a>.</p><p>Search by title, author, or venue, and filter by year in the <a href="https://zrrraa.github.io/Awesome-AI-Assisted-Semiconductor-Manufacturing/explore.html">interactive paper library ↗</a>.</p></td></tr>
 </table>
 
-[📖 Full bibliography](references.bib) · [🧰 Datasets & code](RESOURCES.md)
+[📖 Manufacturing studies (BibTeX)](references.bib) · [Background references](data/background.bib) · [🧰 Datasets & code](RESOURCES.md)
 
 ## 💡 From manufacturing data to manufacturing decisions
 

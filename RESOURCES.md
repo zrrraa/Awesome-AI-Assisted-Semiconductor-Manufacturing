@@ -12,7 +12,7 @@ Public datasets, benchmarks, and implementations for hands-on work. Each entry l
 
 ### [WM-811K (dataset paper)](https://doi.org/10.1109/TSM.2014.2364237)
 
-Wafer-map pattern recognition. The dataset paper introduces a large collection of wafer maps and the pattern-recognition problem.
+Production wafer maps with die-level test results and labels for spatial failure patterns.
 
 [A1 · Wafer spatial-pattern analysis](papers/artifacts.md#a1)
 
@@ -77,4 +77,4 @@ A semiconductor fab simulator with dispatching experiments and reinforcement-lea
 
 Match the evaluation to the decision you want to support. For wafer maps, record which patterns and label definitions are used. For lithography, report the layout set, lithography model, and optimization objective. For scheduling, specify the factory configuration, product mix, and dispatching rules. These choices determine what a result means.
 
-Resource descriptions were checked against their project or publisher pages on 2026-10-08. New resources and corrected links are welcome through [an issue](https://github.com/zrrraa/Awesome-AI-Assisted-Semiconductor-Manufacturing/issues/new/choose) or a pull request.
+[Suggest a resource or report a broken link.](https://github.com/zrrraa/Awesome-AI-Assisted-Semiconductor-Manufacturing/issues/new/choose)

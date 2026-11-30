@@ -756,12 +756,6 @@ summary:focus-visible,
   padding: 5px 0;
   color: var(--purple);
 }
-.step-tasks .related-more {
-  width: 100%;
-  color: var(--muted);
-  font-size: 20px;
-  line-height: 1;
-}
 .journey-note {
   display: flex;
   align-items: center;
@@ -2475,7 +2469,7 @@ summary:focus-visible,
     font-size: var(--type-caption);
     line-height: 1.8;
   }
-  .coverage-bottom a {
+  .coverage-bottom > a {
     display: inline-block;
     margin-top: 12px;
   }
