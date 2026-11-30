@@ -563,6 +563,12 @@ Papers are listed newest first within each task.
   <a href="https://doi.org/10.1109/vlsitechnologyandcir46769.2022.9830392"><img src="https://img.shields.io/badge/%E2%86%97-Paper-526DAB?style=flat&amp;labelColor=575361" alt="Paper" height="20" align="absmiddle"></a><br>
   <img src="https://img.shields.io/badge/M1-Artifacts-69528e?style=flat&amp;labelColor=575361" alt="M1 Artifacts" height="20" align="absmiddle"> <a href="#a4"><img src="https://img.shields.io/badge/Task-A4-706779?style=flat&amp;labelColor=575361" alt="A4" height="20" align="absmiddle"></a> <a href="https://zrrraa.github.io/Awesome-AI-Assisted-Semiconductor-Manufacturing/explore.html?stage=L2"><img src="https://img.shields.io/badge/L2-Prediction-705697?style=flat&amp;labelColor=575361" alt="L2 Prediction" height="20" align="absmiddle"></a>
 
+- <a id="shim2021c035d"></a>***Adaptive fault detection framework for recipe transition in semiconductor manufacturing*** <img src="https://img.shields.io/badge/CAIE-2021-74658C?style=flat&amp;labelColor=575361" alt="CAIE21" height="20" align="absmiddle" title="Computers &amp; Industrial Engineering"><br>
+  <sub>Jaewoong Shim, Sungzoon Cho, Euiseok Kum, Suho Jeong</sub>
+
+  <a href="https://doi.org/10.1016/j.cie.2021.107632"><img src="https://img.shields.io/badge/%E2%86%97-Paper-526DAB?style=flat&amp;labelColor=575361" alt="Paper" height="20" align="absmiddle"></a><br>
+  <img src="https://img.shields.io/badge/M1-Artifacts-69528e?style=flat&amp;labelColor=575361" alt="M1 Artifacts" height="20" align="absmiddle"> <a href="#a4"><img src="https://img.shields.io/badge/Task-A4-706779?style=flat&amp;labelColor=575361" alt="A4" height="20" align="absmiddle"></a> <a href="https://zrrraa.github.io/Awesome-AI-Assisted-Semiconductor-Manufacturing/explore.html?stage=L2"><img src="https://img.shields.io/badge/L2-Prediction-705697?style=flat&amp;labelColor=575361" alt="L2 Prediction" height="20" align="absmiddle"></a>
+
 - <a id="fan2020ffc2d"></a>***Defective wafer detection using a denoising autoencoder for semiconductor manufacturing processes*** <img src="https://img.shields.io/badge/AEI-2020-74658C?style=flat&amp;labelColor=575361" alt="AEI20" height="20" align="absmiddle" title="Advanced Engineering Informatics"><br>
   <sub>Shu-Kai S. Fan, Chia-Yu Hsu, Chih-Hung Jen, Kuan-Lung Chen, Li-Ting Juan</sub>
 
@@ -645,12 +651,6 @@ Papers are listed newest first within each task.
   <sub>Min Yong Lee, Yeoung Je Choi, Gyeong Taek Lee, Jongkwan Choi, Chang Ouk Kim</sub>
 
   <a href="https://doi.org/10.1109/tsm.2022.3156600"><img src="https://img.shields.io/badge/%E2%86%97-Paper-526DAB?style=flat&amp;labelColor=575361" alt="Paper" height="20" align="absmiddle"></a><br>
-  <img src="https://img.shields.io/badge/M1-Artifacts-69528e?style=flat&amp;labelColor=575361" alt="M1 Artifacts" height="20" align="absmiddle"> <a href="#a5"><img src="https://img.shields.io/badge/Task-A5-706779?style=flat&amp;labelColor=575361" alt="A5" height="20" align="absmiddle"></a> <a href="https://zrrraa.github.io/Awesome-AI-Assisted-Semiconductor-Manufacturing/explore.html?stage=L2"><img src="https://img.shields.io/badge/L2-Prediction-705697?style=flat&amp;labelColor=575361" alt="L2 Prediction" height="20" align="absmiddle"></a>
-
-- <a id="shim2021c035d"></a>***Adaptive fault detection framework for recipe transition in semiconductor manufacturing*** <img src="https://img.shields.io/badge/CAIE-2021-74658C?style=flat&amp;labelColor=575361" alt="CAIE21" height="20" align="absmiddle" title="Computers &amp; Industrial Engineering"><br>
-  <sub>Jaewoong Shim, Sungzoon Cho, Euiseok Kum, Suho Jeong</sub>
-
-  <a href="https://doi.org/10.1016/j.cie.2021.107632"><img src="https://img.shields.io/badge/%E2%86%97-Paper-526DAB?style=flat&amp;labelColor=575361" alt="Paper" height="20" align="absmiddle"></a><br>
   <img src="https://img.shields.io/badge/M1-Artifacts-69528e?style=flat&amp;labelColor=575361" alt="M1 Artifacts" height="20" align="absmiddle"> <a href="#a5"><img src="https://img.shields.io/badge/Task-A5-706779?style=flat&amp;labelColor=575361" alt="A5" height="20" align="absmiddle"></a> <a href="https://zrrraa.github.io/Awesome-AI-Assisted-Semiconductor-Manufacturing/explore.html?stage=L2"><img src="https://img.shields.io/badge/L2-Prediction-705697?style=flat&amp;labelColor=575361" alt="L2 Prediction" height="20" align="absmiddle"></a>
 
 - <a id="ngow2021a4492"></a>***Diagnostic-driven yield engineering under atypical wafer foundry conditions*** <img src="https://img.shields.io/badge/Microelectronics%20Reliability-2021-74658C?style=flat&amp;labelColor=575361" alt="Microelectronics Reliability21" height="20" align="absmiddle" title="Microelectronics Reliability"><br>

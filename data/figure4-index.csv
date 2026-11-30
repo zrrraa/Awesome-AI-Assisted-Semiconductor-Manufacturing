@@ -95,7 +95,7 @@ MAIPPO OHT dispatch,2025,R3,chou2025emptyvehicles,Multiagent reinforcement learn
 Coherent control,2025,E3,kotcher2025bd3ec,Implementation & Application of Coherent Control Systems: Digital Twin (High-Frequency Open Loop) with R2R (Low-Frequency Closed Loop),10.1109/asmc64512.2025.11010422
 Tool-grouped RUL,2025,E2,wright2025f54b8,A Tool Grouping-Based Approach to Remaining Useful Life Prediction for Predictive Maintenance in Semiconductor Manufacturing,10.1109/asmc64512.2025.11010451
 AMHS twin calibration,2025,R3,kang20250ee32,A Digital Twin Calibration for an Automated Material Handling System in a Semiconductor Fab,10.1016/j.jmsy.2025.04.015
-GFA-VM,2025,P4,lin2025075d4,Large Pre-Trained Models and Few-Shot Fine-Tuning for Virtual Metrology: A Framework for Uncertainty-Driven Adaptive Process Control in Semiconductor Manufacturing,10.1109/tase.2025.3568010
+GFA-VM,2025,P2,lin2025075d4,Large Pre-Trained Models and Few-Shot Fine-Tuning for Virtual Metrology: A Framework for Uncertainty-Driven Adaptive Process Control in Semiconductor Manufacturing,10.1109/tase.2025.3568010
 MIIC anomaly benchmark,2025,A2,barusco2025ad0c4,Evaluating Modern Visual Anomaly Detection Approaches in Semiconductor Manufacturing: A Comparative Study,10.1016/j.ifacol.2025.12.018
 Dispatch scalability,2025,R2,stockermann2025scalability,Scalability of reinforcement learning methods for dispatching in semiconductor frontend fabs: a comparison of open-source models with real industry datasets,10.1007/s00170-025-16117-2
 FL-SSDAN,2025,E1,suh2025flssdan,FL-SSDAN: Fleet-level semi-supervised domain adaptation network for fault diagnosis of overhead hoist transports,10.1093/jcde/qwaf058

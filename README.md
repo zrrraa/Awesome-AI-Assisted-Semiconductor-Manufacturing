@@ -26,9 +26,9 @@
 
 ## Survey snapshot
 
-[Figure 3 study assignments](https://github.com/zrrraa/Awesome-AI-Assisted-Semiconductor-Manufacturing/blob/survey-2026-12-01/docs/assets/reviewed-studies.csv) · [Figure 4 timeline index](https://github.com/zrrraa/Awesome-AI-Assisted-Semiconductor-Manufacturing/blob/survey-2026-12-01/data/figure4-index.csv) · [15 background references](https://github.com/zrrraa/Awesome-AI-Assisted-Semiconductor-Manufacturing/blob/survey-2026-12-01/data/background.bib)
+[Figure 3 study assignments](https://github.com/zrrraa/Awesome-AI-Assisted-Semiconductor-Manufacturing/blob/survey-2026-12-01-reviewed/docs/assets/reviewed-studies.csv) · [Figure 4 timeline index](https://github.com/zrrraa/Awesome-AI-Assisted-Semiconductor-Manufacturing/blob/survey-2026-12-01-reviewed/data/figure4-index.csv) · [15 background references](https://github.com/zrrraa/Awesome-AI-Assisted-Semiconductor-Manufacturing/blob/survey-2026-12-01-reviewed/data/background.bib)
 
-The 257 manufacturing studies each contribute once to their scope total in Figure 3. A study may address several AI stages. The table gives both the task where the study is discussed and the scope used in the figure. The timeline index identifies the publications behind all 114 labels.
+The 257 manufacturing studies each contribute once to their scope total in Figure 3. A study may address several AI stages. The table gives both the task assigned to the study and the scope used in the figure. The timeline index identifies the publications behind all 114 labels.
 
 ## 💡 About
 

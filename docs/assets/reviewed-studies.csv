@@ -80,6 +80,7 @@ liu2024scatterometry,Inverse optical scatterometry using sketch-guided deep lear
 xu202264482,Data-Driven Adaptive Virtual Metrology for Yield Prediction in Multibatch Wafers,2022,A4,artifacts,artifacts,0,1,0,0,0,,https://doi.org/10.1109/tii.2022.3162268
 lenhard20228f006,Integrated Circuit Die-Level Yield Prediction Using Deep Learning,2022,A4,artifacts,artifacts,0,1,0,0,0,,https://doi.org/10.1109/asmc54647.2022.9792526
 choe2022fefetvariation,Machine Learning Assisted Statistical Variation Analysis of Ferroelectric Transistors: From Experimental Metrology to Predictive Modeling,2022,A4,artifacts,artifacts,0,1,0,0,0,,https://doi.org/10.1109/vlsitechnologyandcir46769.2022.9830392
+shim2021c035d,Adaptive fault detection framework for recipe transition in semiconductor manufacturing,2021,A4,artifacts,artifacts,0,1,0,0,0,,https://doi.org/10.1016/j.cie.2021.107632
 fan2020ffc2d,Defective wafer detection using a denoising autoencoder for semiconductor manufacturing processes,2020,A4,artifacts,artifacts,0,1,0,0,0,,https://doi.org/10.1016/j.aei.2020.101166
 tan2015evolutionaryfam,Evolutionary Fuzzy ARTMAP Neural Networks for Classification of Semiconductor Defects,2015,A4,artifacts,artifacts,0,1,0,0,0,,https://doi.org/10.1109/TNNLS.2014.2329097
 weiss2013earlyquality,Improving Quality Control by Early Prediction of Manufacturing Outcomes,2013,A4,artifacts,artifacts,0,1,0,1,0,,https://doi.org/10.1145/2487575.2488192
@@ -91,7 +92,6 @@ ide2025fa115,Cross-Process Defect Attribution Using Potential Loss Analysis,2025
 jiang2025fabthink,FabThink: A Wafer Analysis Multimodal LLM via Chain-of-Thought-Driven Retrieval Augmentation,2025,A5,artifacts,artifacts,1,0,1,0,0,,https://doi.org/10.1109/iccad66269.2025.11240663
 chen202341da3,A Unified Framework for Layout Pattern Analysis With Deep Causal Estimation,2023,A5,artifacts,artifacts,1,0,1,0,0,,https://doi.org/10.1109/tcad.2022.3192363
 lee2022a06d0,Attention Mechanism-Based Root Cause Analysis for Semiconductor Yield Enhancement Considering the Order of Manufacturing Processes,2022,A5,artifacts,artifacts,0,1,0,0,0,,https://doi.org/10.1109/tsm.2022.3156600
-shim2021c035d,Adaptive fault detection framework for recipe transition in semiconductor manufacturing,2021,A5,artifacts,artifacts,0,1,0,0,0,,https://doi.org/10.1016/j.cie.2021.107632
 ngow2021a4492,Diagnostic-driven yield engineering under atypical wafer foundry conditions,2021,A5,artifacts,artifacts,0,0,1,0,0,,https://doi.org/10.1016/j.microrel.2021.114076
 cheng2020testpathdiagnosis,Wafer-Level Test Path Pattern Recognition and Test Characteristics for Test-Induced Defect Diagnosis,2020,A5,artifacts,artifacts,1,0,1,0,0,,https://doi.org/10.23919/date48585.2020.9116546
 bankapalli201965162,TCAD Augmented Machine Learning for Semiconductor Device Failure Troubleshooting and Reverse Engineering,2019,A5,artifacts,artifacts,0,1,0,0,0,,https://doi.org/10.1109/sispad.2019.8870467
@@ -129,6 +129,8 @@ wise1999d6164,"A comparison of principal component analysis, multiway principal 
 breidung20257f82a,Process Data-Driven Machine Learning for Non-Uniformity Prediction and Virtual Metrology in Chemical Mechanical Planarization,2026,P2,processes,processes,0,1,0,0,0,,https://doi.org/10.1007/s10845-025-02753-8
 lau2025c3fd5,Process-Aware Digital Twins by Deep Learning for DUV Photolithography and Plasma Etch,2025,P2,processes,processes,0,1,0,0,0,,https://doi.org/10.1109/tsm.2025.3582194
 yang2025ikddit,Photolithography Overlay Map Generation with Implicit Knowledge Distillation Diffusion Transformer,2025,P2,processes,processes,0,1,0,0,0,,https://openaccess.thecvf.com/content/ICCV2025/html/Yang_Photolithography_Overlay_Map_Generation_with_Implicit_Knowledge_Distillation_Diffusion_Transformer_ICCV_2025_paper.html
+han2025309c6,A Comparative Study of Semiconductor Virtual Metrology Methods and Novel Algorithmic Framework for Dynamic Sampling,2025,P2,processes,processes,0,1,0,1,0,,https://doi.org/10.1109/tsm.2025.3531920
+lin2025075d4,Large Pre-Trained Models and Few-Shot Fine-Tuning for Virtual Metrology: A Framework for Uncertainty-Driven Adaptive Process Control in Semiconductor Manufacturing,2025,P2,processes,processes,0,1,0,1,0,,https://doi.org/10.1109/tase.2025.3568010
 ou2024da0be,Industrial data-driven machine learning soft sensing for optimal operation of etching tools,2024,P2,processes,processes,0,1,0,0,0,,https://doi.org/10.1016/j.dche.2024.100195
 xia2022hgcn,A novel hypergraph convolution network-based approach for predicting the material removal rate in chemical mechanical planarization,2022,P2,processes,processes,0,1,0,0,0,,https://doi.org/10.1007/s10845-021-01784-1
 shim2022activevm,Domain-adaptive active learning for cost-effective virtual metrology modeling,2022,P2,processes,processes,0,1,0,1,0,,https://doi.org/10.1016/j.compind.2021.103572
@@ -156,9 +158,7 @@ li2022atomisticprocess,Towards accurate and efficient process simulations based 
 senoner20223145a,Using Explainable Artificial Intelligence to Improve Process Quality: Evidence from Semiconductor Manufacturing,2022,P3,processes,processes,0,1,1,1,0,,https://doi.org/10.1287/mnsc.2021.4190
 yu2021cmpoptimization,CMP Process Optimization Engineering by Machine Learning,2021,P3,processes,processes,0,1,0,1,1,,https://doi.org/10.1109/TSM.2021.3072361
 fan2026mixedr2r,A New Deep Reinforcement Learning Run-to-Run Control Algorithm for Mixed-Product Production Mode in Semiconductor Manufacturing,2026,P4,processes,processes,0,0,0,1,1,,https://doi.org/10.1109/tase.2025.3526675
-han2025309c6,A Comparative Study of Semiconductor Virtual Metrology Methods and Novel Algorithmic Framework for Dynamic Sampling,2025,P4,processes,processes,0,1,0,1,0,,https://doi.org/10.1109/tsm.2025.3531920
 ma2025scntd3,An intelligent MIMO run-to-run controller for semiconductor manufacturing processes based on an enhanced twin-delayed deep deterministic policy gradient algorithm,2025,P4,processes,processes,0,0,0,1,1,,https://doi.org/10.1007/s10489-025-06615-x
-lin2025075d4,Large Pre-Trained Models and Few-Shot Fine-Tuning for Virtual Metrology: A Framework for Uncertainty-Driven Adaptive Process Control in Semiconductor Manufacturing,2025,P4,processes,processes,0,1,0,1,0,,https://doi.org/10.1109/tase.2025.3568010
 ma2024cef19,Deep Reinforcement Learning-Assisted Extended State Observer for Run-to-Run Control in the Semiconductor Manufacturing Process,2024,P4,processes,processes,0,0,0,1,1,,https://doi.org/10.1177/01423312241229492
 li2024rlcontrol,Reinforcement learning for process control with application in semiconductor manufacturing,2024,P4,processes,processes,0,1,0,1,1,,https://doi.org/10.1080/24725854.2023.2219290
 chien2022fb17f,Decision-Based Virtual Metrology for Advanced Process Control to Empower Smart Production and an Empirical Study for Semiconductor Manufacturing,2022,P4,processes,processes,0,1,0,1,0,,https://doi.org/10.1016/j.cie.2022.108245
