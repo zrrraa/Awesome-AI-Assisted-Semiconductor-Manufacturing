@@ -44,12 +44,6 @@
       ],
       "scope": "artifacts"
     },
-    "tello2018494e4": {
-      "stages": [
-        "L1"
-      ],
-      "scope": "artifacts"
-    },
     "nakazawa20199c306": {
       "stages": [
         "L1"
@@ -62,25 +56,7 @@
       ],
       "scope": "artifacts"
     },
-    "kong202040838": {
-      "stages": [
-        "L1"
-      ],
-      "scope": "artifacts"
-    },
-    "tsai2020wafer": {
-      "stages": [
-        "L1"
-      ],
-      "scope": "artifacts"
-    },
     "wang2020dcnet": {
-      "stages": [
-        "L1"
-      ],
-      "scope": "artifacts"
-    },
-    "chen20210cf5d": {
       "stages": [
         "L1"
       ],
@@ -92,31 +68,7 @@
       ],
       "scope": "artifacts"
     },
-    "hu2021contrastivewafer": {
-      "stages": [
-        "L1"
-      ],
-      "scope": "artifacts"
-    },
-    "kim202138343": {
-      "stages": [
-        "L1"
-      ],
-      "scope": "artifacts"
-    },
-    "shon2021d0034": {
-      "stages": [
-        "L1"
-      ],
-      "scope": "artifacts"
-    },
     "yu2021ccaa7": {
-      "stages": [
-        "L1"
-      ],
-      "scope": "artifacts"
-    },
-    "ebayyeh2022wafercaps": {
       "stages": [
         "L1"
       ],
@@ -134,49 +86,13 @@
       ],
       "scope": "artifacts"
     },
-    "sarpietro20228b9f2": {
-      "stages": [
-        "L1"
-      ],
-      "scope": "artifacts"
-    },
-    "tziolas2022imbalanced": {
-      "stages": [
-        "L1"
-      ],
-      "scope": "artifacts"
-    },
     "wei2022msftrans": {
       "stages": [
         "L1"
       ],
       "scope": "artifacts"
     },
-    "batool2023a2cnn": {
-      "stages": [
-        "L1"
-      ],
-      "scope": "artifacts"
-    },
     "lee20232e276": {
-      "stages": [
-        "L1"
-      ],
-      "scope": "artifacts"
-    },
-    "rundo202387b0b": {
-      "stages": [
-        "L1"
-      ],
-      "scope": "artifacts"
-    },
-    "sang2023f1df5": {
-      "stages": [
-        "L1"
-      ],
-      "scope": "artifacts"
-    },
-    "shin2023efficient": {
       "stages": [
         "L1"
       ],
@@ -200,12 +116,6 @@
       ],
       "scope": "artifacts"
     },
-    "mishra2024wafercap": {
-      "stages": [
-        "L1"
-      ],
-      "scope": "artifacts"
-    },
     "pandaram2024wassabi": {
       "stages": [
         "L1",
@@ -219,18 +129,6 @@
       ],
       "scope": "artifacts"
     },
-    "lee2025ensemblewafer": {
-      "stages": [
-        "L1"
-      ],
-      "scope": "artifacts"
-    },
-    "nagamura2025capsnet": {
-      "stages": [
-        "L1"
-      ],
-      "scope": "artifacts"
-    },
     "shin2025unknownwafer": {
       "stages": [
         "L1",
@@ -238,19 +136,7 @@
       ],
       "scope": "artifacts"
     },
-    "tsai2025g2lgan": {
-      "stages": [
-        "L1"
-      ],
-      "scope": "artifacts"
-    },
     "cao2026zeroshotwafer": {
-      "stages": [
-        "L1"
-      ],
-      "scope": "artifacts"
-    },
-    "yue2026incilm": {
       "stages": [
         "L1"
       ],
@@ -268,43 +154,13 @@
       ],
       "scope": "artifacts"
     },
-    "patel20201ba46": {
-      "stages": [
-        "L1"
-      ],
-      "scope": "artifacts"
-    },
-    "phua2020d8bb3": {
-      "stages": [
-        "L1"
-      ],
-      "scope": "artifacts"
-    },
     "chen2021xraywire": {
       "stages": [
         "L1"
       ],
       "scope": "artifacts"
     },
-    "evanschitzky2021e806e": {
-      "stages": [
-        "L1"
-      ],
-      "scope": "artifacts"
-    },
     "kim2021fe009": {
-      "stages": [
-        "L1"
-      ],
-      "scope": "artifacts"
-    },
-    "dey202280520": {
-      "stages": [
-        "L1"
-      ],
-      "scope": "artifacts"
-    },
-    "dey202281985": {
       "stages": [
         "L1"
       ],
@@ -328,61 +184,7 @@
       ],
       "scope": "artifacts"
     },
-    "sweeney2022db52a": {
-      "stages": [
-        "L1"
-      ],
-      "scope": "artifacts"
-    },
-    "yan202279ccc": {
-      "stages": [
-        "L1"
-      ],
-      "scope": "artifacts"
-    },
-    "de20232711d": {
-      "stages": [
-        "L1"
-      ],
-      "scope": "artifacts"
-    },
-    "deridder2023semidiff": {
-      "stages": [
-        "L1"
-      ],
-      "scope": "artifacts"
-    },
-    "huang2023atnet": {
-      "stages": [
-        "L1"
-      ],
-      "scope": "artifacts"
-    },
-    "zhan2023lmnet": {
-      "stages": [
-        "L1"
-      ],
-      "scope": "artifacts"
-    },
-    "choi202459d1e": {
-      "stages": [
-        "L1"
-      ],
-      "scope": "artifacts"
-    },
-    "dey2024semgeneration": {
-      "stages": [
-        "L1"
-      ],
-      "scope": "artifacts"
-    },
     "jin2024semclip": {
-      "stages": [
-        "L1"
-      ],
-      "scope": "artifacts"
-    },
-    "qiao20249632b": {
       "stages": [
         "L1"
       ],
@@ -412,61 +214,13 @@
       ],
       "scope": "artifacts"
     },
-    "gu2025nanotomography": {
-      "stages": [
-        "L1"
-      ],
-      "scope": "artifacts"
-    },
-    "hasic2025carinthia": {
-      "stages": [
-        "L1"
-      ],
-      "scope": "artifacts"
-    },
     "huang2025semvit": {
       "stages": [
         "L1"
       ],
       "scope": "artifacts"
     },
-    "jeong2025mtformer": {
-      "stages": [
-        "L1"
-      ],
-      "scope": "artifacts"
-    },
-    "made2025anomalyspy": {
-      "stages": [
-        "L1"
-      ],
-      "scope": "artifacts"
-    },
     "park2025semdenoise": {
-      "stages": [
-        "L1"
-      ],
-      "scope": "artifacts"
-    },
-    "stegmann2025fibsem": {
-      "stages": [
-        "L1"
-      ],
-      "scope": "artifacts"
-    },
-    "zhao2025intrinsic": {
-      "stages": [
-        "L1"
-      ],
-      "scope": "artifacts"
-    },
-    "cai20269b965": {
-      "stages": [
-        "L2"
-      ],
-      "scope": "artifacts"
-    },
-    "chen2026segsem": {
       "stages": [
         "L1"
       ],
@@ -484,12 +238,6 @@
       ],
       "scope": "artifacts"
     },
-    "liang2026556ee": {
-      "stages": [
-        "L1"
-      ],
-      "scope": "artifacts"
-    },
     "poniatowski2026semda": {
       "stages": [
         "L1"
@@ -497,12 +245,6 @@
       "scope": "artifacts"
     },
     "shao2026recamenet": {
-      "stages": [
-        "L1"
-      ],
-      "scope": "artifacts"
-    },
-    "zeng202688ade": {
       "stages": [
         "L1"
       ],
@@ -520,12 +262,6 @@
       ],
       "scope": "artifacts"
     },
-    "park2018lithoaware": {
-      "stages": [
-        "L2"
-      ],
-      "scope": "artifacts"
-    },
     "xu2018sraflearning": {
       "stages": [
         "L4"
@@ -535,18 +271,6 @@
     "chen2019regionhotspot": {
       "stages": [
         "L2"
-      ],
-      "scope": "artifacts"
-    },
-    "choi2019nncopc": {
-      "stages": [
-        "L4"
-      ],
-      "scope": "artifacts"
-    },
-    "geng2019sraf": {
-      "stages": [
-        "L4"
       ],
       "scope": "artifacts"
     },
@@ -582,12 +306,6 @@
       ],
       "scope": "artifacts"
     },
-    "zepka201942c07": {
-      "stages": [
-        "L2"
-      ],
-      "scope": "artifacts"
-    },
     "chen2020damo": {
       "stages": [
         "L2",
@@ -601,29 +319,9 @@
       ],
       "scope": "artifacts"
     },
-    "li2020layoutdecomposition": {
-      "stages": [
-        "L4"
-      ],
-      "scope": "artifacts"
-    },
-    "ma2020ade32": {
-      "stages": [
-        "L1",
-        "L2",
-        "L4"
-      ],
-      "scope": "artifacts"
-    },
     "yang2020ganopc": {
       "stages": [
         "L4"
-      ],
-      "scope": "artifacts"
-    },
-    "zepka2020ee692": {
-      "stages": [
-        "L2"
       ],
       "scope": "artifacts"
     },
@@ -639,18 +337,6 @@
       ],
       "scope": "artifacts"
     },
-    "huang2021hybridhotspot": {
-      "stages": [
-        "L2"
-      ],
-      "scope": "artifacts"
-    },
-    "jiang2021binarizedhotspot": {
-      "stages": [
-        "L2"
-      ],
-      "scope": "artifacts"
-    },
     "shao2021lithonet": {
       "stages": [
         "L2",
@@ -658,33 +344,9 @@
       ],
       "scope": "artifacts"
     },
-    "zhu2021transformerhotspot": {
-      "stages": [
-        "L2"
-      ],
-      "scope": "artifacts"
-    },
     "ciou20223e031": {
       "stages": [
         "L2",
-        "L4"
-      ],
-      "scope": "artifacts"
-    },
-    "gai2022fcntransferhotspot": {
-      "stages": [
-        "L2"
-      ],
-      "scope": "artifacts"
-    },
-    "geng2022metrichotspot": {
-      "stages": [
-        "L2"
-      ],
-      "scope": "artifacts"
-    },
-    "yang2022cfno": {
-      "stages": [
         "L4"
       ],
       "scope": "artifacts"
@@ -701,28 +363,9 @@
       ],
       "scope": "artifacts"
     },
-    "zhong2022decompositionmask": {
-      "stages": [
-        "L4"
-      ],
-      "scope": "artifacts"
-    },
-    "liu2023lada": {
-      "stages": [
-        "L2",
-        "L4"
-      ],
-      "scope": "artifacts"
-    },
     "zheng2023e64a8": {
       "stages": [
         "L2",
-        "L4"
-      ],
-      "scope": "artifacts"
-    },
-    "chen2024diffsmo": {
-      "stages": [
         "L4"
       ],
       "scope": "artifacts"
@@ -733,19 +376,7 @@
       ],
       "scope": "artifacts"
     },
-    "chiu202482b38": {
-      "stages": [
-        "L4"
-      ],
-      "scope": "artifacts"
-    },
     "liang2024camo": {
-      "stages": [
-        "L4"
-      ],
-      "scope": "artifacts"
-    },
-    "liang2024rlopc": {
       "stages": [
         "L4"
       ],
@@ -775,12 +406,6 @@
       ],
       "scope": "artifacts"
     },
-    "hu2025maskopt": {
-      "stages": [
-        "L4"
-      ],
-      "scope": "artifacts"
-    },
     "jin2025unitho": {
       "stages": [
         "L2",
@@ -788,68 +413,7 @@
       ],
       "scope": "artifacts"
     },
-    "shao2025lithohod": {
-      "stages": [
-        "L2"
-      ],
-      "scope": "artifacts"
-    },
-    "sun2025errormarkerhotspot": {
-      "stages": [
-        "L2"
-      ],
-      "scope": "artifacts"
-    },
-    "tseng202595bad": {
-      "stages": [
-        "L2"
-      ],
-      "scope": "artifacts"
-    },
-    "wang2025lmlitho": {
-      "stages": [
-        "L2",
-        "L4"
-      ],
-      "scope": "artifacts"
-    },
-    "wang2025polygonhotspot": {
-      "stages": [
-        "L2"
-      ],
-      "scope": "artifacts"
-    },
-    "wu20258bd25": {
-      "stages": [
-        "L4"
-      ],
-      "scope": "artifacts"
-    },
-    "yu2025rulelearner": {
-      "stages": [
-        "L4"
-      ],
-      "scope": "artifacts"
-    },
-    "zheng2025lithopatternbase": {
-      "stages": [
-        "L4"
-      ],
-      "scope": "artifacts"
-    },
     "chen2026bismo": {
-      "stages": [
-        "L4"
-      ],
-      "scope": "artifacts"
-    },
-    "he2026lithomamba": {
-      "stages": [
-        "L2"
-      ],
-      "scope": "artifacts"
-    },
-    "hu2026morphopc": {
       "stages": [
         "L4"
       ],
@@ -874,33 +438,8 @@
       ],
       "scope": "artifacts"
     },
-    "ma2026vectorcorrection": {
-      "stages": [
-        "L4"
-      ],
-      "scope": "artifacts"
-    },
-    "xu2026hiilt": {
-      "stages": [
-        "L4"
-      ],
-      "scope": "artifacts"
-    },
-    "yang2026generativeilt": {
-      "stages": [
-        "L4"
-      ],
-      "scope": "artifacts"
-    },
     "zhang2026circlemwco": {
       "stages": [
-        "L4"
-      ],
-      "scope": "artifacts"
-    },
-    "zhu2026innilt": {
-      "stages": [
-        "L2",
         "L4"
       ],
       "scope": "artifacts"
@@ -911,32 +450,7 @@
       ],
       "scope": "artifacts"
     },
-    "kim201950127": {
-      "stages": [
-        "L2",
-        "L4"
-      ],
-      "scope": "artifacts"
-    },
     "fan2020ffc2d": {
-      "stages": [
-        "L2"
-      ],
-      "scope": "artifacts"
-    },
-    "jiang20200e8fa": {
-      "stages": [
-        "L2"
-      ],
-      "scope": "artifacts"
-    },
-    "kim202087f46": {
-      "stages": [
-        "L2"
-      ],
-      "scope": "artifacts"
-    },
-    "jiang202163d26": {
       "stages": [
         "L2"
       ],
@@ -960,25 +474,6 @@
       ],
       "scope": "artifacts"
     },
-    "jayaram20237b80c": {
-      "stages": [
-        "L2",
-        "L4"
-      ],
-      "scope": "artifacts"
-    },
-    "lee202307f0d": {
-      "stages": [
-        "L2"
-      ],
-      "scope": "artifacts"
-    },
-    "guo2024040f0": {
-      "stages": [
-        "L2"
-      ],
-      "scope": "artifacts"
-    },
     "liu2024scatterometry": {
       "stages": [
         "L2"
@@ -991,36 +486,9 @@
       ],
       "scope": "artifacts"
     },
-    "chen2025hierarchical": {
-      "stages": [
-        "L2"
-      ],
-      "scope": "artifacts"
-    },
-    "chen2025warpagefloorplan": {
-      "stages": [
-        "L2",
-        "L4"
-      ],
-      "scope": "artifacts"
-    },
     "dey2025069aa": {
       "stages": [
         "L2"
-      ],
-      "scope": "artifacts"
-    },
-    "kottur2025289c0": {
-      "stages": [
-        "L1",
-        "L4"
-      ],
-      "scope": "artifacts"
-    },
-    "wang2025warpage": {
-      "stages": [
-        "L2",
-        "L4"
       ],
       "scope": "artifacts"
     },
@@ -1028,12 +496,6 @@
       "stages": [
         "L2",
         "L3"
-      ],
-      "scope": "artifacts"
-    },
-    "jo202640d49": {
-      "stages": [
-        "L2"
       ],
       "scope": "artifacts"
     },
@@ -1057,29 +519,9 @@
       ],
       "scope": "artifacts"
     },
-    "chen20187a527": {
-      "stages": [
-        "L1",
-        "L3"
-      ],
-      "scope": "artifacts"
-    },
     "bankapalli201965162": {
       "stages": [
         "L2"
-      ],
-      "scope": "artifacts"
-    },
-    "lee2019541c8": {
-      "stages": [
-        "L2"
-      ],
-      "scope": "artifacts"
-    },
-    "teo2019b221c": {
-      "stages": [
-        "L2",
-        "L3"
       ],
       "scope": "artifacts"
     },
@@ -1087,14 +529,6 @@
       "stages": [
         "L1",
         "L3"
-      ],
-      "scope": "artifacts"
-    },
-    "kwan202100cc1": {
-      "stages": [
-        "L1",
-        "L2",
-        "L4"
       ],
       "scope": "artifacts"
     },
@@ -1116,40 +550,7 @@
       ],
       "scope": "artifacts"
     },
-    "zhang2022fef35": {
-      "stages": [
-        "L3"
-      ],
-      "scope": "artifacts"
-    },
     "chen202341da3": {
-      "stages": [
-        "L1",
-        "L3"
-      ],
-      "scope": "artifacts"
-    },
-    "kim2023sensormining": {
-      "stages": [
-        "L2",
-        "L3"
-      ],
-      "scope": "artifacts"
-    },
-    "braakman20246d915": {
-      "stages": [
-        "L1"
-      ],
-      "scope": "artifacts"
-    },
-    "dobrovsky2025c34c6": {
-      "stages": [
-        "L3",
-        "L4"
-      ],
-      "scope": "artifacts"
-    },
-    "gu2025wamglm": {
       "stages": [
         "L1",
         "L3"
@@ -1166,39 +567,6 @@
     "jiang2025fabthink": {
       "stages": [
         "L1",
-        "L3"
-      ],
-      "scope": "artifacts"
-    },
-    "miyaguchi202570622": {
-      "stages": [
-        "L3"
-      ],
-      "scope": "artifacts"
-    },
-    "miyaguchi202598da9": {
-      "stages": [
-        "L2",
-        "L3"
-      ],
-      "scope": "artifacts"
-    },
-    "shon202567e58": {
-      "stages": [
-        "L1",
-        "L3"
-      ],
-      "scope": "artifacts"
-    },
-    "choi202635868": {
-      "stages": [
-        "L2"
-      ],
-      "scope": "artifacts"
-    },
-    "doh2026f57e1": {
-      "stages": [
-        "L2",
         "L3"
       ],
       "scope": "artifacts"
@@ -1238,20 +606,6 @@
       ],
       "scope": "artifacts"
     },
-    "fazil2019869d1": {
-      "stages": [
-        "L2",
-        "L4"
-      ],
-      "scope": "artifacts"
-    },
-    "chuang2020ef69d": {
-      "stages": [
-        "L2",
-        "L4"
-      ],
-      "scope": "artifacts"
-    },
     "liu2020adaptivetest": {
       "stages": [
         "L2",
@@ -1277,13 +631,6 @@
       ],
       "scope": "artifacts"
     },
-    "najafihaghi2023resistiveopenfeatures": {
-      "stages": [
-        "L1",
-        "L4"
-      ],
-      "scope": "artifacts"
-    },
     "shao2023lithoactive": {
       "stages": [
         "L1",
@@ -1292,22 +639,9 @@
       ],
       "scope": "artifacts"
     },
-    "zhou20239bd46": {
-      "stages": [
-        "L1"
-      ],
-      "scope": "artifacts"
-    },
     "dekhovich2025ccb3b": {
       "stages": [
         "L1",
-        "L4"
-      ],
-      "scope": "artifacts"
-    },
-    "pan2025imbalance": {
-      "stages": [
-        "L2",
         "L4"
       ],
       "scope": "artifacts"
@@ -1326,12 +660,6 @@
       ],
       "scope": "artifacts"
     },
-    "wise199712719": {
-      "stages": [
-        "L1"
-      ],
-      "scope": "processes"
-    },
     "wise1999d6164": {
       "stages": [
         "L1"
@@ -1339,12 +667,6 @@
       "scope": "processes"
     },
     "yue2000c1aea": {
-      "stages": [
-        "L1"
-      ],
-      "scope": "processes"
-    },
-    "wise2001491ec": {
       "stages": [
         "L1"
       ],
@@ -1369,49 +691,6 @@
       ],
       "scope": "processes"
     },
-    "yang2010f5084": {
-      "stages": [
-        "L1"
-      ],
-      "scope": "processes"
-    },
-    "yang2011e904f": {
-      "stages": [
-        "L1"
-      ],
-      "scope": "processes"
-    },
-    "hong2013c1001": {
-      "stages": [
-        "L1"
-      ],
-      "scope": "processes"
-    },
-    "chien2014e02f6": {
-      "stages": [
-        "L1",
-        "L3"
-      ],
-      "scope": "processes"
-    },
-    "yang2014e6d7e": {
-      "stages": [
-        "L1"
-      ],
-      "scope": "processes"
-    },
-    "qin2015aa8d7": {
-      "stages": [
-        "L1"
-      ],
-      "scope": "processes"
-    },
-    "lee2016f61d1": {
-      "stages": [
-        "L1"
-      ],
-      "scope": "processes"
-    },
     "jang2017f6576": {
       "stages": [
         "L1"
@@ -1421,25 +700,6 @@
     "lee2017668e6": {
       "stages": [
         "L1"
-      ],
-      "scope": "processes"
-    },
-    "liu20175c61a": {
-      "stages": [
-        "L1"
-      ],
-      "scope": "processes"
-    },
-    "susto201774541": {
-      "stages": [
-        "L1"
-      ],
-      "scope": "processes"
-    },
-    "fan20192b3a7": {
-      "stages": [
-        "L1",
-        "L3"
       ],
       "scope": "processes"
     },
@@ -1467,51 +727,9 @@
       ],
       "scope": "processes"
     },
-    "kim202045b7b": {
-      "stages": [
-        "L1"
-      ],
-      "scope": "processes"
-    },
-    "yong20202ad46": {
-      "stages": [
-        "L1"
-      ],
-      "scope": "processes"
-    },
-    "chang202153a98": {
-      "stages": [
-        "L1"
-      ],
-      "scope": "processes"
-    },
     "hsu2021e0887": {
       "stages": [
         "L1"
-      ],
-      "scope": "processes"
-    },
-    "tchatchoua2021c146e": {
-      "stages": [
-        "L1"
-      ],
-      "scope": "processes"
-    },
-    "chien20221d9f3": {
-      "stages": [
-        "L1"
-      ],
-      "scope": "processes"
-    },
-    "fan20221bbda": {
-      "stages": [
-        "L2"
-      ],
-      "scope": "processes"
-    },
-    "jebril20227d2f9": {
-      "stages": [
-        "L2"
       ],
       "scope": "processes"
     },
@@ -1522,26 +740,6 @@
       "scope": "processes"
     },
     "maggipinto2022ebaeb": {
-      "stages": [
-        "L1"
-      ],
-      "scope": "processes"
-    },
-    "hwang2023e645d": {
-      "stages": [
-        "L1"
-      ],
-      "scope": "processes"
-    },
-    "alamin2024415c4": {
-      "stages": [
-        "L1",
-        "L2",
-        "L4"
-      ],
-      "scope": "processes"
-    },
-    "kim2024endpoint": {
       "stages": [
         "L1"
       ],
@@ -1566,19 +764,6 @@
       ],
       "scope": "processes"
     },
-    "hwang2026fdff6": {
-      "stages": [
-        "L1",
-        "L2"
-      ],
-      "scope": "processes"
-    },
-    "li202676457": {
-      "stages": [
-        "L1"
-      ],
-      "scope": "processes"
-    },
     "hung20077cdb8": {
       "stages": [
         "L2"
@@ -1591,25 +776,7 @@
       ],
       "scope": "processes"
     },
-    "zhenyu201028502": {
-      "stages": [
-        "L2"
-      ],
-      "scope": "processes"
-    },
-    "besnard201268520": {
-      "stages": [
-        "L2"
-      ],
-      "scope": "processes"
-    },
     "lynn2012globalvm": {
-      "stages": [
-        "L2"
-      ],
-      "scope": "processes"
-    },
-    "hwang2014e385c": {
       "stages": [
         "L2"
       ],
@@ -1633,55 +800,6 @@
       ],
       "scope": "processes"
     },
-    "kang20161f504": {
-      "stages": [
-        "L2"
-      ],
-      "scope": "processes"
-    },
-    "di2017cmp": {
-      "stages": [
-        "L2"
-      ],
-      "scope": "processes"
-    },
-    "jang201748e2f": {
-      "stages": [
-        "L1",
-        "L2"
-      ],
-      "scope": "processes"
-    },
-    "jia2018gmdh": {
-      "stages": [
-        "L2"
-      ],
-      "scope": "processes"
-    },
-    "li2018cmpmodels": {
-      "stages": [
-        "L2"
-      ],
-      "scope": "processes"
-    },
-    "li2018stacking": {
-      "stages": [
-        "L2"
-      ],
-      "scope": "processes"
-    },
-    "maggipinto2018visionvm": {
-      "stages": [
-        "L2"
-      ],
-      "scope": "processes"
-    },
-    "park20189d296": {
-      "stages": [
-        "L2"
-      ],
-      "scope": "processes"
-    },
     "maggipinto2019deepvm": {
       "stages": [
         "L2"
@@ -1700,45 +818,7 @@
       ],
       "scope": "processes"
     },
-    "choi20218784a": {
-      "stages": [
-        "L2"
-      ],
-      "scope": "processes"
-    },
-    "xie2021cvdvm": {
-      "stages": [
-        "L2"
-      ],
-      "scope": "processes"
-    },
-    "yan2021e7690": {
-      "stages": [
-        "L1",
-        "L2"
-      ],
-      "scope": "processes"
-    },
     "zhang2021rescnn": {
-      "stages": [
-        "L2"
-      ],
-      "scope": "processes"
-    },
-    "choi20228b458": {
-      "stages": [
-        "L2"
-      ],
-      "scope": "processes"
-    },
-    "ji2022multitaskvm": {
-      "stages": [
-        "L2",
-        "L4"
-      ],
-      "scope": "processes"
-    },
-    "liu2022fusioncmp": {
       "stages": [
         "L2"
       ],
@@ -1751,19 +831,7 @@
       ],
       "scope": "processes"
     },
-    "tin20227d20a": {
-      "stages": [
-        "L2"
-      ],
-      "scope": "processes"
-    },
     "xia2022hgcn": {
-      "stages": [
-        "L2"
-      ],
-      "scope": "processes"
-    },
-    "fan202382079": {
       "stages": [
         "L2"
       ],
@@ -1781,35 +849,9 @@
       ],
       "scope": "processes"
     },
-    "chien2025conformalnil": {
-      "stages": [
-        "L2"
-      ],
-      "scope": "processes"
-    },
     "lau2025c3fd5": {
       "stages": [
         "L2"
-      ],
-      "scope": "processes"
-    },
-    "xu2025afcaf": {
-      "stages": [
-        "L2"
-      ],
-      "scope": "processes"
-    },
-    "card2000bbfce": {
-      "stages": [
-        "L2",
-        "L4"
-      ],
-      "scope": "processes"
-    },
-    "guler20215c53c": {
-      "stages": [
-        "L2",
-        "L4"
       ],
       "scope": "processes"
     },
@@ -1869,13 +911,6 @@
       ],
       "scope": "processes"
     },
-    "gu2025mfl": {
-      "stages": [
-        "L2",
-        "L4"
-      ],
-      "scope": "processes"
-    },
     "hu2025etchbo": {
       "stages": [
         "L2",
@@ -1890,32 +925,11 @@
       ],
       "scope": "processes"
     },
-    "wang20256a2b5": {
-      "stages": [
-        "L2",
-        "L4"
-      ],
-      "scope": "processes"
-    },
     "guo2026offlineetch": {
       "stages": [
         "L2",
         "L4",
         "L5"
-      ],
-      "scope": "processes"
-    },
-    "oh2026aa64b": {
-      "stages": [
-        "L2",
-        "L4"
-      ],
-      "scope": "processes"
-    },
-    "taye20266e9b8": {
-      "stages": [
-        "L2",
-        "L4"
       ],
       "scope": "processes"
     },
@@ -1927,26 +941,6 @@
       "scope": "processes"
     },
     "khan2008adaptivevm": {
-      "stages": [
-        "L2",
-        "L4",
-        "L5"
-      ],
-      "scope": "processes"
-    },
-    "cheng20117ab1f": {
-      "stages": [
-        "L2"
-      ],
-      "scope": "processes"
-    },
-    "cheng2012automaticvm": {
-      "stages": [
-        "L2"
-      ],
-      "scope": "processes"
-    },
-    "tamaki2012b7398": {
       "stages": [
         "L2",
         "L4",
@@ -1984,12 +978,6 @@
         "L2",
         "L4",
         "L5"
-      ],
-      "scope": "processes"
-    },
-    "feng2019onlinevm": {
-      "stages": [
-        "L2"
       ],
       "scope": "processes"
     },
@@ -2037,14 +1025,6 @@
       ],
       "scope": "processes"
     },
-    "jee202539713": {
-      "stages": [
-        "L2",
-        "L3",
-        "L4"
-      ],
-      "scope": "processes"
-    },
     "lin2025075d4": {
       "stages": [
         "L2",
@@ -2087,31 +1067,11 @@
       ],
       "scope": "equipment"
     },
-    "nawaz20143858a": {
-      "stages": [
-        "L1",
-        "L2",
-        "L3"
-      ],
-      "scope": "equipment"
-    },
     "biebl202097a6d": {
       "stages": [
         "L2",
         "L3",
         "L4"
-      ],
-      "scope": "equipment"
-    },
-    "burch2020c2f39": {
-      "stages": [
-        "L1"
-      ],
-      "scope": "equipment"
-    },
-    "park2021401c5": {
-      "stages": [
-        "L1"
       ],
       "scope": "equipment"
     },
@@ -2123,18 +1083,6 @@
       "scope": "equipment"
     },
     "kim2022edc63": {
-      "stages": [
-        "L1"
-      ],
-      "scope": "equipment"
-    },
-    "kwon20222cd2a": {
-      "stages": [
-        "L1"
-      ],
-      "scope": "equipment"
-    },
-    "choi20234516b": {
       "stages": [
         "L1"
       ],
@@ -2152,37 +1100,6 @@
       ],
       "scope": "equipment"
     },
-    "tchatchoua20230dea5": {
-      "stages": [
-        "L1"
-      ],
-      "scope": "equipment"
-    },
-    "choi20249939e": {
-      "stages": [
-        "L1"
-      ],
-      "scope": "equipment"
-    },
-    "jeon2024c0186": {
-      "stages": [
-        "L1"
-      ],
-      "scope": "equipment"
-    },
-    "hosseinpour202567aeb": {
-      "stages": [
-        "L1"
-      ],
-      "scope": "equipment"
-    },
-    "lin20256a3c7": {
-      "stages": [
-        "L2",
-        "L4"
-      ],
-      "scope": "equipment"
-    },
     "suh2025flssdan": {
       "stages": [
         "L1"
@@ -2196,21 +1113,9 @@
       ],
       "scope": "equipment"
     },
-    "bejani20261f69d": {
-      "stages": [
-        "L1"
-      ],
-      "scope": "equipment"
-    },
     "bejani2026d51c1": {
       "stages": [
         "L1"
-      ],
-      "scope": "equipment"
-    },
-    "kotcher20265a285": {
-      "stages": [
-        "L4"
       ],
       "scope": "equipment"
     },
@@ -2221,20 +1126,7 @@
       ],
       "scope": "equipment"
     },
-    "zhang202690939": {
-      "stages": [
-        "L1"
-      ],
-      "scope": "equipment"
-    },
     "susto2012calibration": {
-      "stages": [
-        "L2",
-        "L4"
-      ],
-      "scope": "equipment"
-    },
-    "susto2012implantation": {
       "stages": [
         "L2",
         "L4"
@@ -2251,19 +1143,6 @@
     "huang2018abrupt": {
       "stages": [
         "L1",
-        "L2"
-      ],
-      "scope": "equipment"
-    },
-    "singh2018ionrul": {
-      "stages": [
-        "L1",
-        "L2"
-      ],
-      "scope": "equipment"
-    },
-    "vishnu2018ionrul": {
-      "stages": [
         "L2"
       ],
       "scope": "equipment"
@@ -2300,44 +1179,7 @@
       ],
       "scope": "equipment"
     },
-    "zhao2022rultransformer": {
-      "stages": [
-        "L1",
-        "L2"
-      ],
-      "scope": "equipment"
-    },
-    "amato20239360b": {
-      "stages": [
-        "L1"
-      ],
-      "scope": "equipment"
-    },
-    "umeda20232b853": {
-      "stages": [
-        "L1"
-      ],
-      "scope": "equipment"
-    },
-    "wright2024dbf27": {
-      "stages": [
-        "L2"
-      ],
-      "scope": "equipment"
-    },
     "yuan2024multibranch": {
-      "stages": [
-        "L2"
-      ],
-      "scope": "equipment"
-    },
-    "minami2025similarity": {
-      "stages": [
-        "L2"
-      ],
-      "scope": "equipment"
-    },
-    "phongmoo202500cfe": {
       "stages": [
         "L2"
       ],
@@ -2346,12 +1188,6 @@
     "wright2025f54b8": {
       "stages": [
         "L2"
-      ],
-      "scope": "equipment"
-    },
-    "lee2026d8c0d": {
-      "stages": [
-        "L1"
       ],
       "scope": "equipment"
     },
@@ -2407,12 +1243,6 @@
       ],
       "scope": "production"
     },
-    "lee2021fd093": {
-      "stages": [
-        "L2"
-      ],
-      "scope": "production"
-    },
     "jain20033768a": {
       "stages": [
         "L4"
@@ -2434,34 +1264,7 @@
       ],
       "scope": "production"
     },
-    "zhang2011testscheduling": {
-      "stages": [
-        "L4"
-      ],
-      "scope": "production"
-    },
-    "li201352d3d": {
-      "stages": [
-        "L4",
-        "L5"
-      ],
-      "scope": "production"
-    },
     "waschneck201839410": {
-      "stages": [
-        "L4",
-        "L5"
-      ],
-      "scope": "production"
-    },
-    "ao2019jointmaintenance": {
-      "stages": [
-        "L4",
-        "L5"
-      ],
-      "scope": "production"
-    },
-    "kuhnle2019f619c": {
       "stages": [
         "L4",
         "L5"
@@ -2479,21 +1282,6 @@
       "stages": [],
       "scope": "production",
       "role": "Research testbed"
-    },
-    "wang2020518ac": {
-      "stages": [
-        "L2",
-        "L4"
-      ],
-      "scope": "production"
-    },
-    "wang20215fc36": {
-      "stages": [
-        "L2",
-        "L4",
-        "L5"
-      ],
-      "scope": "production"
     },
     "konstantelos20222142f": {
       "stages": [
@@ -2522,18 +1310,6 @@
       ],
       "scope": "production"
     },
-    "kim2024a6c40": {
-      "stages": [
-        "L4"
-      ],
-      "scope": "production"
-    },
-    "kong20244f826": {
-      "stages": [
-        "L4"
-      ],
-      "scope": "production"
-    },
     "may20243037e": {
       "stages": [
         "L2",
@@ -2555,24 +1331,10 @@
       ],
       "scope": "production"
     },
-    "choi2026cluster": {
-      "stages": [
-        "L4",
-        "L5"
-      ],
-      "scope": "production"
-    },
     "jang20254f60d": {
       "stages": [
         "L4",
         "L5"
-      ],
-      "scope": "production"
-    },
-    "jin20255ee21": {
-      "stages": [
-        "L2",
-        "L4"
       ],
       "scope": "production"
     },
@@ -2600,20 +1362,6 @@
     "ma2026batch": {
       "stages": [
         "L4"
-      ],
-      "scope": "production"
-    },
-    "xiang20260f869": {
-      "stages": [
-        "L4",
-        "L5"
-      ],
-      "scope": "production"
-    },
-    "xiang2026c5b20": {
-      "stages": [
-        "L4",
-        "L5"
       ],
       "scope": "production"
     },
@@ -2676,25 +1424,6 @@
       ],
       "scope": "production"
     },
-    "lee2017a0dc6": {
-      "stages": [
-        "L1",
-        "L2"
-      ],
-      "scope": "production"
-    },
-    "seok2021250cd": {
-      "stages": [
-        "L2"
-      ],
-      "scope": "production"
-    },
-    "singgih2021637f5": {
-      "stages": [
-        "L1"
-      ],
-      "scope": "production"
-    },
     "kovacs202260e51": {
       "stages": [],
       "scope": "production",
@@ -2717,12 +1446,6 @@
       "stages": [
         "L4",
         "L5"
-      ],
-      "scope": "production"
-    },
-    "pendyala202551ba8": {
-      "stages": [
-        "L2"
       ],
       "scope": "production"
     },
@@ -2782,28 +1505,10 @@
       ],
       "scope": "fabs"
     },
-    "ni202536ea7": {
-      "stages": [
-        "L2"
-      ],
-      "scope": "fabs"
-    },
-    "chang2026615da": {
-      "stages": [
-        "L1"
-      ],
-      "scope": "fabs"
-    },
     "jeon2026wastewater": {
       "stages": [
         "L2",
         "L4"
-      ],
-      "scope": "fabs"
-    },
-    "kim20264b9bc": {
-      "stages": [
-        "L2"
       ],
       "scope": "fabs"
     },
@@ -2812,21 +1517,6 @@
         "L2",
         "L4",
         "L5"
-      ],
-      "scope": "fabs"
-    },
-    "lee20268643f": {
-      "stages": [
-        "L2",
-        "L4"
-      ],
-      "scope": "fabs"
-    },
-    "li20268f0ba": {
-      "stages": [
-        "L1",
-        "L3",
-        "L4"
       ],
       "scope": "fabs"
     },
@@ -2849,12 +1539,6 @@
       ],
       "scope": "fabs"
     },
-    "hu2007waferlayout": {
-      "stages": [
-        "L4"
-      ],
-      "scope": "fabs"
-    },
     "khan2007d8b08": {
       "stages": [
         "L2",
@@ -2866,12 +1550,6 @@
     "wu2007capacitytrading": {
       "stages": [
         "L2",
-        "L4"
-      ],
-      "scope": "fabs"
-    },
-    "kopp2016qualification": {
-      "stages": [
         "L4"
       ],
       "scope": "fabs"
@@ -2912,24 +1590,11 @@
       ],
       "scope": "fabs"
     },
-    "andelfinger202675e11": {
-      "stages": [
-        "L4",
-        "L5"
-      ],
-      "scope": "fabs"
-    },
     "lee2026e9b08": {
       "stages": [
         "L4"
       ],
       "scope": "fabs"
-    },
-    "kwon2023resistcnn": {
-      "stages": [
-        "L2"
-      ],
-      "scope": "artifacts"
     },
     "fountain2000ictest": {
       "stages": [
@@ -2989,201 +1654,25 @@
       ],
       "scope": "processes"
     },
-    "jiang2024fabgpt": {
+    "pan2012chambermatching": {
       "stages": [
         "L1",
         "L3"
       ],
-      "scope": "artifacts"
+      "scope": "equipment"
     },
-    "chien201821d47": {
-      "stages": [
-        "L1",
-        "L2",
-        "L4"
-      ],
-      "scope": "fabs"
-    },
-    "lin2006vms": {
-      "stages": [
-        "L2"
-      ],
-      "scope": "processes"
-    },
-    "alawieh2016waferclustering": {
-      "stages": [
-        "L1"
-      ],
-      "scope": "artifacts"
-    },
-    "lee2023waferclassification": {
-      "stages": [
-        "L1"
-      ],
-      "scope": "artifacts"
-    },
-    "xu2016sraflearning": {
-      "stages": [
-        "L4"
-      ],
-      "scope": "artifacts"
-    },
-    "choi2016mlopc": {
-      "stages": [
-        "L4"
-      ],
-      "scope": "artifacts"
-    },
-    "yang2017hotspot": {
-      "stages": [
-        "L2"
-      ],
-      "scope": "artifacts"
-    },
-    "yang2018ganopc": {
-      "stages": [
-        "L4"
-      ],
-      "scope": "artifacts"
-    },
-    "jiang2019binarizedhotspot": {
-      "stages": [
-        "L2"
-      ],
-      "scope": "artifacts"
-    },
-    "geng2020metrichotspot": {
-      "stages": [
-        "L2"
-      ],
-      "scope": "artifacts"
-    },
-    "zhong2020decompositionmask": {
-      "stages": [
-        "L4"
-      ],
-      "scope": "artifacts"
-    },
-    "kwon2021resistkernels": {
-      "stages": [
-        "L2"
-      ],
-      "scope": "artifacts"
-    },
-    "chen2024bismo": {
-      "stages": [
-        "L4"
-      ],
-      "scope": "artifacts"
-    },
-    "zhang2024circleilt": {
-      "stages": [
-        "L4"
-      ],
-      "scope": "artifacts"
-    },
-    "chen2021causallayout": {
-      "stages": [
-        "L1",
-        "L3"
-      ],
-      "scope": "artifacts"
-    },
-    "tchatchoua2022resnet": {
+    "cherry2008toolmatching": {
       "stages": [
         "L1"
       ],
       "scope": "equipment"
     },
-    "susto2011epitaxy": {
+    "moyne2014chambermatching": {
       "stages": [
         "L2",
         "L4"
       ],
       "scope": "equipment"
-    },
-    "hassoun2019smt": {
-      "stages": [],
-      "scope": "production",
-      "role": "Research testbed"
-    },
-    "li2009virtualprobe": {
-      "stages": [
-        "L2"
-      ],
-      "scope": "artifacts"
-    },
-    "kim2017waferoptimization": {
-      "stages": [
-        "L4"
-      ],
-      "scope": "artifacts"
-    },
-    "alawieh2019gansraf": {
-      "stages": [
-        "L4"
-      ],
-      "scope": "artifacts"
-    },
-    "huang2008automaticvm": {
-      "stages": [
-        "L2"
-      ],
-      "scope": "processes"
-    },
-    "kao2011vmcontrol": {
-      "stages": [
-        "L2",
-        "L4",
-        "L5"
-      ],
-      "scope": "processes"
-    },
-    "pampuri2012multistepvm": {
-      "stages": [
-        "L2"
-      ],
-      "scope": "processes"
-    },
-    "terzi2017deepvm": {
-      "stages": [
-        "L2"
-      ],
-      "scope": "processes"
-    },
-    "hwang2020oht": {
-      "stages": [
-        "L4",
-        "L5"
-      ],
-      "scope": "production"
-    },
-    "yan2020virtualsem": {
-      "stages": [
-        "L2"
-      ],
-      "scope": "processes"
-    },
-    "imoto2018transfer": {
-      "stages": [
-        "L1"
-      ],
-      "scope": "artifacts"
-    },
-    "liu2018adaptivetest": {
-      "stages": [
-        "L2",
-        "L4"
-      ],
-      "scope": "artifacts"
-    },
-    "yu2020cmpoptimization": {
-      "stages": [
-        "L2",
-        "L4",
-        "L5"
-      ],
-      "scope": "processes"
     }
   }
 }
