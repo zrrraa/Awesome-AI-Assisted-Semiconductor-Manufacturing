@@ -4,7 +4,7 @@ Know a useful paper, dataset or implementation? [Open an issue](https://github.c
 
 ## Send a pull request
 
-1. Add the paper to its main task in `papers/`, keeping the list newest first. Copy a neighboring entry’s format.
+1. For manufacturing studies discussed in the current survey, add the paper to its main task in `papers/`, keeping the list newest first. Copy a neighboring entry’s format.
 2. Add its full BibTeX entry to `references.bib`, using the same citation key as the paper’s anchor. Include every author, publication year, venue and a DOI, publisher or arXiv URL.
 3. Add author-released code, project pages, models, datasets and arXiv links to `data/paper-resources.json`. Include the original paper page or official project URL that confirms the connection. Verified venue updates go in that file’s `venues` object. Conference badges use the conference year; journal and book badges use the publication year. When a conference year is missing from the venue name, add a verified `conference_year` with its source. Keep each version's own bibliography year; it drives entry sorting.
 4. Read the paper and add its AI-stage labels and catalogue scope to `data/ai-stages.json`, following the [stage guide](docs/ai-stages.md).
