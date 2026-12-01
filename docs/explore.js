@@ -48,7 +48,7 @@
   const searchText = new Map(
     papers.map((p) => [
       p.id,
-      normalize(p.title + " " + p.authors + " " + p.venue + " " + (p.publicationHistory || []).map(r => r.venue + " " + r.year).join(" ")),
+      normalize(p.title + " " + p.authors + " " + p.venue + " " + (p.publicationHistory || []).map(r => r.title + " " + r.venue + " " + r.year).join(" ")),
     ]),
   );
   let state,
@@ -209,11 +209,17 @@
       bottom.append(link);
     }
     for (const r of p.relatedPublications || []) {
-      const link = el("a", "paper-resource paper-version");
-      link.href = "explore.html?paper=" + encodeURIComponent(r.id);
+      const link = r.url ? external(r.url, "", "paper-resource paper-version") : el("a", "paper-resource paper-version");
+      if (!r.url) link.href = "explore.html?paper=" + encodeURIComponent(r.id);
       link.append(resourceIcon("Version"), document.createTextNode("Related " + r.kind.toLowerCase() + " · " + r.venueBadge));
       link.title = r.title;
       bottom.append(link);
+      for (const resource of r.resources || []) {
+        const extra = external(resource.url, "", "paper-resource");
+        extra.append(resourceIcon(resource.label), document.createTextNode(r.venueBadge + " · " + resource.label));
+        extra.title = r.title + " — " + resource.label;
+        bottom.append(extra);
+      }
     }
     if (p.countedWith) {
       const representative = byPaper.get(p.countedWith);

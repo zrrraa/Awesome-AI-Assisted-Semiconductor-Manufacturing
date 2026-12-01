@@ -42,6 +42,16 @@ class PublicationCountingTests(unittest.TestCase):
             self.assertIsNone(p['countedWith'])
             self.assertIn(target, [r['id'] for r in p['relatedPublications']])
 
+    def test_external_predecessor_is_linked_without_a_catalogue_entry(self):
+        papers = {p['id']: p for p in self.data['papers']}
+        self.assertNotIn('yang2018ganopc', papers)
+        version, = papers['yang2020ganopc']['relatedPublications']
+        self.assertEqual(version['url'], 'https://doi.org/10.1109/dac.2018.8465816')
+        self.assertEqual(version['venueBadge'], 'DAC 2018')
+        entry = self.outputs[ROOT/'papers/artifacts.md'].split('id="yang2020ganopc"', 1)[1].split('\n- <a id=', 1)[0]
+        self.assertIn('href="'+version['url']+'"', entry)
+        self.assertNotIn('#yang2018ganopc', entry)
+
     def test_explicit_counting_markers_match_statistical_exclusions(self):
         selection = json.loads((ROOT / 'data/research-groups.json').read_text(encoding='utf-8'))
         marked = {p['id']: p['countedWith'] for p in self.data['papers'] if p['countedWith']}

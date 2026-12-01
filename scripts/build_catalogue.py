@@ -104,7 +104,11 @@ def build():
         for r in predecessors:
             assert r['venue'] and r['title'] and r['url'].startswith('https://') and r['source'].startswith('https://'), key
             assert r['relationship'] == 'conference_predecessor' and r['year'] <= int(bib[key]['year']), key
-            assert r.get('key') in bibkeys, 'Each linked publication needs its own entry'
+            assert r.get('key') and r['key'] != key and 1900 <= r['year'], key
+            for resource in r.get('resources', []):
+                assert resource['label'] and resource['url'].startswith('https://') and resource['source'].startswith('https://'), key
+            if r['key'] not in bibkeys:
+                continue
             assert bib[r['key']]['type'].lower() == 'inproceedings', 'Expected a conference publication'
             assert int(bib[r['key']]['year']) == r['year'], 'Version year differs from bibliography'
             assert bibtext(bib[r['key']]['title']).casefold() == r['title'].casefold(), 'History title differs from conference entry'
@@ -120,14 +124,21 @@ def build():
     for p in papers:
         p['relatedPublications'] = []
     # Publication relationships describe provenance; they do not select chart records.
-    relations = [(r['key'], journal) for journal, rows in history.items() for r in rows]
-    assert len(relations) == len(set(relations)), 'Duplicate publication relationship'
-    for conference, journal in relations:
-        for source, target, kind in [(conference, journal, 'Journal'), (journal, conference, 'Conference')]:
-            p, other = by_id[source], by_id[target]
-            p['relatedPublications'].append({'id': target, 'kind': kind, 'title': other['title'],
-                                            'year': other['year'], 'venueBadge': other['venueBadge'],
-                                            'scope': other['scope']})
+    for journal, predecessors in history.items():
+        assert len({item['key'] for item in predecessors}) == len(predecessors), journal
+        for predecessor in predecessors:
+            conference = predecessor['key']
+            if conference not in by_id:
+                by_id[journal]['relatedPublications'].append({
+                    'kind': 'Conference', 'title': predecessor['title'], 'url': predecessor['url'],
+                    'year': predecessor['year'], 'venueBadge': f"{predecessor['venue']} {predecessor['year']}",
+                    'resources': predecessor.get('resources', [])})
+                continue
+            for source, target, kind in [(conference, journal, 'Journal'), (journal, conference, 'Conference')]:
+                other = by_id[target]
+                by_id[source]['relatedPublications'].append({
+                    'id': target, 'kind': kind, 'title': other['title'], 'year': other['year'],
+                    'venueBadge': other['venueBadge'], 'scope': other['scope']})
     counted_papers = [p for p in papers if p['isStudyRepresentative']]
     assert len(counted_papers) == len(research_keys)
     coverage = [{'scope': scope, 'total': sum(p['catalogueScope']==scope for p in counted_papers),
@@ -172,9 +183,13 @@ def build():
         else: author_line='  <sub>'+html.escape(p['authors'])+'</sub>\n\n'
         links=paper_links(p)
         resource_badges = [badges.link(r['label'],r['url'],icon=r['label'].split(' · ')[0]) for r in links]
-        resource_badges += [badges.link(r['venueBadge'], r['scope']+'.md#'+r['id'], kind='version',
-                                       relation=r['kind'], title='Related '+r['kind'].lower()+': '+r['title'])
-                            for r in p['relatedPublications']]
+        for version in p['relatedPublications']:
+            href = version['url'] if 'url' in version else version['scope']+'.md#'+version['id']
+            resource_badges.append(badges.link(version['venueBadge'], href, kind='version',
+                relation=version['kind'], title='Related '+version['kind'].lower()+': '+version['title']))
+            for resource in version.get('resources', []):
+                resource_badges.append(badges.link(version['venueBadge']+' · '+resource['label'],
+                    resource['url'], icon=resource['label']))
         if p['countedWith']:
             representative = by_id[p['countedWith']]
             resource_badges.append(badges.link('Counted with '+representative['venueBadge'],
