@@ -266,11 +266,12 @@
   }
   function render(append = false) {
     const task = byTask.get(state.task),
-      scopeIndex = scopes.indexOf(state.scope);
+      scopeIndex = scopes.indexOf(state.scope),
+      scopeLabel = state.scope ? state.scope[0].toUpperCase() + state.scope.slice(1) : "";
     $("#library-title").textContent = task
       ? task.id + " · " + task.title
       : state.scope
-        ? "AI for " + state.scope[0].toUpperCase() + state.scope.slice(1)
+        ? "AI for " + scopeLabel
         : state.stage
           ? stages[state.stage] || "Research testbeds"
           : "Explore the literature.";
@@ -288,7 +289,7 @@
       (task
         ? task.id + " · " + task.title
         : state.scope
-          ? "AI for " + state.scope[0].toUpperCase() + state.scope.slice(1)
+          ? "AI for " + scopeLabel
           : "Paper library") + " · AI × Manufacturing";
     document
       .querySelectorAll("[data-filter-stage]")
@@ -302,7 +303,7 @@
     active.replaceChildren();
     for (const [key, value, label] of [
       ["task", state.task, task?.title],
-      ["scope", state.scope, state.scope],
+      ["scope", state.scope, scopeLabel],
       ["stage", state.stage, stages[state.stage] || "Research testbeds"],
       ["year", state.year, state.year],
       ["view", state.view, "One version per study"],

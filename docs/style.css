@@ -1236,7 +1236,7 @@ summary:focus-visible,
 }
 .year-bar .year-value {
   opacity: 0;
-  transition: opacity 0.3s;
+  transition: opacity 0.12s;
   color: #eee2b3;
 }
 .year-bar .bar {

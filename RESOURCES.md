@@ -4,7 +4,7 @@
 
 Public datasets, benchmarks, and implementations for hands-on work. Each entry links to its project or dataset paper.
 
-[Wafer patterns](#wafer-patterns) &nbsp; / &nbsp; [Image defects](#image-defects) &nbsp; / &nbsp; [Lithography](#lithography) &nbsp; / &nbsp; [Quality prediction](#quality-prediction) &nbsp; / &nbsp; [Scheduling](#scheduling)
+[Wafer patterns](#wafer-patterns) &nbsp; / &nbsp; [Image defects](#image-defects) &nbsp; / &nbsp; [Lithography](#lithography) &nbsp; / &nbsp; [Quality prediction and diagnosis](#quality-prediction-and-diagnosis) &nbsp; / &nbsp; [Process metrology and equipment health](#process-metrology-and-equipment-health) &nbsp; / &nbsp; [Scheduling](#scheduling)
 
 ## Wafer patterns
 
@@ -52,7 +52,7 @@ An implementation platform for inverse lithography, including lithography models
 
 [A3 · Computational lithography](papers/artifacts.md#a3)
 
-## Quality prediction
+## Quality prediction and diagnosis
 
 <a id="secom"></a>
 
@@ -64,19 +64,31 @@ Process measurements and pass/fail outcomes for feature selection and quality cl
 
 ## Process metrology and equipment health
 
+<a id="phm2016-cmp"></a>
+
 ### [PHM 2016 CMP challenge](https://phmsociety.org/wp-content/uploads/2016/05/PHM16DataChallengeCFP.pdf)
 
-Estimate wafer material removal rate from polishing-tool signals. The virtual metrology studies use this task to assess predictions before physical measurements return. [P2 · Virtual metrology](papers/processes.md#p2)
+Estimate wafer material removal rate from polishing-tool signals. The virtual metrology studies use this task to assess predictions before physical measurements return.
+
+[P2 · Virtual metrology](papers/processes.md#p2)
+
+<a id="phm2018-ion-mill"></a>
 
 ### [PHM 2018 ion mill challenge](https://phmsociety.org/conference/annual-conference-of-the-phm-society/annual-conference-of-the-phm-society-2018-b/phm-data-challenge-6/)
 
-Predict the time remaining to three cooling-system faults from ion mill sensor histories. Distinct failure modes support separate evaluations. [E2 · Prognostics and maintenance](papers/equipment.md#e2)
+Predict the time remaining to three cooling-system faults from ion mill sensor histories. Distinct failure modes support separate evaluations.
+
+[E2 · Prognostics and maintenance](papers/equipment.md#e2)
 
 ## Scheduling
 
+<a id="smt2020"></a>
+
 ### [SMT2020](https://doi.org/10.1109/TSM.2020.3001933)
 
-A semiconductor manufacturing testbed for comparing dispatch decisions under specified product mixes, routes, and equipment constraints. [R2 · Scheduling and dispatching](papers/production.md#r2)
+A semiconductor manufacturing testbed for comparing dispatch decisions under specified product mixes, routes, and equipment constraints.
+
+[R2 · Scheduling and dispatching](papers/production.md#r2)
 
 <a id="pyscfabsim"></a>
 
