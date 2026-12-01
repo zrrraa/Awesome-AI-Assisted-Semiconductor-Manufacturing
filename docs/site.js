@@ -174,7 +174,7 @@
       "Coat with photoresist",
       "A light-sensitive film is spread over the wafer and baked. Its thickness and condition affect how the pattern will be transferred.",
       "P3",
-      "Recipe optimization",
+      "Process development and recipe optimization",
       "P1",
       "Process monitoring and endpoint detection",
     ],
@@ -185,14 +185,14 @@
       "A3",
       "Computational lithography",
       "A2",
-      "Defect detection",
+      "Local defect detection and localization",
     ],
     [
       "Reveal the pattern",
       "Bake and develop",
       "After exposure and a further bake, development removes selected regions of resist to reveal the pattern.",
       "P3",
-      "Recipe optimization",
+      "Process development and recipe optimization",
       "P2",
       "Virtual metrology",
     ],
@@ -212,43 +212,43 @@
       "P2",
       "Virtual metrology",
       "P3",
-      "Recipe optimization",
+      "Process development and recipe optimization",
     ],
     [
       "Check the wafer",
       "Test before separation",
       "Electrical probes test individual dies on the wafer. The resulting measurements and failure patterns help assess quality and diagnose yield loss.",
       "A1",
-      "Wafer patterns",
+      "Wafer spatial-pattern analysis",
       "A6",
-      "Adaptive testing",
+      "Adaptive testing and inspection",
     ],
     [
       "Separate the chips",
       "Thin, mount, and dice",
       "The wafer is thinned as needed, mounted for handling, and cut into individual dies. Inspection helps identify damage and defects.",
       "A2",
-      "Defect detection",
+      "Local defect detection and localization",
       "A4",
-      "Quality inference",
+      "Product quality and yield inference",
     ],
     [
       "Protect and connect",
       "Assemble the package",
       "Dies are attached, electrically connected, and protected in a package. Assembly conditions influence the quality of the finished device.",
       "A4",
-      "Quality inference",
+      "Product quality and yield inference",
       "A5",
-      "Yield-loss diagnosis",
+      "Yield-loss diagnosis and root-cause analysis",
     ],
     [
       "Verify the product",
       "Test the finished device",
       "Final testing checks whether the packaged device meets its requirements. Test results also provide feedback for manufacturing decisions.",
       "A6",
-      "Adaptive testing",
+      "Adaptive testing and inspection",
       "A5",
-      "Yield-loss diagnosis",
+      "Yield-loss diagnosis and root-cause analysis",
     ],
   ];
   let currentStep = 0;
@@ -285,7 +285,7 @@
       "Locate a defect in an inspection image, or recognize a spatial failure pattern on a wafer.",
       "Observe → Recognize",
       "A2",
-      "Explore defect detection",
+      "Local defect detection and localization",
     ],
     [
       "Prediction",
@@ -294,7 +294,7 @@
       "Use equipment sensor signals to estimate a wafer measurement before physical metrology becomes available.",
       "Observe → Estimate",
       "P2",
-      "Explore virtual metrology",
+      "Virtual metrology",
     ],
     [
       "Reasoning",
@@ -303,7 +303,7 @@
       "Combine wafer patterns, process histories, and physical knowledge to distinguish possible causes of yield loss.",
       "Evidence → Explanation",
       "A5",
-      "Explore yield-loss diagnosis",
+      "Yield-loss diagnosis and root-cause analysis",
     ],
     [
       "Planning",
@@ -321,7 +321,7 @@
       "A control system adjusts process settings and uses later measurements to update its next correction.",
       "Decide → Act → Learn",
       "P4",
-      "Explore feedback control",
+      "Run-to-run and feedback control",
     ],
   ];
   // Boundaries follow complete illustrated scenes in the continuous source image.
@@ -540,7 +540,7 @@
       $("#timeline-maximum").textContent = "Highest count · " + max;
       $("#timeline-note").textContent =
         mode === "stage"
-          ? "Each study contributes to the stages it addresses. Simulation testbeds with no stage assignment appear in the study and scope totals."
+          ? "Each study contributes to every AI stage it addresses."
           : "Studies are grouped by publication year.";
       yearReadout.reset(
         "Explore " +

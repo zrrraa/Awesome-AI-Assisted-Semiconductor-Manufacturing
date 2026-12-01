@@ -17,7 +17,7 @@ AI can help at each of these scales. A defect detector interprets an image. A pr
 | Optimization or reinforcement learning | [P3: process development](../papers/processes.md#p3) and [R2: scheduling](../papers/production.md#r2) | How do actions affect quality, delivery, and later decisions? |
 | Factory operations | [R4: bottlenecks](../papers/production.md#r4), [F1: utilities](../papers/fabs.md#f1), and [F2: capacity](../papers/fabs.md#f2) | Which shared resource limits the benefit of a local improvement? |
 
-For wafer patterns, image anomalies, and lithography, start with MixedWM38, MIIC, and LithoBench. SECOM supplies tabular measurements for quality prediction. The PHM 2016 CMP and PHM 2018 ion mill challenges cover virtual metrology and equipment prognosis. SMT2020 defines a factory scheduling testbed, and PySCFabSim provides a simulator. The [resource guide](../RESOURCES.md) links to the datasets, testbed paper, and implementations.
+For wafer patterns, image anomalies, and lithography, start with MixedWM38, MIIC, and LithoBench. SECOM supplies tabular measurements for quality prediction and yield-loss diagnosis. The PHM 2016 CMP and PHM 2018 ion mill challenges cover virtual metrology and equipment prognosis. SMT2020 defines a factory scheduling testbed, and PySCFabSim provides a simulator. The [resource guide](../RESOURCES.md) links to the datasets, testbed paper, and implementations.
 
 ## From Perception to Autonomy
 

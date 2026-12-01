@@ -60,8 +60,6 @@ Five AI stages describe AI’s growing role in manufacturing: recognizing patter
 
 [Explore research trends →](https://zrrraa.github.io/Awesome-AI-Assisted-Semiconductor-Manufacturing/#coverage) · [Study assignments for Fig. 3](docs/assets/reviewed-studies.csv) · [Publications in the Fig. 4 timeline](data/figure4-index.csv)
 
-Timeline years mark the first public appearance of each contribution. Citations use the publication year of the version discussed.
-
 <a id="papers"></a>
 <a id="browse-by-manufacturing-task"></a>
 

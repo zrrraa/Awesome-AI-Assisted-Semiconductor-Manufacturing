@@ -1,6 +1,8 @@
 # 🤝 Contributing
 
-Know a useful paper, dataset, or implementation? [Open an issue](https://github.com/zrrraa/Awesome-AI-Assisted-Semiconductor-Manufacturing/issues/new/choose) with its title, source link, and manufacturing task. Corrections are welcome too.
+1. [Open an issue](https://github.com/zrrraa/Awesome-AI-Assisted-Semiconductor-Manufacturing/issues/new/choose) with a paper or dataset, its source link, and the manufacturing task it supports. Corrections are welcome too.
+2. To propose a paper directly, add it under its main task in `papers/` and add its citation to `references.bib`. For a dataset, edit the [resource guide](RESOURCES.md).
+3. For a paper submission, complete the study metadata below and run `python scripts/build_catalogue.py`. Submit the source and generated files together.
 
 ## Send a pull request
 
@@ -21,7 +23,9 @@ The five scopes and task links are on the [homepage](README.md#papers). Choose t
 
 The build command fills the remaining lines from the bibliography and reviewed metadata. It preserves the title and task placement. Long author lists use an expandable section.
 
-## Conference and journal versions
+<details>
+<summary>Maintainer notes: conference and journal version counting</summary>
+
 
 Review a predecessor's full text for its method, evidence, and manufacturing relevance before adding it. A journal's extension statement establishes a relationship; each collected version still needs its own quality assessment and stage labels.
 
@@ -30,6 +34,8 @@ Keep collected conference and journal publications as separate entries with thei
 Decide statistical grouping separately by reading the papers’ research questions, methods, and evidence. Papers with distinct contributions stay in `data/research-groups.json` → `researchKeys`, even when one explicitly extends the other. For versions counted as one study, choose a representative, normally the fuller journal paper, and map only the other key to it in `countedWith`. That entry receives a **Trends: Counted with …** marker linking to the representative. A relationship link alone never changes the count.
 
 Research trends, the heatmap, and CSV downloads use the representatives’ publication years, scopes, and stage labels. When replacing a representative, move its old key from `researchKeys` to `countedWith` and point it to the new key; the total stays the same, though its year or classifications may change. Chart links open the records used for the count.
+
+</details>
 
 Resource links are optional. Link to the paper’s own releases; dependencies and baseline implementations belong in the resource guide. Keep reported results with the dataset and evaluation conditions needed to interpret them.
 

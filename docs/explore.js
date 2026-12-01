@@ -225,7 +225,7 @@
       const representative = byPaper.get(p.countedWith);
       const marker = el("a", "paper-resource paper-counting");
       marker.href = "explore.html?paper=" + encodeURIComponent(representative.id);
-      marker.textContent = "Trends · Counted with " + representative.venueBadge;
+      marker.textContent = "Study record · " + representative.venueBadge;
       marker.title = "Research trends count this study under " + representative.title;
       bottom.append(marker);
     }
@@ -240,8 +240,7 @@
         p.catalogueScope.slice(1),
     );
     if (p.scope !== p.catalogueScope) {
-      scope.prepend("Fig. 3 · ");
-      scope.title = "Scope used to count this study in Figure 3";
+      scope.title = "Evaluated outcome falls under this scope in the survey heatmap";
     }
     scope.href = "explore.html?scope=" + p.catalogueScope;
     scope.dataset.selectScope = p.catalogueScope;
