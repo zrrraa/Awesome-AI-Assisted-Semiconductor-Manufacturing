@@ -26,7 +26,7 @@
 
 ## 💡 About
 
-How can AI move from recognizing a defect to coordinating a factory? Semiconductor manufacturing connects processes, equipment, and production decisions, so progress in one task matters through its effects on the others. Our survey and companion collection trace this path **from Perception to Autonomy**, helping readers understand where AI is useful, what each task requires, and how decisions shape manufacturing outcomes.
+When does a better prediction improve what happens on the factory floor? A thickness estimate can guide the next recipe if it arrives in time. A dispatch rule can shorten the average wait while delaying urgent lots. Our survey follows these decisions **from Perception to Autonomy** across 19 manufacturing tasks.
 
 <a id="news"></a>
 
@@ -52,7 +52,7 @@ If you find this collection or our survey useful, please cite:
 
 ## ✳ From Perception to Autonomy
 
-Five AI stages describe AI’s growing role in manufacturing: recognizing patterns, estimating outcomes, comparing explanations, choosing actions, and executing and adjusting them through feedback. A paper can address several stages.
+Five AI stages describe the roles a system can play. A polishing controller, for example, can predict the removal rate, choose a polishing time, and adjust the next run using feedback. One study can therefore contribute to several stages.
 
 <p align="center"><img src="docs/assets/web/stages.webp" width="1000" alt="Five AI stages from Perception to Autonomy"></p>
 
@@ -94,9 +94,9 @@ From wafer fabrication to testing and packaging, each operation changes what com
 </tr>
 </table>
 
-The central question is how task-level progress improves quality, delivery, and resource use across a connected factory. Scarce useful data, changing conditions, fragmented observations, and costly experiments remain common obstacles. Together, these findings motivate an **AI-native autonomous virtual fab**:
+When wafer quality drifts, should engineers adjust the recipe, service a chamber, or change the lot schedule? Each choice affects the others. We propose an **AI-native autonomous virtual fab** with two coupled loops.
 
-- **Operating loop — compare actions and coordinate execution.** World models predict the consequences of recipe, equipment, and scheduling changes. Agents coordinate plans across tasks. Engineers first run a policy in shadow mode alongside the qualified procedure, then grant it bounded authority with automatic fallback. Measurements from execution inform the next decision. Physical AI extends the loop to robotic inspection and maintenance.
+- **Operating loop — compare actions and coordinate execution.** World models compare the effects of candidate actions. When a chamber goes offline, agents update tool eligibility and reroute incoming lots. Engineers evaluate policies in shadow mode before delegating routine adjustments within validated limits, with automatic fallback to qualified procedures. Releasing a chamber after major service still requires human approval. Physical AI extends the loop to robotic inspection and maintenance.
 - **Learning loop — improve models and decision procedures.** Operating feedback improves world models and agent workflows. Recurring errors guide changes to experiments, models, and diagnostic steps. Accumulated experience helps tackle new development problems with fewer physical trials.
 
 **Recursive self-improvement** extends the learning loop to the procedure that proposes and evaluates improvements. Planner revisions undergo independent validation and engineering approval before deployment.
