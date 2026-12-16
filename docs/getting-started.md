@@ -2,6 +2,12 @@
 
 [Home](../README.md) · [Datasets and code](../RESOURCES.md)
 
+## Find a study from the survey
+
+In the [paper explorer](https://zrrraa.github.io/Awesome-AI-Assisted-Semiconductor-Manufacturing/explore.html?), paste a Figure 4 label, an author and year such as *Wang et al. (2018b)*, or a DOI. A task code from Table 3 takes you to the corresponding research question, for example [P2 · Virtual metrology](https://zrrraa.github.io/Awesome-AI-Assisted-Semiconductor-Manufacturing/explore.html?task=P2). A four-digit year selects the publication year. The timeline dates the first public appearance of each contribution.
+
+Some dataset names also identify a milestone. [WM-811K](https://zrrraa.github.io/Awesome-AI-Assisted-Semiconductor-Manufacturing/explore.html?q=WM-811K) opens the dataset paper. Choose [Dataset: WM-811K](https://zrrraa.github.io/Awesome-AI-Assisted-Semiconductor-Manufacturing/explore.html?q=Dataset%3A%20WM-811K) for examples of studies using those wafer maps. The search suggestions include other benchmarks and simulation testbeds.
+
 ## A chip’s path through a factory
 
 A wafer is a thin disc on which many chips are made together. It repeatedly visits tools that deposit, pattern, remove, or modify materials. Inspections and electrical tests reveal whether the resulting structures work. Wafers travel in lots, share machines, and may visit the same type of tool many times. The fab also needs stable supplies of power, cooling, air, and water.
@@ -57,6 +63,15 @@ A workflow can span several stages or connect nonadjacent ones. For example, a v
 
 ## Read a result in context
 
-Start with four questions: What information was available? What did the model produce? Which decision used that output? What improved in manufacturing?
+Each link below opens the studies behind one quantitative comparison. Follow **Paper** on a study card to read its experimental protocol.
 
-For example, a lower prediction error is useful when it helps choose a better correction or avoid an unnecessary measurement. A shorter average cycle time should also be read alongside the delivery performance of different products. These links make it easier to compare approaches and identify useful research directions.
+| Comparison | What to look for |
+| --- | --- |
+| [Fig. 6 · Wafer patterns](https://zrrraa.github.io/Awesome-AI-Assisted-Semiconductor-Manufacturing/explore.html?q=Fig.%206) | Compare recall by defect class on WM-811K. On MixedWM38, examine what changes when a pattern is added to a mixture. |
+| [Fig. 8 · Defect inspection](https://zrrraa.github.io/Awesome-AI-Assisted-Semiconductor-Manufacturing/explore.html?q=Fig.%208) | Read each pair on its own metric. The additional information can be a reference image, labels, or synthetic examples. |
+| [Fig. 10 · Mask design](https://zrrraa.github.io/Awesome-AI-Assisted-Semiconductor-Manufacturing/explore.html?q=Fig.%2010) | Compare nominal error with robustness and writing effort. Edge-placement error can be a violation count or a distance. |
+| [Fig. 18 · Process control](https://zrrraa.github.io/Awesome-AI-Assisted-Semiconductor-Manufacturing/explore.html?q=Fig.%2018) | A ratio below one means lower error against the named controller. Check the output, operating conditions, and preparation budget. |
+| [Fig. 22 · Scheduling](https://zrrraa.github.io/Awesome-AI-Assisted-Semiconductor-Manufacturing/explore.html?q=Fig.%2022) | A positive change means shorter cycle time. Check which products and priority groups benefit from the policy. |
+| [Fig. 25 · Utilities](https://zrrraa.github.io/Awesome-AI-Assisted-Semiconductor-Manufacturing/explore.html?q=Fig.%2025) | Compare each strategy with its own baseline over the reported period. Distinguish plant measurements, physical trials, and simulations. |
+
+The [stage guide](ai-stages.md) explains how studies were selected and how task assignments relate to the charts.

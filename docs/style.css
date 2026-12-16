@@ -3505,3 +3505,15 @@ details[open] > summary .bibtex-sign::after { content: '−'; }
 @media (max-width: 640px) {
   .map-sticker { display: none; }
 }
+
+.paper-guide {
+  color: #445368;
+  font-size: .84rem;
+  line-height: 1.5;
+  margin: .44rem 0;
+  overflow-wrap: anywhere;
+}
+.paper-milestone, .paper-benchmarks {
+  display: block;
+  color: #225777;
+}

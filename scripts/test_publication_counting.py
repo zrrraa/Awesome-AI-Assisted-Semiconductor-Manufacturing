@@ -1,4 +1,5 @@
 """Publication links must never change the research-trend population."""
+import csv
 import json
 from pathlib import Path
 import unittest
@@ -16,6 +17,15 @@ class PublicationCountingTests(unittest.TestCase):
     def setUpClass(cls):
         cls.outputs, _ = build()
         cls.data = catalogue(cls.outputs)
+
+    def test_figure_lookup(self):
+        with (ROOT / 'data/figure4-index.csv').open(encoding='utf8') as f:
+            timeline = {r['figure_label']: r['citation_key'] for r in csv.DictReader(f)}
+        papers = self.data['papers']
+        self.assertEqual(len(timeline), 114)
+        self.assertEqual({p['figure4']: p['id'] for p in papers if 'figure4' in p}, timeline)
+        self.assertEqual({n for p in papers for n in p['figures']}, set(range(5, 27)))
+        self.assertTrue(all(p['citation'] and p['focus'] for p in papers))
 
     def test_removing_relationships_leaves_statistics_unchanged(self):
         original_read = Path.read_text

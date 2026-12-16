@@ -41,16 +41,46 @@
   const results = $("#paper-results"),
     more = $("#load-more");
   const normalize = (s) =>
-    s
-      .normalize("NFKD")
+    s.normalize("NFKD")
       .replace(/[\u0300-\u036f]/g, "")
-      .toLowerCase();
-  const searchText = new Map(
-    papers.map((p) => [
-      p.id,
-      normalize(p.title + " " + p.authors + " " + p.venue + " " + (p.publicationHistory || []).map(r => r.title + " " + r.venue + " " + r.year).join(" ")),
-    ]),
-  );
+      .toLowerCase()
+      .replace(/\bet\s+al\b\.?/g, " ")
+      .replace(/[^\p{L}\p{N}]+/gu, " ")
+      .trim();
+  const exact = new Map(), searchText = new Map();
+  for (const p of papers) {
+    const labels = [p.figure4, p.citation, p.doi, p.id, p.title].filter(Boolean);
+    for (const label of labels) {
+      const key = normalize(label);
+      if (!exact.has(key)) exact.set(key, new Set());
+      exact.get(key).add(p.id);
+    }
+    const fields = [...labels, p.authors, p.venue, p.venueBadge, p.year,
+      p.firstYear, p.focus, p.task, byTask.get(p.task).title, ...p.benchmarks,
+      ...p.figures.map(n => "Fig " + n), p.figure4 && "Fig 4",
+      ...(p.publicationHistory || []).flatMap(r => [r.title, r.venue, r.year])];
+    searchText.set(p.id, normalize(fields.filter(Boolean).join(" ")));
+  }
+  function matchesQuery(input) {
+    let raw = input.trim();
+    try { raw = decodeURIComponent(raw); } catch { /* literal percent */ }
+    const query = normalize(raw.replace(/^(?:https?:\/\/(?:dx\.)?doi\.org\/|doi:\s*)/i, ""));
+    if (!query) return () => true;
+    if (/^\d{4}$/.test(query)) return p => p.year === Number(query);
+    if (query.startsWith("dataset ")) {
+      const tag = query.slice(8).replaceAll(" ", "");
+      return p => p.benchmarks.some(x => normalize(x).replaceAll(" ", "").startsWith(tag));
+    }
+    const direct = exact.get(query);
+    if (direct) return p => direct.has(p.id);
+    const figure = query.match(/^(?:fig|figure) (\d+)(?: |$)/);
+    const terms = query.slice(figure ? figure[0].length : 0).split(/\s+/);
+    return p => {
+      if (figure && !(figure[1] === "4" ? p.figure4 : p.figures.includes(Number(figure[1])))) return false;
+      const text = searchText.get(p.id);
+      return terms.every(t => text.includes(t) || p.benchmarks.some(x => normalize(x).replaceAll(" ", "").includes(t)));
+    };
+  }
   let state,
     limit = 24,
     searchTimer;
@@ -176,7 +206,12 @@
       });
       authors.append(toggle);
     }
-    body.append(h, authors);
+    const guide = el("div", "paper-guide");
+    const figures = p.figures.length ? " · Fig" + (p.figures.length > 1 ? "s" : "") + ". " + p.figures.join(", ") : "";
+    guide.append(el("strong", "", p.citation), document.createTextNode(figures + " · " + p.focus));
+    if (p.figure4) guide.append(el("span", "paper-milestone", "Fig. 4 · " + p.figure4));
+    if (p.benchmarks.length) guide.append(el("span", "paper-benchmarks", p.benchmarks.join(" · ")));
+    body.append(h, authors, guide);
     const bottom = el("div", "paper-bottom"),
       tag = el(
         "a",
@@ -240,6 +275,7 @@
         p.catalogueScope.slice(1),
     );
     if (p.scope !== p.catalogueScope) {
+      scope.textContent = "Outcome · " + scope.textContent;
       scope.title = "Evaluated outcome falls under this scope in the survey heatmap";
     }
     scope.href = "explore.html?scope=" + p.catalogueScope;
@@ -337,12 +373,12 @@
         a.setAttribute("aria-current", "page");
       else a.removeAttribute("aria-current");
     });
-    const terms = normalize(state.q).trim().split(/\s+/).filter(Boolean);
+    const matches = matchesQuery(state.q);
     const filtered = base
       .filter(
         (p) =>
           (!state.year || p.year === Number(state.year)) &&
-          terms.every((term) => searchText.get(p.id).includes(term)),
+          matches(p),
       )
       .sort(
         (a, b) =>

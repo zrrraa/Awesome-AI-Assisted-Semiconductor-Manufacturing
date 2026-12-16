@@ -94,9 +94,9 @@ From wafer fabrication to testing and packaging, each operation changes what com
 </tr>
 </table>
 
-When wafer quality drifts, should engineers adjust the recipe, service a chamber, or change the lot schedule? Each choice affects the others. We propose an **AI-native autonomous virtual fab** with two coupled loops.
+When wafer quality drifts, adjusting a recipe, servicing a chamber, and rerouting lots have different consequences for subsequent wafers and competing orders. Our **AI-native autonomous virtual fab** connects these decisions through two coupled loops.
 
-- **Operating loop — compare actions and coordinate execution.** World models compare the effects of candidate actions. When a chamber goes offline, agents update tool eligibility and reroute incoming lots. Engineers evaluate policies in shadow mode before delegating routine adjustments within validated limits, with automatic fallback to qualified procedures. Releasing a chamber after major service still requires human approval. Physical AI extends the loop to robotic inspection and maintenance.
+- **Operating loop — compare actions and coordinate execution.** World models compare the effects of candidate actions. When a chamber is taken offline, agents update tool eligibility and reroute incoming lots. Engineers evaluate policies in shadow mode before delegating routine adjustments within validated limits, with automatic fallback to qualified procedures. Releasing a chamber after major service still requires human approval. Physical AI extends the loop to robotic inspection and maintenance.
 - **Learning loop — improve models and decision procedures.** Operating feedback improves world models and agent workflows. Recurring errors guide changes to experiments, models, and diagnostic steps. Accumulated experience helps tackle new development problems with fewer physical trials.
 
 **Recursive self-improvement** extends the learning loop to the procedure that proposes and evaluates improvements. Planner revisions undergo independent validation and engineering approval before deployment.
