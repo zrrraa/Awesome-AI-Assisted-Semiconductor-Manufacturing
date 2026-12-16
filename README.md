@@ -96,10 +96,10 @@ From wafer fabrication to testing and packaging, each operation changes what com
 
 The central question is how task-level progress improves quality, delivery, and resource use across a connected factory. Scarce useful data, changing conditions, fragmented observations, and costly experiments remain common obstacles. Together, these findings motivate an **AI-native autonomous virtual fab**:
 
-- **Operating loop — compare actions and coordinate execution.** World models predict the consequences of recipe, equipment, and scheduling changes. Agents coordinate plans across tasks; controllers and transport systems execute the actions. New measurements inform the next decision. Physical AI extends the loop to adaptive robotic inspection and maintenance.
+- **Operating loop — compare actions and coordinate execution.** World models predict the consequences of recipe, equipment, and scheduling changes. Agents coordinate plans across tasks. Engineers first run a policy in shadow mode alongside the qualified procedure, then grant it bounded authority with automatic fallback. Measurements from execution inform the next decision. Physical AI extends the loop to robotic inspection and maintenance.
 - **Learning loop — improve models and decision procedures.** Operating feedback improves world models and agent workflows. Recurring errors guide changes to experiments, models, and diagnostic steps. Accumulated experience helps tackle new development problems with fewer physical trials.
 
-**Recursive self-improvement** extends the learning loop to the procedure that proposes and evaluates improvements.
+**Recursive self-improvement** extends the learning loop to the procedure that proposes and evaluates improvements. Planner revisions undergo independent validation and engineering approval before deployment.
 
 Related project: [Fab-XR](https://fabxr.cn/), an AI-native XR fab.
 

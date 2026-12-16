@@ -74,7 +74,7 @@ Estimate wafer material removal rate from polishing-tool signals. The virtual me
 
 <a id="phm2018-ion-mill"></a>
 
-### [PHM 2018 ion mill challenge](https://phmsociety.org/conference/annual-conference-of-the-phm-society/annual-conference-of-the-phm-society-2018-b/phm-data-challenge-6/)
+### [PHM 2018 ion mill challenge](https://phmsociety.org/wp-content/uploads/2018/05/PHM-Data-Challenge-2018-vFinal-v2_0.pdf)
 
 Predict the time remaining to three cooling-system faults from ion mill sensor histories. Distinct failure modes support separate evaluations.
 
