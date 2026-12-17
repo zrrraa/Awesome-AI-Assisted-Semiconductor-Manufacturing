@@ -94,7 +94,7 @@ From wafer fabrication to testing and packaging, each operation changes what com
 </tr>
 </table>
 
-When wafer quality drifts, adjusting a recipe, servicing a chamber, and rerouting lots have different consequences for subsequent wafers and competing orders. Our **AI-native autonomous virtual fab** connects these decisions through two coupled loops.
+When wafer quality drifts, adjusting a recipe, servicing a chamber, and rerouting lots have different consequences for subsequent wafers and competing orders. The survey closes with a vision of an **AI-native autonomous virtual fab** in which two coupled loops would coordinate production and learning.
 
 - **Operating loop — compare actions and coordinate execution.** World models compare the effects of candidate actions. When a chamber is taken offline, agents update tool eligibility and reroute incoming lots. Engineers evaluate policies in shadow mode before delegating routine adjustments within validated limits, with automatic fallback to qualified procedures. Releasing a chamber after major service still requires human approval. Physical AI extends the loop to robotic inspection and maintenance.
 - **Learning loop — improve models and decision procedures.** Rerouting lots during maintenance can restore yield without revealing why it fell. Engineers can use matched wafers to compare the quality gap between chambers before and after service. This helps separate the effects of repair and rerouting. The results guide the next experiment.
