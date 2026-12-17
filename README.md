@@ -26,7 +26,7 @@
 
 ## 💡 About
 
-When does a better prediction improve what happens on the factory floor? A thickness estimate can guide the next recipe if it arrives in time. A dispatch rule can shorten the average wait while delaying urgent lots. A screening rule determines which dies are tested and which outcomes a future model can learn from. Our survey follows these decisions **from Perception to Autonomy** across 19 manufacturing tasks.
+How does a decision on the factory floor affect both production and what engineers can learn from the results? A thickness estimate can guide the next recipe if it arrives in time. A dispatch rule can shorten the average wait while delaying urgent lots. A screening rule determines which dies are tested and which outcomes a future model can learn from. Our survey follows these decisions **from Perception to Autonomy** across 19 manufacturing tasks.
 
 <a id="news"></a>
 
@@ -52,7 +52,7 @@ If you find this collection or our survey useful, please cite:
 
 ## ✳ From Perception to Autonomy
 
-Five AI stages describe the roles a system can play. A polishing controller, for example, can predict the removal rate, choose a polishing time, and adjust the next run using feedback. One study can therefore contribute to several stages. Combine codes in the search box to find studies that evaluate [prediction and feedback](https://zrrraa.github.io/Awesome-AI-Assisted-Semiconductor-Manufacturing/explore.html?q=L2%20L5) or [reasoning and feedback](https://zrrraa.github.io/Awesome-AI-Assisted-Semiconductor-Manufacturing/explore.html?q=L3%20L5).
+Five AI stages describe the roles a system can play. A polishing controller, for example, can predict the removal rate, choose a polishing time, and adjust the next run using feedback. One study can therefore contribute to several stages. Combine codes in the search box to find [13 studies of prediction and feedback](https://zrrraa.github.io/Awesome-AI-Assisted-Semiconductor-Manufacturing/explore.html?q=L2%20L5) or [one study explaining the choices of a simulated dispatcher](https://zrrraa.github.io/Awesome-AI-Assisted-Semiconductor-Manufacturing/explore.html?q=L3%20L5).
 
 <p align="center"><img src="docs/assets/web/stages.webp" width="1000" alt="Five AI stages from Perception to Autonomy"></p>
 
@@ -97,9 +97,9 @@ From wafer fabrication to testing and packaging, each operation changes what com
 When wafer quality drifts, adjusting a recipe, servicing a chamber, and rerouting lots have different consequences for subsequent wafers and competing orders. Our **AI-native autonomous virtual fab** connects these decisions through two coupled loops.
 
 - **Operating loop — compare actions and coordinate execution.** World models compare the effects of candidate actions. When a chamber is taken offline, agents update tool eligibility and reroute incoming lots. Engineers evaluate policies in shadow mode before delegating routine adjustments within validated limits, with automatic fallback to qualified procedures. Releasing a chamber after major service still requires human approval. Physical AI extends the loop to robotic inspection and maintenance.
-- **Learning loop — improve models and decision procedures.** Rerouting lots during maintenance can restore yield without revealing why it fell. Comparing matched wafers across the two chambers helps separate the effects of repair and rerouting. The results guide the next experiment.
+- **Learning loop — improve models and decision procedures.** Rerouting lots during maintenance can restore yield without revealing why it fell. Engineers can use matched wafers to compare the quality gap between chambers before and after service. This helps separate the effects of repair and rerouting. The results guide the next experiment.
 
-At a new technology node, a planner must balance recalibrating existing models against testing new recipes. **Recursive self-improvement** extends learning to the procedure that revises the planner. Engineers can compare successive planners under the same wafer budget before approving a revision for deployment.
+At a new technology node, a planner must balance recalibrating existing models against testing new recipes. **Recursive self-improvement** extends learning to the procedure that revises the planner. Engineers can compare successive planners under the same wafer budget before independent validation and engineering approval for deployment.
 
 Related project: [Fab-XR](https://fabxr.cn/), an AI-native XR fab.
 
