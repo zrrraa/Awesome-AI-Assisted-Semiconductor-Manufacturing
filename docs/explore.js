@@ -78,7 +78,11 @@
     return p => {
       if (figure && !(figure[1] === "4" ? p.figure4 : p.figures.includes(Number(figure[1])))) return false;
       const text = searchText.get(p.id);
-      return terms.every(t => text.includes(t) || p.benchmarks.some(x => normalize(x).replaceAll(" ", "").includes(t)));
+      return terms.every(t => {
+        if (/^l[1-5]$/.test(t)) return p.stages.includes(t.toUpperCase());
+        if (byTask.has(t.toUpperCase())) return p.task === t.toUpperCase();
+        return text.includes(t) || p.benchmarks.some(x => normalize(x).replaceAll(" ", "").includes(t));
+      });
     };
   }
   let state,

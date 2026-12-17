@@ -52,7 +52,7 @@ If you find this collection or our survey useful, please cite:
 
 ## ✳ From Perception to Autonomy
 
-Five AI stages describe the roles a system can play. A polishing controller, for example, can predict the removal rate, choose a polishing time, and adjust the next run using feedback. One study can therefore contribute to several stages.
+Five AI stages describe the roles a system can play. A polishing controller, for example, can predict the removal rate, choose a polishing time, and adjust the next run using feedback. One study can therefore contribute to several stages. Combine codes in the search box to find studies that evaluate [prediction and feedback](https://zrrraa.github.io/Awesome-AI-Assisted-Semiconductor-Manufacturing/explore.html?q=L2%20L5) or [reasoning and feedback](https://zrrraa.github.io/Awesome-AI-Assisted-Semiconductor-Manufacturing/explore.html?q=L3%20L5).
 
 <p align="center"><img src="docs/assets/web/stages.webp" width="1000" alt="Five AI stages from Perception to Autonomy"></p>
 
@@ -99,7 +99,7 @@ When wafer quality drifts, adjusting a recipe, servicing a chamber, and reroutin
 - **Operating loop — compare actions and coordinate execution.** World models compare the effects of candidate actions. When a chamber is taken offline, agents update tool eligibility and reroute incoming lots. Engineers evaluate policies in shadow mode before delegating routine adjustments within validated limits, with automatic fallback to qualified procedures. Releasing a chamber after major service still requires human approval. Physical AI extends the loop to robotic inspection and maintenance.
 - **Learning loop — improve models and decision procedures.** Rerouting lots during maintenance can restore yield without revealing why it fell. Comparing matched wafers across the two chambers helps separate the effects of repair and rerouting. The results guide the next experiment.
 
-**Recursive self-improvement** extends the learning loop to the procedure that proposes and evaluates improvements. Planner revisions undergo independent validation and engineering approval before deployment.
+At a new technology node, a planner must balance recalibrating existing models against testing new recipes. **Recursive self-improvement** extends learning to the procedure that revises the planner. Engineers can compare successive planners under the same wafer budget before approving a revision for deployment.
 
 Related project: [Fab-XR](https://fabxr.cn/), an AI-native XR fab.
 

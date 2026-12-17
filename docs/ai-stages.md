@@ -20,6 +20,14 @@ Studies needed experimental or analytical evidence for a semiconductor manufactu
 
 Table 3 lists the stages evaluated by at least one study in each task. The task identifies the manufacturing objective. The scope identifies the part of the factory where the study evaluates the outcome. For example, [Geurtsen et al.](../papers/equipment.md#geurtsen2022maintenance) schedule maintenance, an equipment task, and evaluate its effect on production throughput.
 
+## Reasoning and feedback
+
+A controller can bring a process back to target while the cause of drift remains uncertain. If a recipe change and chamber service are both plausible remedies, deciding between them requires evidence about the source of the drift.
+
+Of the 26 studies tagged for [reasoning](https://zrrraa.github.io/Awesome-AI-Assisted-Semiconductor-Manufacturing/explore.html?q=L3), 11 concern yield-loss diagnosis and six concern equipment faults. One study also evaluates [closed-loop decisions](https://zrrraa.github.io/Awesome-AI-Assisted-Semiconductor-Manufacturing/explore.html?q=L3%20L5). [Immordino et al.](../papers/production.md#immordino2026c973d) varied features of lots in simulated queues to see when a trained dispatcher would change its choice. Here the explanation concerns a scheduling decision. Diagnosing a physical fault involves a different question.
+
+Try combining stage and task codes in the search box. [P4 L5](https://zrrraa.github.io/Awesome-AI-Assisted-Semiconductor-Manufacturing/explore.html?q=P4%20L5) selects closed-loop process control, and [R2 L5](https://zrrraa.github.io/Awesome-AI-Assisted-Semiconductor-Manufacturing/explore.html?q=R2%20L5) selects closed-loop scheduling. Each study must match every code. The [study assignments](assets/reviewed-studies.csv) record the roles evaluated in each paper.
+
 ## Where feedback was tested
 
 Of the 35 studies at L5, 11 address run-to-run and feedback control (P4) and 13 address scheduling and dispatching (R2). In both tasks the outcome of one action informs the next. A wafer measurement guides the next recipe adjustment, and a tool assignment changes the queues facing the dispatcher.
