@@ -278,10 +278,6 @@
         p.catalogueScope[0].toUpperCase() +
         p.catalogueScope.slice(1),
     );
-    if (p.scope !== p.catalogueScope) {
-      scope.textContent = "Outcome · " + scope.textContent;
-      scope.title = "Evaluated outcome falls under this scope in the survey heatmap";
-    }
     scope.href = "explore.html?scope=" + p.catalogueScope;
     scope.dataset.selectScope = p.catalogueScope;
     tags.append(scope, tag);

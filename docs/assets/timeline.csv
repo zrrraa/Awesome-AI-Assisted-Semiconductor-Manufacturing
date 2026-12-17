@@ -266,8 +266,8 @@ year,dimension,category,studies
 2022,total,all,32
 2022,scope,artifacts,13
 2022,scope,processes,7
-2022,scope,equipment,3
-2022,scope,production,5
+2022,scope,equipment,4
+2022,scope,production,4
 2022,scope,fabs,4
 2022,stage,L1,9
 2022,stage,L2,14
@@ -300,8 +300,8 @@ year,dimension,category,studies
 2025,scope,artifacts,14
 2025,scope,processes,9
 2025,scope,equipment,4
-2025,scope,production,8
-2025,scope,fabs,3
+2025,scope,production,9
+2025,scope,fabs,2
 2025,stage,L1,9
 2025,stage,L2,18
 2025,stage,L3,3

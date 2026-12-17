@@ -18,6 +18,11 @@ class PublicationCountingTests(unittest.TestCase):
         cls.outputs, _ = build()
         cls.data = catalogue(cls.outputs)
 
+    def test_scope_matches_task(self):
+        scopes = {t['id']: t['scope'] for t in self.data['tasks']}
+        for paper in self.data['papers']:
+            self.assertEqual(paper['catalogueScope'], scopes[paper['task']], paper['id'])
+
     def test_figure_lookup(self):
         with (ROOT / 'data/figure4-index.csv').open(encoding='utf8') as f:
             timeline = {r['figure_label']: r['citation_key'] for r in csv.DictReader(f)}

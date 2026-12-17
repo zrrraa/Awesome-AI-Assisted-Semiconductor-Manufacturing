@@ -1172,7 +1172,7 @@
         "L4",
         "L5"
       ],
-      "scope": "production"
+      "scope": "equipment"
     },
     "hsu2022tclstm": {
       "stages": [
@@ -1441,7 +1441,7 @@
         "L2",
         "L4"
       ],
-      "scope": "fabs"
+      "scope": "production"
     },
     "kuo2025a4102": {
       "stages": [

@@ -92,7 +92,7 @@ def build():
                 if not url.startswith(('https://', 'http://')):
                     raise ValueError(f'Unsupported paper URL: {url}')
                 code = coding['papers'][match[1]]
-                assert code['scope'] in SCOPES and len(code['stages']) == len(set(code['stages']))
+                assert code['scope'] == scope and len(code['stages']) == len(set(code['stages']))
                 assert all(s in stages for s in code['stages'])
                 assert code['stages'] or code.get('role') == 'Research testbed'
                 authors = author_names(record['author'])
