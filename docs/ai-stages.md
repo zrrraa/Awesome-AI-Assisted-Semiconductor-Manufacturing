@@ -20,6 +20,12 @@ Studies needed experimental or analytical evidence for a semiconductor manufactu
 
 Table 3 lists the stages evaluated by at least one study in each task. The task identifies the manufacturing objective. The scope identifies the part of the factory where the study evaluates the outcome. For example, [Geurtsen et al.](../papers/equipment.md#geurtsen2022maintenance) schedule maintenance, an equipment task, and evaluate its effect on production throughput.
 
+## Where feedback was tested
+
+Of the 35 studies at L5, 11 address run-to-run and feedback control (P4) and 13 address scheduling and dispatching (R2). In both tasks the outcome of one action informs the next. A wafer measurement guides the next recipe adjustment, and a tool assignment changes the queues facing the dispatcher.
+
+The [evaluation settings for all 35 studies](assets/closed-loop-studies.csv) distinguish the environment in which a policy acts from the source of its data. For example, a simulator can use factory records to test a new schedule. Three R2 studies also report trials or deployment in operating fabs at [Seagate](../papers/production.md#konstantelos20222142f), [Renesas](../papers/production.md#adamson20232c945), and [Micron](../papers/production.md#sood2024212cc). Page numbers count from the first page of each source PDF.
+
 ## Reading the charts
 
 In Figure 3, each cell shows the percentage of studies in one scope that address a particular stage. A study can contribute to several cells in its row. Two studies are counted under the scope of their evaluated outcome. Geurtsen et al. evaluate the production effects of maintenance scheduling, and Hong et al. evaluate facility capacity. Three production studies provide simulation testbeds and contribute to the scope total alone. The [study assignments](assets/reviewed-studies.csv) list the task, scope, and stages for each study.
